@@ -1,0 +1,38 @@
+{
+  "eng-lxx2012": {
+    "Title": "Septuagint · LXX2012",
+    "Language": "en",
+    "Rights": "Public domain",
+    "Publisher": "eBible.org",
+    "Source": "https://ebible.org/Scriptures/eng-lxx2012_usfx.zip",
+    "Notice": "https://ebible.org/Bible/details.php?id=eng-lxx2012",
+    "SHA256": "c618c28c1523722027454ac1ef48b182d2aa5f7f1033003326d88a36435a851c"
+  },
+  "eng-web": {
+    "Title": "World English Bible · Classic",
+    "Language": "en",
+    "Rights": "Public domain. World English Bible is a trademark of eBible.org.",
+    "Publisher": "eBible.org",
+    "Source": "https://ebible.org/Scriptures/eng-web_usfx.zip",
+    "Notice": "https://ebible.org/eng-web/copyright.htm",
+    "SHA256": "2901bddff8990b4f4d12b37cbbb5d79a5988f7fae390ed3bbc20b4c9ca2f4af7"
+  },
+  "grcbyz": {
+    "Title": "Πατριαρχικό κείμενο · 1904",
+    "Language": "el",
+    "Rights": "Public domain",
+    "Publisher": "eBible.org",
+    "Source": "https://ebible.org/Scriptures/grcbyz_usfx.zip",
+    "Notice": "https://ebible.org/find/details.php?id=grcbyz",
+    "SHA256": "bdb4ad0d3d2df096a20f28e4283e4d985587c5b1a7e2dd9dfcf79caa376fcbf0"
+  },
+  "srp1868": {
+    "Title": "Вук Караџић · Нови завјет",
+    "Language": "sr",
+    "Rights": "Public domain",
+    "Publisher": "eBible.org",
+    "Source": "https://ebible.org/Scriptures/srp1868_usfx.zip",
+    "Notice": "https://ebible.org/details.php?id=srp1868",
+    "SHA256": "d7840b6f378a03eebdb1cc741664e5dc1ebf43461f869f3b1b0d045fde81a9b3"
+  }
+}

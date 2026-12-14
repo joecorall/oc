@@ -1,0 +1,53 @@
+# Civil date | tone (0 when unspecified) | Matins | Apostle | Gospel | additional Apostle and Gospel, where published
+01-04|5|John 20:11-18|Hebrews 11:9-10, 17-23, 32-40|Matthew 1:1-25
+01-11|6|John 20:19-31|Galatians 1:11-19|Matthew 2:13-23
+01-18|7|John 21:1-14|2 Timothy 4:5-8|Mark 1:1-8
+01-25|8|John 21:15-25|Ephesians 4:7-13|Matthew 4:12-17
+02-01|1|Matthew 28:16-20|2 Timothy 3:10-15|Luke 18:10-14
+02-08|2|Mark 16:1-8|1 Corinthians 6:12-20|Luke 15:11-32
+02-15|3|Luke 2:25-32|1 Corinthians 8:8-9:2|Matthew 25:31-46|Hebrews 7:7-17|Luke 2:22-40
+02-22|4|Luke 24:1-12|Romans 13:11-14:4|Matthew 6:14-21
+03-01|5|Luke 24:12-35|Hebrews 11:24-26, 32-12:2|John 1:43-51
+03-08|6|Luke 24:36-53|Hebrews 1:10-2:3|Mark 2:1-12|Hebrews 7:26-8:2|John 10:9-16
+03-15|7|John 20:1-10|Hebrews 4:14-5:6|Mark 8:34-9:1
+03-22|8|John 20:11-18|Hebrews 6:13-20|Mark 9:17-31|Hebrews 12:1-10|Matthew 20:1-16
+03-29|1|John 20:19-31|Hebrews 9:11-14|Mark 10:32-45|Galatians 3:23-29|Luke 7:36-50
+04-05|0|Matthew 21:1-11, 15-17|Philippians 4:4-9|John 12:1-18
+04-12|0||Acts 1:1-8|John 1:1-17
+04-19|0|Matthew 28:16-20|Acts 5:12-20|John 20:19-31
+04-26|2|Mark 16:9-20|Acts 6:1-7|Mark 15:43-16:8
+05-03|3|Luke 24:1-12|Acts 9:32-42|John 5:1-15
+05-10|4|John 20:1-10|Acts 11:19-26, 29-30|John 4:5-42
+05-17|5|John 20:11-18|Acts 16:16-34|John 9:1-38
+05-24|6|John 21:1-14|Acts 20:16-18, 28-36|John 17:1-13|Hebrews 7:26-8:2|Matthew 5:14-19
+05-31|0|John 20:19-23|Acts 2:1-11|John 7:37-52, 8:12
+06-07|8|Matthew 28:16-20|Hebrews 11:33-12:2|Matthew 10:32-33, 37-38, 19:27-30
+06-14|1|Mark 16:1-8|Romans 2:10-16|Matthew 4:18-23
+06-21|2|Mark 16:9-20|Romans 5:1-10|Matthew 6:22-33
+06-28|3|Luke 24:1-12|Romans 6:18-23|Matthew 8:5-13|Acts 12:1-11|John 15:17-16:2
+07-05|4|Luke 24:12-35|Romans 10:1-10|Matthew 8:28-9:1
+07-12|5|Luke 24:36-53|Romans 12:6-14|Matthew 9:1-8|2 Corinthians 11:21-12:9|Matthew 16:13-19
+07-19|6|John 20:1-10|Romans 15:1-7|Matthew 9:27-35
+07-26|7|John 20:11-18|1 Corinthians 1:10-18|Matthew 14:14-22|Hebrews 13:7-16|John 17:1-13
+08-02|8|John 20:19-31|1 Corinthians 3:9-17|Matthew 14:22-34|James 5:10-20|Luke 4:22-30
+08-09|1|John 21:1-14|1 Corinthians 4:9-16|Matthew 17:14-23
+08-16|2|John 21:15-25|1 Corinthians 9:2-12|Matthew 18:23-35
+08-23|3|Matthew 28:16-20|1 Corinthians 15:1-11|Matthew 19:16-26
+08-30|4|Mark 16:1-8|1 Corinthians 16:13-24|Matthew 21:33-42
+09-06|5|Mark 16:9-20|2 Corinthians 1:21-2:4|Matthew 22:2-14
+09-13|6|Luke 24:1-12|2 Corinthians 4:6-15|Matthew 22:35-46|Hebrews 13:7-16|Matthew 5:14-19
+09-20|7|Luke 24:12-35|Galatians 6:11-18|John 3:13-17|2 Corinthians 6:1-10|Matthew 25:14-30
+09-27|8|John 12:28-36|1 Corinthians 1:18-24|John 19:6-11, 13-20, 25-28, 30-35
+10-04|1|John 20:1-10|Galatians 2:16-20|Mark 8:34-9:1|2 Corinthians 9:6-11|Luke 5:1-11
+10-11|2|John 20:11-18|2 Corinthians 11:31-12:9|Luke 6:31-36
+10-18|3|John 20:19-31|Galatians 1:11-19|Luke 7:11-16
+10-25|4|John 21:1-14|Galatians 2:16-20|Luke 8:5-15|Hebrews 13:7-16|John 17:1-13
+11-01|5|John 21:15-25|Galatians 6:11-18|Luke 16:19-31
+11-08|6|Matthew 28:16-20|Hebrews 12:6-13, 25-27|Matthew 8:23-27|2 Timothy 2:1-10|John 15:17-16:2
+11-15|7|Mark 16:1-8|Ephesians 2:14-22|Luke 8:41-56
+11-22|8|Mark 16:9-20|Ephesians 4:1-6|Luke 10:25-37
+11-29|1|Luke 24:1-12|Ephesians 5:9-19|Luke 12:16-21
+12-06|2|Luke 24:12-35|Ephesians 6:10-17|Luke 13:10-17
+12-13|3|Luke 24:36-53|Colossians 1:12-18|Luke 18:18-27
+12-20|4|John 20:1-10|Colossians 3:12-16|Luke 17:12-19
+12-27|5|John 20:11-18|Colossians 3:4-11|Luke 14:16-24

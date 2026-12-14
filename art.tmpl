@@ -1,0 +1,52 @@
+{{define "art"}}
+<svg viewBox="0 0 780 222" class="scene" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="fade"><stop stop-color="#f7f3e9"/><stop offset=".44" stop-color="#f7f3e9" stop-opacity="0"/></linearGradient>
+ <pattern id="hatch" width="4" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(27)"><path d="M0 0V5" stroke="#473627" opacity=".35"/></pattern>
+ <pattern id="brick" width="12" height="8" patternUnits="userSpaceOnUse"><path d="M0 1H12M0 5H12M2 1V5M8 5V9" fill="none" stroke="#8a513b" opacity=".42" stroke-width=".65"/></pattern>
+ <g id="tree"><path d="M-2 0C-17-19-7-52 0-95C4-72 17-18 3 0Z" fill="#435346"/><path d="M-1-4L0-82M-1-8L-6-26M1-20L6-39M-1-32L-4-45M1-41L4-56" stroke="#b3aa76" fill="none"/></g>
+ <g id="roof" stroke="#643e30" stroke-width="1.4" stroke-linejoin="round">
+ <path d="M0 0V27M-7 8H7M-4 4H4M-5 14L5 18" stroke="#885724" stroke-width="2"/>
+ <circle cy="23" r="3" fill="#bd833c"/>
+ <path d="M-26 58Q-25 35 0 26Q25 35 26 58Z" fill="#a64f38"/>
+ <path d="M0 26Q19 47 10 58H26Q25 35 0 26" fill="#763b2c"/>
+ <path d="M-20 53Q-17 35 0 26M-8 54Q-7 32 0 26M9 54Q10 33 0 26" fill="none" stroke="#f1b378"/>
+ <path d="M-24 60V98H24V60Q17 43 9 57Q0 41-9 57Q-17 43-24 60Z" fill="#eed4ac"/>
+ <path d="M9 57Q17 43 24 60V98H9Z" fill="#b47c59"/>
+ <path d="M-24 63H24V98H-24Z" fill="url(#brick)" stroke="none"/>
+ <path d="M-26 59Q-18 43-9 57Q0 41 9 57Q17 43 26 59M-26 62Q-18 46-9 60Q0 44 9 60Q17 46 26 62M-9 57V96M9 57V96" fill="none"/>
+ <path d="M-19 82V64Q-16 57-14 64V82ZM-3 82V62Q0 55 3 62V82ZM14 82V64Q17 57 19 64V82Z" fill="#473d35"/>
+ <path d="M-24 88H24M-24 91H24"/>
+ </g>
+ <g id="chapel" stroke="#6c4230" stroke-linejoin="round">
+ <path fill="#dabb8d" d="M-48 0V-49L0-67L58-52V0Z"/>
+ <path fill="#f7dfb8" d="M-34 0V-52Q-5-99 23-52V0Z"/>
+ <path fill="url(#brick)" d="M-48 0V-49L0-67L58-52V0Z"/>
+ <path d="M-52-48L-29-64L-8-69L29-66L62-49L22-51Q-5-93-33-47Z" fill="#a44832"/>
+ <path d="M-37-49Q-6-102 26-52L22-48Q-6-92-34-45Z" fill="#79372b"/>
+ <path d="M-29-2V-43Q-6-82 17-45V-2M-25-2V-42Q-6-75 13-44V-2M-47-34H-30M18-34H57M-46-9H58" fill="none"/>
+ <circle cx="-6" cy="-46" r="7" fill="#ab7044"/><circle cx="-6" cy="-46" r="4" fill="#483b34"/>
+ <path d="M-13 0V-23Q-6-36 1-23V0M29-20V-38Q32-44 35-38V-20M42-20V-38Q45-44 48-38V-20" fill="#443832"/>
+ </g>
+</defs>
+<circle cx="492" cy="113" r="86" fill="#edcc87" opacity=".66"/>
+<circle cx="492" cy="113" r="91" fill="none" stroke="#c5a16a" stroke-dasharray="1 4" stroke-width="2"/>
+<path d="M40 164L175 115L252 136L343 89L373 100L411 77L533 121L631 80L665 89L716 62L780 75V222H40" fill="#dcd6bd"/>
+<path d="M46 176L153 145L224 153L293 120L315 127L343 89L382 139L404 131L411 77L453 154L644 106L716 62L745 116L780 103V222H46" fill="url(#hatch)"/>
+<path d="M30 184Q145 95 272 149T493 151Q628 75 780 119V222H30" fill="#b7b493"/>
+<path d="M76 217Q233 130 339 159T546 156Q699 155 780 93V222H76" fill="#838d72"/>
+<path stroke="#7f6144" d="M283 64q7-4 12 2q6-7 13-6M313 48q6-2 10 3q4-6 11-6M255 80q5-2 8 2q3-5 9-4" fill="none"/>
+<g><use href="#tree" transform="translate(347 196) scale(.88)"/><use href="#tree" transform="translate(365 196) scale(1.22)"/><use href="#tree" transform="translate(619 195) scale(1.3)"/><use href="#tree" transform="translate(641 192) scale(.86)"/></g>
+<use href="#roof" transform="translate(550 65) scale(.81)"/><use href="#chapel" transform="translate(554 194) scale(.94)"/>
+<use href="#roof" transform="translate(482 7) scale(1.2)"/><use href="#chapel" transform="translate(486 195) scale(1.32)"/>
+<use href="#roof" transform="translate(409 63) scale(.84)"/><use href="#chapel" transform="translate(413 195) scale(.9)"/>
+<path d="M132 222Q298 151 452 190Q589 212 780 130V222" fill="#626e55"/>
+<path d="M220 222Q354 164 512 199Q601 228 780 149V222" fill="url(#hatch)"/>
+<path d="M398 222Q493 210 463 191Q532 206 473 222" fill="#dbbd82"/>
+<use href="#tree" transform="translate(667 213) scale(1.45)"/><use href="#tree" transform="translate(698 218) scale(1.1)"/><use href="#tree" transform="translate(321 210) scale(.75)"/>
+<path d="M555 222Q627 193 662 198Q731 173 780 170V222" fill="#485843"/>
+<path d="M240 222Q321 174 390 204L435 222" fill="#58674e"/>
+<path d="M610 214Q687 200 780 187M669 220L780 201M269 208L377 215" fill="none" stroke="#adab79"/>
+<path fill="url(#fade)" d="M0 0H780V222H0Z"/>
+</svg>
+{{end}}

@@ -1,0 +1,301 @@
+{
+  "mary-birth": {
+    "Title": "Nativity of the Theotokos",
+    "Feast": "Nativity of the Theotokos",
+    "File": "mary-birth.webp",
+    "Credit": "Pskov Museum · 16th–17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Icon_birth_mary.JPG",
+    "Rights": "Public domain"
+  },
+  "cross": {
+    "Title": "Exaltation of the Cross",
+    "Feast": "Exaltation of the Cross",
+    "File": "cross.webp",
+    "Credit": "Late 15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Feast_of_the_Cross_Nouharad_Last_XV_c.jpg",
+    "Rights": "Public domain"
+  },
+  "entrance": {
+    "Title": "Entrance of the Theotokos",
+    "Feast": "Entrance of the Theotokos",
+    "File": "entrance.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Presentation_of_Virgin_Mary_(icon).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entrance-theotokos"
+    ]
+  },
+  "christmas": {
+    "Title": "Nativity of Christ",
+    "Feast": "Nativity of Christ",
+    "File": "christmas.webp",
+    "Credit": "Annunciation Cathedral, Moscow · 15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nativity_(15th_c.,_Annunciation_Cathedral_in_Moscow).jpg",
+    "Rights": "Public domain"
+  },
+  "theophany": {
+    "Title": "Theophany",
+    "Feast": "Theophany",
+    "File": "theophany.webp",
+    "Credit": "Baptism of Christ · 16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Epiphany_(XVIc).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "john-baptist"
+    ]
+  },
+  "meeting": {
+    "Title": "Meeting of the Lord",
+    "Feast": "Meeting of the Lord",
+    "File": "meeting.webp",
+    "Credit": "Russian icon · late 15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sretenie.jpg",
+    "Rights": "Public domain"
+  },
+  "annunciation": {
+    "Title": "Annunciation",
+    "Feast": "Annunciation",
+    "File": "annunciation.webp",
+    "Credit": "Tretyakov Gallery · 1408",
+    "Source": "https://commons.wikimedia.org/wiki/File:Annunciation_from_Vasilyevskiy_chin_(1408,_Tretyakov_gallery).jpg",
+    "Rights": "Public domain"
+  },
+  "transfiguration": {
+    "Title": "Transfiguration",
+    "Feast": "Transfiguration",
+    "File": "transfiguration.webp",
+    "Credit": "Novgorod · 15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Preobrazhenie.jpg",
+    "Rights": "Public domain"
+  },
+  "dormition": {
+    "Title": "Dormition",
+    "Feast": "Dormition",
+    "File": "dormition.webp",
+    "Credit": "Dormition of the Theotokos · 14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theofanus_uspenie.jpg",
+    "Rights": "Public domain"
+  },
+  "palms": {
+    "Title": "Palm Sunday",
+    "Feast": "Palm Sunday",
+    "File": "palms.webp",
+    "Credit": "Entry into Jerusalem · 14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%85%D0%BE%D0%B4_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B5%D0%BD%D1%8C_%D0%B2_%D0%98%D0%B5%D1%80%D1%83%D1%81%D0%B0%D0%BB%D0%B8%D0%BC_XIV.jpg",
+    "Rights": "Public domain"
+  },
+  "ascension": {
+    "Title": "Ascension",
+    "Feast": "Ascension",
+    "File": "ascension.webp",
+    "Credit": "School of Andrei Rublev · early 15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ascension_(1410-20s,_GTG).jpg",
+    "Rights": "Public domain"
+  },
+  "pentecost": {
+    "Title": "Pentecost",
+    "Feast": "Pentecost",
+    "File": "pentecost.webp",
+    "Credit": "Descent of the Holy Spirit · Novgorod, circa 1500",
+    "Source": "https://commons.wikimedia.org/wiki/File:The_Descent_of_the_Holy_Spirit_Novgorod.jpeg",
+    "Rights": "Public domain"
+  },
+  "pascha": {
+    "Title": "Pascha",
+    "Feast": "Pascha",
+    "File": "pascha.webp",
+    "Credit": "Descent into Hades · Tretyakov Gallery, 1408–1410",
+    "Source": "https://commons.wikimedia.org/wiki/File:Harrowing_of_hell_from_Vasilyevskiy_chin_(1408,_Tretyakov_gallery).jpg",
+    "Rights": "Public domain"
+  },
+  "lazarus": {
+    "Title": "Lazarus Saturday",
+    "Feast": "Lazarus Saturday",
+    "File": "lazarus.webp",
+    "Credit": "Raising of Lazarus · Sinai, 12th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Lazarus_Miracle_Icon_Sinai_12th_century.jpg",
+    "Rights": "Public domain"
+  },
+  "supper": {
+    "Title": "Holy Thursday",
+    "Feast": "Holy Thursday",
+    "File": "supper.webp",
+    "Credit": "Mystical Supper · Simon Ushakov, 1685",
+    "Source": "https://commons.wikimedia.org/wiki/File:Simon_ushakov_last_supper_1685.jpg",
+    "Rights": "Public domain"
+  },
+  "crucifixion": {
+    "Title": "Holy Friday",
+    "Feast": "Holy Friday",
+    "File": "crucifixion.webp",
+    "Credit": "Crucifixion · Novgorod, circa 1360",
+    "Source": "https://commons.wikimedia.org/wiki/File:Meister_der_Schule_von_Nowgorod_002.jpg",
+    "Rights": "Public domain"
+  },
+  "burial": {
+    "Title": "Holy Saturday",
+    "Feast": "Holy Saturday",
+    "File": "burial.webp",
+    "Credit": "Entombment of Christ · Workshop of Andrei Rublev, 1425–1427",
+    "Source": "https://commons.wikimedia.org/wiki/File:Entombment_of_Christ_by_Rublev%27s_workshop_(1425%E2%80%937,_T.S.Lavra).jpg",
+    "Rights": "Public domain"
+  },
+  "thomas": {
+    "Title": "Thomas Sunday",
+    "Feast": "Thomas Sunday",
+    "File": "thomas.webp",
+    "Credit": "Confession of St. Thomas · Dionysius and workshop, 1500",
+    "Source": "https://commons.wikimedia.org/wiki/File:The_confession_of_Saint_Thomas_(icon).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-cec8bb04d41d"
+    ]
+  },
+  "all-saints": {
+    "Title": "All Saints",
+    "Feast": "All Saints",
+    "File": "all-saints.webp",
+    "Credit": "Russian icon · 18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Icon_of_All_Saints_(18_c.,_Tretiakov_gallery).jpg",
+    "Rights": "Public domain"
+  },
+  "protection": {
+    "Title": "Protection of the Theotokos",
+    "Feast": "Protection of the Theotokos",
+    "File": "protection.webp",
+    "Credit": "Novgorod · 1399",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pokrov_(icon,_1399).jpeg",
+    "Rights": "Public domain"
+  },
+  "circumcision": {
+    "Title": "Circumcision of the Lord",
+    "Feast": "Circumcision of the Lord",
+    "File": "circumcision.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Circumcision_of_Christ_(19th_c.,_priv.coll).jpg",
+    "Rights": "Public domain"
+  },
+  "forerunner-birth": {
+    "Title": "Nativity of St. John the Baptist",
+    "Feast": "Nativity of St. John the Baptist",
+    "File": "forerunner-birth.webp",
+    "Credit": "Traditional icon · artist unknown",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stjohn-nativity.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "john-baptist"
+    ]
+  },
+  "apostles": {
+    "Title": "Apostles Peter and Paul",
+    "Feast": "Apostles Peter and Paul",
+    "File": "apostles.webp",
+    "Credit": "Saint Sophia Cathedral, Novgorod · circa 1050",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ancient_icon_of_sts_peter_%26_paul.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "apostle-peter",
+      "apostle-paul"
+    ]
+  },
+  "beheading": {
+    "Title": "Beheading of St. John the Baptist",
+    "Feast": "Beheading of St. John the Baptist",
+    "File": "beheading.webp",
+    "Credit": "Dionysiou Monastery, Mount Athos · 16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:306_dionisiat.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "john-baptist"
+    ]
+  },
+  "sava": {
+    "Title": "St. Sava of Serbia",
+    "Feast": "St. Sava of Serbia",
+    "File": "sava.webp",
+    "Credit": "Mileševa Monastery, Serbia · 13th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Sava,_fresco_from_Mile%C5%A1eva.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "sava-serbia"
+    ]
+  },
+  "george": {
+    "Title": "St. George",
+    "Feast": "St. George",
+    "File": "george.webp",
+    "Credit": "St. George and the dragon · late 14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%83%D0%B4%D0%BE-%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D1%8F-%D0%BE-%D0%97%D0%BC%D0%B8%D0%B5-(%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "george"
+    ]
+  },
+  "lazar": {
+    "Title": "Vidovdan · St. Lazar of Serbia",
+    "Feast": "Vidovdan · St. Lazar of Serbia",
+    "File": "lazar.webp",
+    "Credit": "Ravanica Monastery, Serbia · 14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Prince_Lazar_(Ravanica_Monastery).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "lazar-serbia"
+    ]
+  },
+  "nicholas": {
+    "Title": "St. Nicholas",
+    "Feast": "St. Nicholas",
+    "File": "nicholas.webp",
+    "Credit": "Sinai · 13th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Nicholas_Icon_Sinai_13th_century.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "nicholas-myra"
+    ]
+  },
+  "publican": {
+    "Title": "Publican and Pharisee",
+    "Feast": "Publican and Pharisee",
+    "File": "publican.webp",
+    "Credit": "Venediktos Emporios · early 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pharisee_and_the_Publican.png",
+    "Rights": "Public domain"
+  },
+  "forgiveness": {
+    "Title": "Forgiveness Sunday",
+    "Feast": "Forgiveness Sunday",
+    "File": "forgiveness.webp",
+    "Credit": "Expulsion from Paradise · Palatine Chapel, Palermo, 12th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Garden_of_eden_mosaic.jpg",
+    "Rights": "Public domain"
+  },
+  "lent": {
+    "Title": "Clean Monday",
+    "Feast": "Clean Monday",
+    "File": "lent.webp",
+    "Credit": "The Holy Fast · Mstyora, 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Svyatoy-post.jpg",
+    "Rights": "Public domain"
+  },
+  "philaret": {
+    "Title": "St. Philaret the Merciful with scenes from his life",
+    "File": "philaret.webp",
+    "Credit": "Anonymous Russian icon painter · 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Icon_Filaret_Milostiviy.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "philaret-amnia"
+    ]
+  },
+  "barbara": {
+    "Title": "Great-Martyr Barbara",
+    "File": "barbara.webp",
+    "Credit": "Anonymous · Novgorod · 15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Varvara_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-09bf4ce1aa50"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+/dist/
+/*.zip
+/comparison-*.csv
+/authorities.csv
+/authorities.csv.tmp
+/preview*.png
+/orthodox
+
+/.oc-cache/
+
+# Local import checkpoints and backup archives
+/calendar-data.tar.gz
+.snapshot-*
+
+/authority-search.csv
+/authority-search.csv.tmp
