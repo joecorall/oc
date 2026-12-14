@@ -1,0 +1,80 @@
+{
+  "eastern-america": {
+    "calendar": "https://www.easterndiocese.org/calendar/2006/01/",
+    "PrayerRule": "serbian-home",
+    "books": "serbian.json",
+    "parishes": {
+      "example": {
+        "2026-11-29": [
+          {
+            "scope": "parish",
+            "source": "Parish bulletin",
+            "epistle": "Ephesians 5:8-19",
+            "gospel": "Luke 12:16-21"
+          }
+        ],
+        "2026-12-13": [
+          {
+            "scope": "parish",
+            "source": "Parish bulletin",
+            "epistle": "Colossians 1:12-18",
+            "gospel": "Luke 18:18-27"
+          }
+        ]
+      }
+    },
+    "Name": "Diocese of Eastern America",
+    "Church": "Serbian Orthodox Church",
+    "ParishNames": {
+      "example": "Example parish"
+    },
+    "CalendarType": "Julian",
+    "Ordo": {}
+  },
+  "western-america": {
+    "Name": "Diocese of Western America",
+    "Church": "Serbian Orthodox Church",
+    "CalendarType": "Julian",
+    "PrayerRule": "serbian-home",
+    "books": "serbian.json",
+    "Events": {
+      "2026-11-29": {
+        "Title": "St. Sebastian Days · Jackson, California · November 29 – December 6",
+        "Source": "https://westsrbdio.org/st-sebastian-days-in-jackson-ca/"
+      }
+    }
+  },
+  "midwestern-america": {
+    "Name": "Diocese of New Gracanica–Midwestern America",
+    "Church": "Serbian Orthodox Church",
+    "CalendarType": "Julian",
+    "PrayerRule": "serbian-home",
+    "books": "serbian.json",
+    "Events": {
+      "2026-07-18": {
+        "Title": "St. Mardarije Day · Libertyville, Illinois",
+        "Source": "https://newgracanica.org/news/annual-st-mardarije-day-procession-celebration/"
+      }
+    }
+  },
+  "canada": {
+    "Name": "Diocese of Canada",
+    "Church": "Serbian Orthodox Church",
+    "CalendarType": "Julian",
+    "PrayerRule": "serbian-home",
+    "books": "serbian.json",
+    "Events": {
+      "2026-06-07": {
+        "Title": "Diocesan Day · Holy Transfiguration Monastery, Milton",
+        "Source": "https://istocnik.ca/en/announcement-diocesan-day-2026"
+      }
+    }
+  },
+  "serbian": {
+    "Name": "Shared Serbian calendar",
+    "Church": "Serbian Orthodox Church",
+    "CalendarType": "Julian",
+    "PrayerRule": "serbian-home",
+    "books": "serbian.json"
+  }
+}

@@ -1,0 +1,1245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serbian Orthodox Calendar · {{.Year}}</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Daily readings, commemorations and fasting calendar for {{.Diocese}} {{.Year}}">
+<link rel="stylesheet" href="type.css">
+<script src="type.js"></script>
+<style>
+:root{--red:#822e31;--gold:#ae8041;--ink:#302c26;--olive:#485943;--soft:#71695c;--line:#e5dece;--paper:#f7f3e9}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#faf8f2;font:15px/1.5 var(--font)}
+button,select,input{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}
+button,select{border:0;background:none;padding:0}
+button:disabled{cursor:default;opacity:.38}
+:focus-visible{outline:3px solid #ba873e;outline-offset:2px}
+a{color:var(--red);text-underline-offset:3px}
+a:hover,button:hover{color:var(--red)}
+.wrap{width:min(1176px,92%);margin:auto}
+.row,nav,.tools,.nav,.tabs,.between{display:flex;align-items:center;gap:12px}
+.between,nav{justify-content:space-between}
+nav{min-height:65px;font-size:14px}
+.brand{color:var(--red);font:19px/1.2 var(--font)}
+.cross{width:26px;height:36px}
+.tools button{display:flex;align-items:center;gap:7px;padding:9px}
+.tools svg,.icon{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.65}
+header{background:var(--paper);border-block:1px solid #dbcfb8;position:relative;overflow:hidden}
+header .wrap{position:relative;min-height:205px;display:flex;align-items:center}
+.scene{height:100%;position:absolute;right:min(-7%,calc(50% - 50vw));bottom:0}
+.intro{position:relative;z-index:1;padding:15px 0;max-width:52%}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font:normal 34px/1.18 var(--font)}
+h1{font-size:clamp(38px,4.6vw,63px);letter-spacing:-2px;margin:5px 0 10px}
+small,.label{font:650 11px/1.5 var(--font);letter-spacing:1.7px;text-transform:uppercase;color:var(--red)}
+small{display:block}
+#context{font-size:14px;max-width:100%;border-bottom:1px dotted #b2a186;padding:2px 0}
+main{max-width:820px;padding:24px 0;margin:auto}
+section,article,dialog{background:#fffefa;border:1px solid var(--line);border-radius:13px;box-shadow:0 4px 14px #55390406;min-width:0}
+section,article{padding:25px 28px}
+.nav{gap:6px}
+.btn{border:1px solid #ded7c8;border-radius:7px;min-height:36px;min-width:36px;display:inline-flex;align-items:center;justify-content:center}
+.btn:not(:disabled):hover,.result:hover,.reading:hover,#grid button:hover{background:#f4ede1}
+#today{font-size:13px;padding:0 13px;margin-right:4px}
+#month{font:28px/1.3 var(--font);max-width:57%;margin-left:-3px}
+#week,#grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+#week{margin:21px 0 10px;color:var(--soft);font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+#grid{gap:3px 0;border-block:1px solid var(--line);padding:9px 0}
+#grid button{border-radius:9px;min-width:0;position:relative;height:clamp(47px,4.1vw,63px);font:20px var(--font);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+#grid button:nth-child(7n+1),#week span:first-child{color:var(--red)}
+#grid button[aria-current=date]{box-shadow:inset 0 0 0 1px var(--gold)}
+#grid button[aria-pressed=true]{background:var(--red);color:white;box-shadow:none}
+#grid .out{font:17px var(--font);color:#b6afa2;align-self:center}
+i{display:inline-block;height:7px;width:7px;border-radius:50%;background:var(--dot);flex-shrink:0}
+[aria-pressed=true] i{outline:1px solid #fff9}
+#legend{display:flex;gap:9px 16px;flex-wrap:wrap;margin-top:15px;font-size:12px;color:var(--soft)}
+#legend span{display:flex;gap:6px;align-items:center}
+#legend span[hidden],[hidden]{display:none!important}
+#grid b{position:absolute;top:4px;right:10%;font-size:12px;color:var(--gold)}
+#grid [aria-pressed=true] b{color:#ffe8ab}
+article{border-top:3px solid var(--gold);padding-top:21px}
+#date{font-size:clamp(26px,2.35vw,34px);margin:4px 0 6px;letter-spacing:-.7px}
+.muted,footer,.intro select,#context{color:var(--soft);font-size:13px}
+#subtitle{font-size:14px;margin-top:4px}
+#headline{font-size:23px;color:var(--red);margin-top:16px}
+#fast{display:flex;gap:11px;align-items:center;background:#f3f2e9;color:#414e3b;padding:12px 15px;border-radius:7px;margin:16px 0 10px;font-size:14px}
+#fast .icon{width:22px;height:22px;flex-shrink:0}
+#fast button{margin-left:auto;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.tabs{gap:clamp(12px,2vw,28px);border-bottom:1px solid var(--line);font-size:14px}
+.tabs button{padding:12px 0 11px;color:var(--soft);border-bottom:2px solid transparent}
+.tabs [aria-pressed=true]{color:var(--red);border-color:var(--red);font-weight:600}
+#panel{padding-top:16px;overflow-wrap:anywhere}
+.reading,.result{display:flex;gap:10px;align-items:center;width:100%;min-height:47px;padding:8px 0;text-align:left}
+.reading span{font:19px/1.35 var(--font);color:var(--red)}
+.reading .kind{color:var(--soft);font:13px/1.3 var(--font);width:23%}
+.reading svg{margin-left:auto;color:var(--gold);flex-shrink:0}
+.reading+.reading,.result+.result{border-top:1px solid var(--line)}
+.block+.block,details{border-top:1px solid var(--line);padding-top:15px;margin-top:14px}
+.block p,.block a{margin-top:6px;display:block}
+.block small{color:var(--olive)}
+.text{font:18px/1.55 var(--font)}
+summary{color:var(--red);font-size:14px}
+footer{border-top:1px solid var(--line);padding:17px 0 30px;display:flex;gap:16px;justify-content:space-between}
+footer button{white-space:nowrap;color:var(--red)}
+dialog{padding:0;color:inherit;width:min(92%,660px);max-height:86dvh}
+dialog::backdrop{background:#201b1699}
+dialog .between{position:sticky;top:0;padding:18px 24px;background:#faf8f2;border-bottom:1px solid var(--line)}
+dialog h2{font-size:25px}
+#body{padding:20px 24px 30px}
+#body p{margin:7px 0}
+#body sup{font:12px var(--font);color:var(--red);margin-right:5px}
+#body input{width:100%;background:white;border:1px solid #b7ab93;border-radius:6px;padding:12px;margin-bottom:14px}
+.result strong{min-width:72px;color:var(--red)}
+pre{white-space:pre-wrap;font-size:12px}
+@media(min-width:1450px){.scene{right:-7%;mask-image:linear-gradient(to left,transparent,#000 13%)}}
+@media(max-width:1050px){.scene{right:-14%;height:86%}header .wrap{min-height:180px}section,article{padding:18px}#month{font-size:23px}.tabs{gap:15px}}
+@media(max-width:860px){main{padding-top:18px}.wrap{max-width:650px}.scene{right:-21%;height:78%}.intro{max-width:65%}header .wrap{min-height:158px}.brand{font-size:17px}#grid button{height:48px}#legend{gap:6px 14px}#date{font-size:28px}#month{max-width:55%}}
+@media(max-width:600px){.tools span{display:none}.tools{gap:1px}nav{min-height:55px}.brand{font-size:15px;gap:6px}.cross{width:20px}.scene{height:auto;width:92%;right:-30%}h1{font-size:33px;letter-spacing:-1px;line-height:1.02}.intro{max-width:62%}.intro small{font-size:9px;letter-spacing:.8px}#context{font-size:12px}#month{font-size:21px;max-width:52%}section,article{padding:14px}#grid button{font-size:17px;height:39px;gap:2px}#grid b{font-size:9px;top:1px;right:2px}#grid{gap:2px 0}#week{margin:13px 0 6px;font-size:10px}.nav{gap:4px}#today{padding:0 8px;margin:0}#legend{font-size:11px}.tabs{font-size:13px;justify-content:space-between;gap:2px}.reading span{font-size:17px}.reading .kind{width:24%}footer{flex-wrap:wrap}#date{font-size:25px}#fast{padding:10px;gap:7px}.btn{min-width:33px}.wrap{width:94%}#day{scroll-margin-top:10px}}
+#scope{margin-top:14px;font-size:12px}
+button#plan{margin-top:10px;border-bottom:0;border-top:1px solid var(--line);padding-bottom:0;font-size:16px}
+.feastDate{font-size:13px;min-width:62px;color:var(--olive)}
+#body .entry{justify-content:flex-start}
+#body .entry .icon{margin-left:auto}
+#context{font-size:16px;color:var(--ink);max-width:100%}
+#event{font:18px var(--font);color:var(--olive);margin-top:9px}
+#origin{margin-top:5px}
+.datePick{display:flex;align-items:center;gap:7px;min-width:0}
+#month,#year{font:25px var(--font);max-width:none;min-width:0}
+#year{font-size:20px;color:var(--red)}
+#year option,#month option{font:16px var(--font)}
+
+
+
+
+#body .rubric{font-size:14px;font-style:italic;color:var(--soft);margin:16px 0}
+#body h3{font-size:22px;margin:22px 0 12px;color:var(--red)}
+#body p.text{margin:14px 0;line-height:1.65;white-space:pre-line}
+#body .prose{font-size:19px;line-height:1.7}
+#body,.muted{overflow-wrap:anywhere}
+.entry{width:100%;color:var(--red);display:flex;align-items:center;text-align:left;justify-content:space-between;border-bottom:1px solid var(--line);padding:11px 0;gap:12px;font:18px/1.4 var(--font)}
+ .entry:hover{background:#faf7f0}
+ .entry .icon{flex:none}
+.chooser{display:block;margin:18px 0;width:100%;max-width:100%;padding:10px;border-radius:6px;border:1px solid var(--line)}
+@media(max-width:1110px){#month,#year{font-size:20px}.datePick{gap:4px}}
+@media(max-width:600px){#context{font-size:13px}#year,#month{font-size:18px}.tabs{font-size:12px}dialog h2{font-size:21px}#body{padding:17px}dialog .between{padding:14px 17px}}
+@media(max-width:380px){#year,#month{font-size:16px}.between{gap:3px}#today{font-size:11px;padding:0 5px}.nav{gap:3px}.tabs{font-size:11px}}
+@media print{nav,.scene,.nav,.tabs,#fast button,footer button,dialog{display:none}header .wrap{min-height:0}main{display:block}article{margin-top:12px}*{print-color-adjust:exact}#grid button{height:36px}body:has(dialog[open])>*:not(dialog){display:none}dialog[open]{display:block;position:static;width:100%;max-height:none;border:none}dialog .between{position:static}dialog button{display:none}}
+
+.dayHeading{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.dayHeading>div:first-child{min-width:0;overflow-wrap:anywhere}
+#icons:empty{display:none}
+#icons{display:grid;gap:10px;flex-shrink:0}
+#icons button{display:block;cursor:zoom-in;padding:4px;border:1px solid #ad8548;background:#f7efd9;box-shadow:0 3px 9px #47290724,inset 0 0 0 2px #fffaf0;border-radius:3px}
+#icons button:hover{border-color:var(--red);box-shadow:0 3px 13px #47290748}
+#icons img{display:block;width:clamp(89px,10vw,138px);max-height:177px;object-fit:contain}
+#icons button:not(:only-child) img{width:80px;max-height:112px}
+.fullIcon{display:block;margin:0 auto 14px;max-width:100%;max-height:59dvh;box-shadow:0 3px 10px #39200c30}
+.iconCredit{text-align:center;overflow-wrap:anywhere}
+.languages{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:14px}
+.languages button{border:1px solid var(--line);padding:6px 10px;border-radius:6px;font-size:14px}
+.languages [aria-pressed=true]{background:var(--red);color:white;border-color:var(--red)}
+#body [lang=el],#body [lang=sr]{font-family:var(--font)}
+@media(max-width:470px){.dayHeading{gap:10px}#icons img{width:21vw;max-height:125px}#icons button:not(:only-child) img{width:18vw}.dayHeading:has(img) #date{font-size:21px}.dayHeading:has(img) #headline{font-size:19px}.languages button{padding:6px 7px;font-size:13px}}
+
+.dayNav,.calendarTop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dayNav{padding-bottom:16px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+#openCalendar{gap:8px;padding:0 15px;color:var(--red);font-weight:550;background:#faf6ed}
+#calendar{width:min(94%,568px);padding:18px 24px}
+#calendar .between{position:static;padding:0;border:none;background:none}
+.calendarTop{margin-bottom:14px}
+#calendarToday{font-size:13px;padding:0 10px}
+#calendar #grid button{height:clamp(38px,6dvh,57px)}
+#fast span{line-height:1.45}
+#date{font-size:clamp(26px,3.6vw,40px)}
+#headline{font-size:clamp(20px,2.2vw,26px)}
+#day .tabs{justify-content:space-between}
+#day .tabs button{padding-inline:4px}
+footer{max-width:820px;margin:auto}
+@media(max-width:600px){#calendar{padding:12px}#calendarToday{padding:0 6px}.dayNav{padding-bottom:12px;margin-bottom:15px}#openCalendar{font-size:14px;padding:0 9px}#day .tabs button{padding-inline:0}}
+@media print{.dayNav{display:none}}
+.scriptureResult h3{margin:20px 0 4px;color:var(--red);font:600 24px/1.25 var(--font)}
+.scriptureResult small{color:var(--olive)}
+.scriptureResult details{margin:12px 0 20px}
+.saintIcon{float:right;margin:6px 0 12px 18px;cursor:zoom-in}
+.saintIcon img{max-height:164px;max-width:100px;border:1px solid var(--gold);padding:3px}
+a.entry{display:flex;text-decoration:none;margin:0}
+a.entry:hover span:first-child{text-decoration:underline}
+#panel .saintsBlock{margin-top:24px;padding-top:18px;border-top:1px solid var(--gold)}
+.artwork{float:right;display:flex;flex-direction:column;gap:8px;margin:6px 0 12px 18px}
+.artwork .saintIcon{margin:0}
+.artwork img{display:block}
+.references{clear:both;font-size:14px;line-height:1.7}
+.references a{display:block;margin-top:6px}
+#body .related{clear:both;padding-top:14px}
+#body h3 a{text-decoration-thickness:1px}
+@media(max-width:470px){.artwork{margin-left:10px}.saintIcon img{max-width:74px}#body{padding:16px}dialog h2{font-size:21px}}
+.account{display:flow-root;padding:20px 0 6px}
+.account+.account{border-top:1px solid var(--line);margin-top:7px}
+.account h3{font-size:24px;line-height:1.3}
+.account .prose{font:19px/1.7 var(--font);margin:13px 0;white-space:pre-line}
+.account .muted{margin:5px 0 12px}
+.account .muted a{color:var(--olive);display:inline}
+.account h3 a,.nameRow a{margin:0;display:inline;text-decoration:none}
+.account h3 a:hover,.nameRow a:hover{text-decoration:underline}
+.subjects a{display:inline}
+.saintsBlock .namesOnly{display:block;padding:23px 0 6px}
+.nameRow{border-bottom:1px solid var(--line);padding:12px 0}
+.nameRow a{font:18px/1.35 var(--font)}
+.nameRow .muted{display:block;margin-top:3px}
+@media(max-width:600px){.account .prose{font-size:18px}.account h3{font-size:22px}}
+.projectNote{max-width:810px;margin:20px auto 0;color:#615744;font-size:14px;line-height:1.55}
+.projectNote strong{font-weight:600;color:var(--olive)}
+.readerTools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.readerTools .languages{margin:0}
+.jump{font-size:14px;color:var(--red);padding:5px 0;text-decoration:underline;text-underline-offset:4px}
+.lection{margin:18px 0 24px}
+.lection+.lection{border-top:1px solid var(--line);padding-top:18px}
+.lection h3{color:var(--red);font-size:23px;margin:3px 0 7px}
+.lection .muted{margin:4px 0 12px}
+.lection .rubric{color:var(--soft);font-size:14px}
+.lection .text{font-size:19px;line-height:1.7;margin:12px 0}
+.lection sup{color:var(--red);font:11px var(--font);vertical-align:super;margin-right:4px}
+.lection .edition{display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+.lection .edition button{color:var(--red);font-size:13px;flex:none}
+.lection details{font-size:13px;border-top:0;padding:0;margin:8px 0}
+.lection summary{font-size:13px;color:var(--soft)}
+.moreReadings{margin-top:22px}
+@media(max-width:600px){.projectNote{margin:14px 5px 0;font-size:13px}.lection .text{font-size:18px}.readerTools{gap:6px}.jump{font-size:13px}}
+#support{color:var(--red)}
+#support svg{stroke-linejoin:round}
+.donate{font-weight:500;text-underline-offset:4px}
+#body .donate{display:inline-block;margin:14px 0;padding:10px 14px;background:var(--red);color:white;border-radius:7px;text-decoration:none}
+#body .donate:hover{text-decoration:underline}
+@media(max-width:380px){.tools button{padding:8px 6px}.brand{font-size:14px}}
+@media print{.donate{display:none}}
+.text,.account .prose,.lection .text{font-size:var(--text-size);line-height:var(--leading)}
+.lection .text,.account .prose{max-width:65ch}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em}
+.brand{font-weight:550;letter-spacing:-.025em}
+.tools .typeButton{font-size:18px}
+@media(max-width:600px){.tools button{padding:7px}.tools .typeButton{font-size:16px}}
+@media(max-width:360px){.tools button{padding-inline:4px}.brand{font-size:13px}}
+</style></head>
+<body>
+<svg style="display:none" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></symbol>
+</defs></svg>
+<nav class="wrap">
+<div class="row brand"><svg class="cross" viewBox="0 0 26 36" aria-hidden="true"><path stroke="currentColor" fill="none" stroke-width="2.6" d="M13 1V35M1 12H25M7 5H19M5 21L21 28"/></svg>Orthodox Church</div>
+<div class="tools">
+<button class="typeButton" type="button" aria-label="Reading settings">Aa</button>
+<button id="support" aria-label="Donate to a calendar source" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3 12C-2 5 7-1 12 6c5-7 14-1 9 6Z"/></svg><span>Donate</span></button>
+<button id="find" aria-label="Search calendar"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><span>Search</span></button>
+<button id="bible" aria-label="Bible"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 18h16M12 5v10M8.5 8.5h7"/></svg><span>Bible</span></button>
+<button id="library" aria-label="Book library"><svg><use href="#book"/></svg><span>Library</span></button>
+</div></nav>
+<header><div class="wrap">{{template "art" .}}
+<div class="intro"><small>Julian calendar · {{.Year}}–{{.End}}</small><h1>Liturgical Calendar</h1>
+<select id="context" aria-label="Diocese">{{range $key,$r := .Regions}}<option value="{{$key}}">{{$r.Name}}</option>{{end}}</select>
+</div></div></header>
+<div class="wrap">
+<p class="projectNote"><strong>A personal study project.</strong> I’m bringing together several sources to learn more about the Orthodox calendar. Please verify readings, fasting and feast days with your local parish or synod.</p>
+<p id="loading" class="projectNote" role="status">Loading the calendar…</p>
+<main>
+<article id="day" aria-label="Day details">
+<div class="dayNav">
+<button id="openCalendar" class="btn" aria-haspopup="dialog" aria-controls="calendar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M7 3v5M17 3v5"/></svg>Calendar</button>
+<div class="nav"><button class="btn" id="today">Today</button>
+<button class="btn" id="backDay" aria-label="Previous day"><svg class="icon" style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+<button class="btn" id="forwardDay" aria-label="Next day"><svg class="icon"><use href="#arrow"/></svg></button></div></div>
+<div class="dayHeading" aria-live="polite"><div><small id="weekday"></small><h2 id="date"></h2><p class="muted" id="julian"></p>
+<h3 id="headline"></h3><p id="subtitle"></p><p class="muted" id="origin"></p></div><div id="icons"></div></div>
+<div id="event" hidden></div><div id="fast"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20Q7 14 15 9M6 17Q1 5 21 3Q21 22 6 17Z"/></svg><span></span><button>Compare</button></div>
+<div class="tabs" aria-label="Day view"><button>Readings &amp; saints</button><button>Services</button><button>Sources</button></div>
+<div id="panel"></div></article></main>
+<footer><a class="donate" href="https://give.tithe.ly/?formId=7a46f084-51c6-4881-99c0-359970942aef" target="_blank" rel="noopener noreferrer">Donate to the Diocese of Eastern America ↗</a><button id="about">About &amp; credits</button></footer></div>
+<dialog id="calendar" aria-label="Calendar">
+<div class="calendarTop"><small>Calendar</small><button class="btn" id="dismissCalendar" aria-label="Close calendar">✕</button></div>
+<div class="between"><div class="datePick"><select id="month" aria-label="Month"></select><select id="year" aria-label="Year"></select></div>
+<div class="nav"><button id="calendarToday" class="btn">Today</button>
+<button class="btn" aria-label="Previous month" id="prev"><svg class="icon" style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+<button class="btn" aria-label="Next month" id="next"><svg class="icon"><use href="#arrow"/></svg></button></div></div>
+<div id="week"></div><div id="grid"></div><div id="legend"></div><p id="scope" class="muted"></p>
+<button id="plan" class="entry">Feast planner <svg class="icon"><use href="#arrow"/></svg></button>
+</dialog>
+<dialog id="modal" aria-labelledby="title"><div class="between"><h2 id="title"></h2><button id="close" class="btn" aria-label="Close">✕</button></div><div id="body"></div></dialog>
+<noscript>Enable JavaScript to use the daily calendar.</noscript>
+<script src="bible.js"></script>
+<script>
+const startYear={{.Year}},endYear={{.End}};
+const scripture={Editions:{}},easternDaily={},directory={Dates:{},People:{},Lives:{}};
+let passages,translations,offices,regions,media,icons,feastYears;
+const dataset=[],prologue={},fixedPages=new Map();
+// Use UTC only for calendar arithmetic. Select today's date using local fields.
+function civilKey(t){
+ return [t.getFullYear(),t.getMonth()+1,t.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
+}
+// Match fixed() in main.go, including Julian leap days in century years.
+function fixedKey(iso){
+ const c=Date.parse(iso)/86400000+2440588+32082;
+ const rem=c-Math.floor(1461*Math.floor((4*c+3)/1461)/4);
+ const m=Math.floor((5*rem+2)/153);
+ return [(m+2)%12+1,rem-Math.floor((153*m+2)/5)+1].map(n=>String(n).padStart(2,'0')).join('-');
+}
+for(let t=Date.UTC(startYear,0,1);t<Date.UTC(endYear+1,0,1);t+=86400000){
+ const iso=new Date(t).toISOString().slice(0,10);
+ dataset.push({Date:iso,Fixed:fixedKey(iso)});
+}
+const requests=new Map();
+function asset(path,consume){
+ if(!requests.has(path)){
+  const request=fetch(path).then(response=>{
+   if(!response.ok)throw Error(path+' ('+response.status+')');
+   return consume(response);
+  }).catch(error=>{requests.delete(path);throw error});
+  requests.set(path,request);
+ }
+ return requests.get(path);
+}
+function jsonFile(path){return asset(path,response=>response.json())}
+function loadCatalog(month){
+ return asset(month?'saints/'+month+'.json':'catalog.json',async response=>{
+  const catalog=await response.json();
+  Object.assign(directory.People,catalog.People);
+  Object.assign(directory.Lives,catalog.Lives);
+  for(const life of Object.values(catalog.Lives)){
+   if(life.Fixed)(prologue[life.Fixed]??={Lives:[]}).Lives.push(life);
+  }
+ });
+}
+function allCatalogs(){
+ return Promise.all(Array.from({length:12},(_,i)=>loadCatalog(String(i+1).padStart(2,'0'))));
+}
+function loadYear(y){
+ return Promise.all(Array.from({length:12},(_,i)=>loadMonth(y+'-'+String(i+1).padStart(2,'0'))));
+}
+function loadMonth(month){
+ return asset('months/'+month+'.json',async response=>{
+  const data=await response.json();
+  for(const d of data.Days){
+   const slot=byDate.get(d.Date);
+   if(!slot||slot.Fixed!==d.Fixed)throw Error('Calendar mismatch on '+d.Date);
+   Object.assign(slot,d);
+  }
+  Object.assign(directory.Dates,data.Dates);
+  Object.assign(easternDaily,data.Eastern);
+ });
+}
+function loadFixed(fixed){
+ return asset('days/'+fixed+'/',async response=>{
+  const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+  if(doc.querySelector('main')?.dataset.fixed!==fixed)throw Error('Missing Julian day '+fixed);
+  fixedPages.set(fixed,doc);
+ });
+}
+function loadChapter(book,ch){
+ const block=Math.floor((Number(ch)-1)/scripture.ChaptersPerFile);
+ return asset('bible/'+book+'-'+block+'.json',async response=>{
+  for(const [edition,chapters] of Object.entries(await response.json())){
+   const books=scripture.Editions[edition]??={};
+   Object.assign(books[book]??={},chapters);
+  }
+ });
+}
+function prepareDay(d,record){
+ const fixed=new Set([d.Fixed]);
+ const people=daySaints(d);
+ if(record?.URI.startsWith('#saint/'))people.set(record.URI.slice(7),[]);
+ if(record?.Fixed)fixed.add(record.Fixed);
+ for(const key of people.keys())for(const id of bySaint[key].Lives||[]){
+  const life=directory.Lives[id];
+  if(life.Fixed)fixed.add(life.Fixed);
+ }
+ const jobs=new Set([...fixed].map(loadFixed));
+ if(record?.URI.startsWith('#saint/'))jobs.add(loadYear(d.Date.slice(0,4)));
+ const refs=dayLessons(d).map(item=>item.ref);
+ for(const r of d.Readings||[])refs.push(r.Epistle,r.Gospel);
+ for(const l of d.Orthocal.Readings||[])refs.push(l.Display);
+ for(const ref of refs){
+  const p=passages[ref];
+  if(!p)continue;
+  for(const key of [...p.En,...p.Sr||[],...p.El||[]]){
+   if(key.startsWith('# '))continue;
+   const [book,ch]=key.split('.');
+   jobs.add(loadChapter(book,ch));
+  }
+ }
+ return Promise.all(jobs);
+}
+const defaultRegion={{.RegionID}};
+let year=startYear,region;
+const byDate=new Map(dataset.map(x=>[x.Date,x]));
+const $=s=>document.querySelector(s), id=s=>document.getElementById(s);
+const modal=id('modal'),body=id('body'),panel=id('panel'),grid=id('grid'),month=id('month');
+const tabs=[...document.querySelectorAll('.tabs button')];
+const colors={'Fast':['Fast','#aa5551'],'Fast: Strict fast':['Strict fast','#643354'],'Fast: wine & oil':['Wine & oil','#c38c36'],'Fast: fish, wine, & oil':['Fish, wine & oil','#387d82'],'Fast: dairy, fish, wine, & oil':['Dairy, fish, wine & oil','#8d78ad'],'Fast free':['Fast free','#6b874f']};
+const serbianFast={'мрс':'No fast','уље':'Oil','вода':'Water','риба':'Fish','б.мрс':'White fast','✱':'See source'};
+const local=d=>new Date(d.Date+'T12:00:00');
+const fmt=(t,opts)=>t.toLocaleDateString('en-US',opts);
+const today=byDate.get(civilKey(new Date()));
+let current,active=0;
+function add(parent,tag,text,cls){
+ const node=document.createElement(tag);node.textContent=text??'';
+ if(cls)node.className=cls;parent.append(node);return node;
+}
+function entry(parent,title,fn){
+ const r=add(parent,'button',title,'entry');
+ r.insertAdjacentHTML('beforeend','<svg class="icon" aria-hidden="true"><use href="#book"/></svg>');
+ r.onclick=fn;
+}
+function block(p,title){
+ const b=add(p,'div','','block');add(b,'small',title);return b;
+}
+function more(p,title){const d=add(p,'details');add(d,'summary',title);return d}
+function openBox(title){
+ id('title').textContent=title;body.replaceChildren();
+ if(!modal.open)modal.showModal();modal.scrollTop=0;
+}
+id('close').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
+function external(parent,label,href,cls){
+ const link=add(parent,'a',label+' ↗',cls);
+ link.href=href;link.target='_blank';link.rel='noopener noreferrer';
+}
+function internal(parent,label,record,cls){
+ const link=add(parent,'a',label,cls);
+ link.href=record.URI;
+ return link;
+}
+function related(records,items,title,label){
+ if(!records?.length)return;
+ const box=block(body,title);box.classList.add('related');
+ for(const key of records)internal(box,label(items[key]),items[key],'entry');
+}
+function viewIcon(icon){
+ openBox(icon.Title);
+ const img=add(body,'img','','fullIcon');
+ img.src=icon.Image;img.alt=icon.Title;
+ add(body,'p',icon.Credit,'iconCredit');
+ const source=add(body,'p',icon.Rights+' · ','muted iconCredit');
+ external(source,'Wikimedia Commons',icon.Source);
+ related(icon.Subjects,bySaint,'Depicted',saintName);
+ related(icon.Lives,directory.Lives,'Related lives',lifeName);
+}
+function dayIcons(d){
+ const box=id('icons');box.replaceChildren();
+ const ids=new Set(feastYears[year].filter(f=>f.Date===d.Date).map(f=>media.Feasts[f.Name]));
+ // A portrait associated with today's account may have no planner feast.
+ for(const key of directory.Dates[d.Date].Prologue){
+  for(const id of bySaint[key].Lives){
+   const life=directory.Lives[id];
+   if(life.Fixed===d.Fixed)for(const img of life.Media||[])if(!icons[img].Feast)ids.add(img);
+  }
+ }
+ for(const key of ids){
+  const icon=icons[key], button=add(box,'button'),img=add(button,'img');
+  button.title='Enlarge icon · '+icon.Title;button.setAttribute('aria-label',button.title);
+  img.alt=icon.Title;img.src=icon.Image;
+  button.onclick=()=>navigate(icon);
+ }
+}
+let language='En';
+
+function provenance(parent,id){
+ const m=translations[id];
+ const box=more(parent,'Edition, rights and source');
+ add(box,'p',m.Title+' · '+id);
+ add(box,'p',m.Rights);
+ add(box,'p',m.Publisher+' · USFX · '+m.Source,'muted');
+ add(box,'p',m.Notice,'muted');
+ add(box,'p','Source XML SHA-256 · '+m.SHA256,'muted');
+}
+function editionFor(reading,lang){
+ return lang==='Sr'?'srp1868':lang==='El'?'grcbyz':reading.Sr?'eng-web':'eng-lxx2012';
+}
+function verseText(edition,key){
+ const [book,ch,v]=key.split('.');
+ return scripture.Editions[edition]?.[book]?.[ch]?.[v];
+}
+function renderVerse(parent,edition,key,showBook=false,inline=false){
+ const [book,ch,v]=key.split('.');
+ const text=verseText(edition,key);
+ if(!text)return add(parent,'p',scripture.Books[book]+' '+ch+':'+v+' is absent from this edition.','rubric');
+ const note=text.startsWith('† ');
+ if(inline&&parent.childElementCount)parent.append(' ');
+ const p=add(parent,inline?'span':'p','',note?'rubric':inline?'':'text');
+ p.lang=translations[edition].Language;
+ p.dataset.verse=edition+'.'+key;
+ add(p,'sup',(showBook?scripture.Books[book]+' ':'')+(inline&&!showBook?'':ch+':')+v);
+ p.append(note?'WEB textual note · '+text.slice(2):text);
+ return p;
+}
+function availableEditions(r){
+ return Object.keys(translations).filter(id=>scripture.Editions[id]?.[r.book]?.[r.chapter]);
+}
+function verseNumbers(r){
+ const numbers=availableEditions(r).flatMap(id=>Object.keys(scripture.Editions[id][r.book][r.chapter]));
+ return [...new Set(numbers.map(Number))].sort((a,b)=>a-b);
+}
+function referenceLabel(r){
+ const label=scripture.Books[r.book]+' '+r.chapter;
+ if(r.from==null&&r.to==null)return label;
+ const verses=verseNumbers(r);
+ const from=r.from??verses[0],to=r.to??verses.at(-1);
+ return label+':'+from+(to===from?'':'–'+to);
+}
+async function fetchRanges(ranges){
+ await Promise.all(ranges.map(r=>loadChapter(r.book,r.chapter)));
+}
+function showRanges(page,ranges,preferred){
+ page.replaceChildren();
+ if(ranges.some(r=>availableEditions(r).includes('eng-lxx2012')) && ranges.some(r=>availableEditions(r).includes('eng-web')))add(page,'p','Old Testament passages use the English Septuagint.','muted');
+ for(const r of ranges){
+  const ids=availableEditions(r);
+  const edition=ids.includes(preferred)?preferred:ids[0];
+  const numbers=verseNumbers(r);
+  const from=r.from??numbers[0],to=r.to??numbers.at(-1);
+  const section=add(page,'div','','scriptureResult');
+  add(section,'h3',referenceLabel(r));
+  add(section,'small',translations[edition].Title);
+  if(from<numbers[0]||from>numbers.at(-1)||to>numbers.at(-1)){
+   add(section,'p','Choose verses '+numbers[0]+'–'+numbers.at(-1)+' for this chapter.','rubric');
+   continue;
+  }
+  if(r.book==='ROM'&&[14,16].includes(r.chapter))add(section,'p','The doxology is Romans 16:25–27 in Serbian and 14:24–26 in English and Greek.','muted');
+  for(let n=from;n<=to;n++)renderVerse(section,edition,[r.book,r.chapter,n].join('.'));
+  provenance(section,edition);
+ }
+}
+function browseBible(query='',edition=''){
+ const url=new URL('bible/',location.href);
+ if(query)url.searchParams.set('q',query);
+ if(edition)url.searchParams.set('edition',edition);
+ try{sessionStorage.setItem('oc-calendar',location.search+'#'+current.Date)}catch{}
+ location.assign(url);
+}
+id('bible').onclick=()=>browseBible();
+function languages(parent,select){
+ const choices=add(parent,'div','','languages');
+ choices.setAttribute('role','group');choices.setAttribute('aria-label','New Testament language');
+ for(const [lang,label] of Object.entries({En:'English',Sr:'Српски',El:'Ελληνικά'})){
+  const button=add(choices,'button',label);
+  button.value=lang;button.lang=lang.toLowerCase();
+  button.setAttribute('aria-pressed',language===lang);
+  button.onclick=()=>{
+   language=lang;
+   for(const b of choices.children)b.setAttribute('aria-pressed',b.value===lang);
+   select();
+  };
+ }
+}
+function passageText(verses,ref,inline){
+ const reading=passages[ref],nt=!!reading.Sr,lang=nt?language:'En';
+ const edition=editionFor(reading,lang);
+ const heading=add(verses,'div','','edition');
+ add(heading,inline?'span':'small',translations[edition].Title,inline?'muted':'');
+ const browse=()=>browseBible(verseQuery(reading[lang],scripture.Books),edition);
+ if(inline)add(heading,'button','Open in Bible').onclick=browse;
+  if(ref.includes('Composite'))add(verses,'p','Biblical parallels for study. The liturgical composite may rearrange, abridge or adapt these verses.','rubric');
+  const target=lang==='El'?reading.GreekReference:lang==='En'?reading.Reference:null;
+  if(target)add(verses,'p','Shown in this edition · '+target,'muted');
+  if(lang==='El'&&ref.startsWith('Mark 7:')&&target)add(verses,'p','This Greek edition has no separate verse at Mark 7:16.','rubric');
+  if(!nt&&reading.En.some(key=>!key.startsWith('# ')&&verseText(edition,key).includes('⌃')))add(verses,'p','The mark ⌃ after “you” indicates a plural address.','muted');
+ let book='',chapter='',para;
+ for(const key of reading[lang]){
+  if(key.startsWith('# ')){add(verses,'h3',key.slice(2));book='';para=null;continue}
+  const [code,ch]=key.split('.');
+  const change=!!book&&(book!==code||chapter!==ch);
+  if(inline&&(!para||change||para.textContent.length>540))para=add(verses,'p','','text');
+  renderVerse(inline?para:verses,edition,key,change,inline);
+  book=code;chapter=ch;
+ }
+ provenance(verses,edition);
+ if(!inline)entry(verses,'Open in Bible',browse);
+}
+function passage(ref){
+ openBox(ref);
+ if(passages[ref].Sr)languages(body,display);
+ const verses=add(body,'div');
+ function display(){
+  verses.replaceChildren();
+  passageText(verses,ref,false);
+  modal.scrollTop=0;
+ }
+ display();
+}
+const credit='The Prologue from Ochrid · St. Nikolai Velimirović · English translation by Marcian Sakarya, ochrid.com · CC BY-SA 4.0';
+function showOffice(d,office){
+ const book=offices.Books[office.URI.split('/')[1]];
+ openBox(office.Title);
+ add(body,'small',id('date').textContent);
+ add(body,'p',book.Title+' · '+book.Coverage,'muted');
+ add(body,'p','For prayer at home. Follow your parish’s guidance on the rule, bows and prostrations.','rubric');
+ const sections=office.Text;
+ const picker=add(body,'select','','chooser');picker.setAttribute('aria-label','Jump to prayer');
+ add(picker,'option','Beginning of the rule');
+ const targets=[body];
+ for(const p of sections){
+ if(p.Kind==='heading'){
+ targets.push(add(body,'h3',p.Text));add(picker,'option',p.Text);
+ }else{
+ let text=p.Text;
+ if(text.includes('three prostrations')&&(local(d).getDay()===0||d.Cycle==='Pentecostarion'))text='Stand quietly for a few moments, then say:';
+ add(body,'p',text,p.Kind==='rubric'?'rubric':'text');
+ }
+ }
+ picker.onchange=()=>{modal.scrollTop+=targets[picker.selectedIndex].getBoundingClientRect().top-body.getBoundingClientRect().top-modal.scrollTop};
+ add(body,'p',book.Rights,'muted');
+ references(new Set([book.Source]));
+}
+function pretty(s){return s.toLowerCase().replace(/(^|[ (–-])([a-z])/g,(_,sp,c)=>sp+c.toUpperCase())}
+function prose(parent,text){
+ for(const para of text.split(/\n\s*\n/)){
+  const h=para.startsWith('###');
+  add(parent,h?'h3':'p',para.replace(/^#+ /,'').replace(/\*+/g,'').trim(),h?'':'text prose');
+ }
+}
+function chapter(d,title){
+ openBox(title);
+ add(body,'small','The Prologue of Ohrid · '+julian(d));
+ appendSection(body,d.Fixed,title);add(body,'p',credit,'muted');
+}
+const bySaint=directory.People;
+const saintName=p=>p.Name===p.Name.toUpperCase()?pretty(p.Name):p.Name;
+const witnesses={Eastern:'Eastern America',Prologue:'Prologue of Ohrid',Orthocal:'Orthocal',Serbian:'Serbian calendar'};
+function daySaints(d){
+ const rows=directory.Dates[d.Date], result=new Map();
+ for(const source of ['Eastern','Prologue','Orthocal','Serbian']){
+  if(source==='Eastern'&&!dailySource(d))continue;
+  for(const key of rows[source]||[]){
+   if(bySaint[key]?.Kind==='rubric')continue;
+   if(!result.has(key))result.set(key,[]);
+   result.get(key).push(witnesses[source]);
+  }
+ }
+ return result;
+}
+const lifeName=l=>l.Fixed?pretty(l.Heading):l.Heading;
+function artwork(ids,parent=body){
+ if(!ids?.length)return;
+ const gallery=add(parent,'div','','artwork');
+ for(const id of ids){
+  const icon=icons[id],a=internal(gallery,'',icon,'saintIcon'),img=add(a,'img');
+  img.src=icon.Image;img.alt=icon.Title;a.title='Enlarge · '+icon.Title;
+ }
+}
+function authority(person){
+ if(!person.Wikidata&&!person.LCCN)return;
+ const list=more(body,'Name authority');list.className='references';
+ for(const [lang,label] of [['en','English'],['sr','Serbian']]){
+  const form=person.Forms?.[lang];
+  if(form)add(list,'p',label+' · '+form).lang=lang;
+ }
+ if(person.Wikidata)external(list,'Wikidata · '+person.Wikidata,'https://www.wikidata.org/entity/'+person.Wikidata,'wiki');
+ if(person.LCHeading)add(list,'p','LC heading · '+person.LCHeading);
+ if(person.LCCN)external(list,'Library of Congress · '+person.LCCN,'https://id.loc.gov/authorities/names/'+person.LCCN);
+ if(person.Wikidata)external(list,'Wikidata revision '+person.Revision,'https://www.wikidata.org/wiki/Special:PermanentLink/'+person.Revision);
+}
+function references(links){
+ if(!links.size)return;
+ const list=more(body,'External references');list.className='references';
+ for(const href of links){
+  const url=new URL(href);
+  const title=url.hostname==='github.com'?'Prologue of Ohrid · '+url.pathname.split('/').pop().slice(0,5)+' Julian':url.hostname==='www.holytrinityorthodox.com'?'Holy Trinity · '+url.pathname.split('/').slice(-2).join(' / '):url.hostname.replace(/^www\./,'');
+  external(list,title,href);
+ }
+}
+function lifeCredit(l){
+ if(!l.Fixed)return 'Editorial summary';
+ const [m,n]=l.Fixed.split('-').map(Number);
+ return 'Prologue of Ohrid · '+fmt(new Date(2000,m-1,n),{month:'long',day:'numeric'})+' Julian';
+}
+function appendSection(parent,fixed,key){
+ const content=fixedPages.get(fixed).getElementById(key).querySelector('div');
+ parent.append(content.cloneNode(true));
+}
+function lifeText(parent,l){
+ if(l.Note)add(parent,'p',l.Note,'muted');
+ if(l.Fixed)appendSection(parent,l.Fixed,l.URI.slice(6));else prose(parent,l.Text);
+}
+function renderLife(l){
+ add(body,'small',lifeCredit(l));
+ lifeText(body,l);
+}
+function lifeProfile(l){
+ openBox(lifeName(l));
+ artwork(l.Media);renderLife(l);
+ if(l.Fixed)add(body,'p',credit,'muted');
+ related(l.Subjects,bySaint,'In this account',saintName);
+ references(new Set([l.Source,...l.References||[]].filter(Boolean)));
+}
+function saintProfile(d,key){
+ const person=bySaint[key];
+ openBox(saintName(person));
+ if(person.Kind)add(body,'small',({collective:'Collective commemoration',icon:'Icon',rubric:'Service instruction',observance:'Observance',feast:'Feast'})[person.Kind]||person.Kind);
+ const sources=daySaints(d).get(key);
+ if(sources){
+  add(body,'small',fmt(local(d),{month:'long',day:'numeric',year:'numeric'}));
+  add(body,'p',sources.join(' · '),'muted');
+ }
+ artwork(person.Media);
+ if(person.Aliases)add(body,'p',person.Aliases.join(' · '),'muted');
+ const lives=(person.Lives||[]).map(id=>directory.Lives[id]);
+ const links=new Set(person.References);
+ for(const l of lives.sort((a,b)=>(b.Fixed===d.Fixed)-(a.Fixed===d.Fixed))){
+  internal(add(body,'h3'),lifeName(l),l);
+  renderLife(l);
+  if(l.Source)links.add(l.Source);
+  for(const ref of l.References||[])links.add(ref);
+  if(l.Subjects.length>1)related(l.Subjects.filter(k=>k!==key),bySaint,'Also in this account',saintName);
+ }
+ if(lives.some(l=>l.Fixed))add(body,'p',credit,'muted');
+ if(!lives.length)add(body,'p','The calendar records this commemoration. No verified life is attached yet.','rubric');
+ const other=dataset.filter(x=>x.Date.startsWith(String(year))&&x.Date!==d.Date&&daySaints(x).has(key));
+ if(other.length){
+  const dates=block(body,'Other commemorations in '+year);
+  for(const x of other)entry(dates,fmt(local(x),{month:'long',day:'numeric'})+' · '+daySaints(x).get(key).join(', '),()=>{modal.close();active=0;choose(x,true)});
+ }
+ authority(person);
+ references(links);
+}
+function saintLink(parent,key,cls){
+ const person=bySaint[key];
+ const link=internal(parent,saintName(person),person,cls);
+ link.dataset.saint=key;
+ return link;
+}
+function saintList(d,parent){
+ const people=daySaints(d);
+ const b=block(parent,'Saints and commemorations · '+julian(d)+' Julian');
+ b.classList.add('saintsBlock');
+ const accounts=new Set();
+ const names=[];
+ for(const key of people.keys()){
+  const lives=bySaint[key].Lives;
+  if(!lives?.length||parent===body)names.push(key);
+  else for(const id of lives)accounts.add(id);
+ }
+ // A shared account appears once, even when several of its subjects are
+ // commemorated today. Give the book's entries for this Julian date priority.
+ const ordered=[...accounts].map(id=>directory.Lives[id]).sort((a,b)=>(b.Fixed===d.Fixed)-(a.Fixed===d.Fixed));
+ const listed=new Set();
+ for(const l of ordered){
+  const article=add(b,'div','','account');
+  article.dataset.life=l.URI;
+  const subjects=l.Subjects.filter(key=>people.has(key));
+  const heading=add(article,'h3');
+  const unlisted=subjects.filter(key=>!listed.has(key));
+  if(l.Subjects.length===1&&unlisted.length){
+   saintLink(heading,subjects[0],'saint');
+  }else{
+   internal(heading,lifeName(l),l);
+   const links=unlisted.length&&add(article,'p','','subjects');
+   for(const key of unlisted){
+    if(links.childElementCount)links.append('; ');
+    saintLink(links,key,'saint');
+   }
+  }
+  for(const key of unlisted)listed.add(key);
+  const meta=add(article,'div','','muted');
+  internal(meta,lifeCredit(l),l);
+  const sources=new Set(subjects.flatMap(key=>people.get(key)));
+  sources.delete(witnesses.Prologue);
+  if(sources.size)meta.append(' · '+[...sources].join(' · '));
+  artwork(l.Media,article);
+  lifeText(article,l);
+ }
+ if(ordered.some(l=>l.Fixed))add(b,'p',credit,'muted');
+ if(names.length&&parent!==body)add(b,'small','Other commemorations · names only','namesOnly');
+ for(const key of names){
+  const row=add(b,'div','','nameRow');
+  saintLink(row,key,'saint');
+  add(row,'span',people.get(key).join(' · '),'muted');
+ }
+}
+function dailyBook(d,parent){
+ const c=block(parent,'From the Prologue');
+ for(const part of ['Hymn','Reflection','Contemplation','Homily'])entry(c,part,()=>chapter(d,part));
+ add(c,'p',credit,'muted');
+}
+function reading(p,l){
+ const button=!!passages[l.Display];
+ const r=add(p,button?'button':'div','','reading');
+ add(r,'span',l.Source,'kind');
+ const line=add(r,'div');
+ add(line,'span',l.Display);
+ if(l.Description)add(line,'div',l.Description,'muted');
+ if(button){
+ r.onclick=()=>passage(l.Display);
+ r.insertAdjacentHTML('beforeend','<svg class="icon" aria-hidden="true"><use href="#book"/></svg>');
+ }
+}
+function dailySource(d){return context.value==='eastern-america'?easternDaily[d.Date]:null}
+function diocesanLessons(d,parent){
+ const daily=dailySource(d);
+ if(!daily)return;
+ const b=more(parent,'Diocesan daily calendar · Scripture');
+ for(const r of daily.Readings||[]){
+  const label=[r.Reference,r.Service].filter(Boolean).join(' · ');
+  if(passages[r.Reference])entry(b,label,()=>passage(r.Reference));
+  else add(b,'p',label,'muted');
+ }
+ add(b,'p','Eastern America · Daily calendar. Citations may include other services. Select a reference to read the available local editions.','muted');
+}
+// Preserve the selected appointments first. Identical passages can have
+// different punctuation or more than one service and source.
+function dayLessons(d){
+ const parish=d.Readings?.find(r=>r.Scope==='parish');
+ const rows=parish?d.Local:d.General;
+ const seen=new Map();
+ function include(ref,kind,source,primary=false){
+  const reading=passages[ref];
+  const key=reading?JSON.stringify([reading.En,reading.Sr,reading.El]):ref;
+  if(!seen.has(key))seen.set(key,{ref,kind,primary,sources:new Set()});
+  const item=seen.get(key);
+  item.sources.add(source);
+ }
+ for(const l of rows||[])include(l.Display,[l.Source,l.Description].filter(Boolean).join(' · '),parish?.Source||d.Authority,true);
+ if(d.Matins)include(d.Matins,'Matins Gospel','Serbian calendar');
+ let heading='';
+ for(const r of dailySource(d)?.Readings||[]){
+  if(!r.Source&&!/\d/.test(r.Reference)){heading=r.Reference;continue}
+  const label=[heading,r.Service].filter(Boolean).join(' · ');
+  include(r.Reference,label||'Diocesan reading',['Eastern America',label].filter(Boolean).join(' · '));
+ }
+ for(const l of d.Extra||[])include(l.Display,[l.Source,l.Description].filter(Boolean).join(' · '),'Orthocal · Julian');
+ return [...seen.values()];
+}
+function dailyView(d){
+ const lessons=dayLessons(d);
+ const tools=add(panel,'div','','readerTools');
+ if(lessons.some(x=>passages[x.ref]?.Sr))languages(tools,display);
+ const jump=add(tools,'button','Saints ↓','jump');
+ jump.onclick=()=>{const b=panel.querySelector('.saintsBlock');b.tabIndex=-1;b.focus({preventScroll:true});b.scrollIntoView()};
+ const main=add(panel,'div','','primaryReadings');
+ if(!lessons.some(x=>x.primary))add(panel,'p',d.Orthocal.service_notes?.includes('No Liturgy')?'No Liturgy · Orthocal':'No separate Liturgy pair listed.','muted');
+ if(d.Decision)add(panel,'p',d.Decision.Note,'muted');
+ const moreLessons=add(panel,'div','','moreReadings');
+ function display(){
+  main.replaceChildren();moreLessons.replaceChildren();
+  for(const {ref,kind,primary,sources} of lessons){
+   const b=add(primary?main:moreLessons,'div','','lection');
+   add(b,'small',kind);
+   add(b,'h3',ref);
+   add(b,'p',[...sources].join(' · '),'muted');
+   if(passages[ref])passageText(b,ref,true);
+   else add(b,'p','Only the citation is available. Please check the reference with your parish.','rubric');
+  }
+ }
+ display();
+ saintList(d,panel);
+ if(lessons.some(x=>!x.primary)&&lessons.some(x=>x.primary)){
+  const next=add(panel,'button','Additional readings ↓','jump');
+  next.onclick=()=>moreLessons.scrollIntoView();
+  panel.append(moreLessons);
+ }
+ dailyBook(d,panel);
+ if(d.Orthocal.Feasts?.length)add(block(panel,'Feasts · Orthocal'),'p',d.Orthocal.Feasts.join(' · '));
+}
+function services(d){
+ const b=block(panel,'Liturgical cycle');
+ add(b,'p','Pascha · '+d.Pascha+'  ·  '+d.Cycle);
+ for(const note of d.Orthocal.service_notes||[])add(b,'p','Orthocal · '+note);
+ const c=block(panel,'Service index');
+ add(c,'p','Book and service titles are listed for reference. Your parish determines which services are celebrated.','muted');
+ for(const [title,docs] of [['Menaion · '+julian(d),d.FixedServices],[d.Cycle,d.MovableServices],['Octoechos · Tone '+d.Tone,d.ToneServices]]){
+ if(!docs?.length)continue;
+ const b=block(panel,title);for(const x of docs)add(b,'p',x.Title||x);
+ }
+}
+function sources(d){
+ const s=d.Orthocal;
+ const b=block(panel,region.Name);
+ if(d.Event)add(b,'p',d.Event.Title);
+ if(context.value==='eastern-america'&&(d.annual||dailySource(d)))donationLink(b);
+ for(const key of directory.Dates[d.Date].Eastern||[]){
+  if(dailySource(d)&&bySaint[key].Kind==='rubric')add(b,'p',bySaint[key].Name,'rubric');
+ }
+ if(d.annual)add(b,'p',[d.headline,d.fasting||'No fasting notation'].filter(Boolean).join(' · '));
+ else add(b,'p','Shared reference only. No verified local daily schedule is available.');
+ if(d.Decision)add(b,'p',d.Decision.Mode+' · '+d.Decision.Note+' · '+d.Decision.Source);
+ if(dailySource(d)){
+ const list=block(panel,'Eastern America · Daily calendar');
+ for(const name of dailySource(d).Commemorations)add(list,'p',name);
+ diocesanLessons(d,list);
+ }
+ if(d.Serbian.Source){
+ const c=block(panel,'Crkveni kalendar · Serbian reference');
+ add(c,'p',d.Serbian.Commemorations).lang='sr-Cyrl';
+ add(c,'p','Fasting · '+(serbianFast[d.Serbian.Fast]||'No specific allowance')+' ('+d.Serbian.Fast+')');
+ }
+ for(const r of d.Readings||[]){
+ const a=block(panel,r.Scope==='parish'?r.Source:'Serbian Sunday readings');
+ reading(a,{Source:'Epistle',Display:r.Epistle});reading(a,{Source:'Gospel',Display:r.Gospel});
+ }
+ const a=block(panel,'Orthocal · Slavic Julian');
+ add(a,'p',[...s.Titles||[],...s.Feasts||[],...s.Saints||[]].join(' · '));
+ add(a,'p',[s.fast_level_desc,s.fast_exception_desc].filter(Boolean).join(' · '));
+ for(const r of s.Readings)if(['Epistle','Gospel'].includes(r.Source)||r.Source.includes('Matins Gospel'))reading(a,r);
+}
+function show(i){
+ active=i;tabs.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ panel.replaceChildren();[dailyView,services,sources][i](current);
+}
+tabs.forEach((b,i)=>b.onclick=()=>show(i));
+$('#fast button').onclick=()=>show(2);
+function julian(d){return fmt(new Date(2000,d.Orthocal.Month-1,d.Orthocal.Day),{month:'long',day:'numeric'})}
+const calendar=id('calendar');
+function choose(d,focusDay=false){
+ if(!d)return;
+ if(calendar.open)calendar.close();
+ if(location.hash==="#"+d.Date)render();else location.hash=d.Date;
+ if(focusDay&&innerWidth<=860)id('day').scrollIntoView({block:'start'});
+}
+function stepDay(delta){
+ const d=local(byDate.get(location.hash.slice(1))||current);d.setDate(d.getDate()+delta);
+ choose(byDate.get(civilKey(d)));
+}
+id('backDay').onclick=()=>stepDay(-1);
+id('forwardDay').onclick=()=>stepDay(1);
+for(const name of ['today','calendarToday']){
+ id(name).hidden=!today;
+ id(name).onclick=()=>choose(today,true);
+}
+function jump(n){
+ const first=new Date(Number(id('year').value),n,1);
+ drawMonth(first.getFullYear(),first.getMonth());
+}
+month.onchange=()=>jump(month.selectedIndex);
+id('prev').onclick=()=>jump(month.selectedIndex-1);
+id('next').onclick=()=>jump(month.selectedIndex+1);
+id('year').onchange=()=>jump(month.selectedIndex);
+for(let i=0;i<12;i++)add(month,'option',fmt(new Date(2000,i,1),{month:'long'}));
+for(let i=startYear;i<=endYear;i++)add(id('year'),'option',i);
+id('openCalendar').onclick=()=>{
+ drawMonth(year,local(current).getMonth());
+ calendar.showModal();calendar.scrollTop=0;
+ grid.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
+};
+id('dismissCalendar').onclick=()=>calendar.close();
+calendar.onclick=e=>{if(e.target===calendar){const r=calendar.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)calendar.close()}};
+const fastMap={'мрс':'Fast free','риба':'Fish','уље':'Oil','вода':'Water','б.мрс':'White fast','✱':'No specific allowance'};
+Object.assign(colors,{'Wine':['Wine','#987634'],'Caviar':['Wine, oil and caviar','#287666'],'Meat fast':['Meat fast','#8d78ad'],'Fish':['Fish','#387d82'],'Oil':['Oil','#c38c36'],'Water':['Water','#aa5551'],'White fast':['White fast','#8d78ad']});
+function regional(d){
+ const a=region.Annual[d.Date],event=region.Events?.[d.Date];
+ const row=region.Decisions[d.Date]||d;
+ let fasting=a?.fasting,from='Diocese';
+ if(!a){
+  if(d.Serbian.Fast){fasting=fastMap[d.Serbian.Fast];from='Serbian reference'}
+  else{
+   const s=d.Orthocal;
+   fasting=({'No Fast':'Fast free'})[s.fast_level_desc]||({'Fish, Wine and Oil are Allowed':'Fast: fish, wine, & oil','Wine and Oil are Allowed':'Fast: wine & oil','Fast Free':'Fast free','Strict Fast':'Fast: Strict fast','Strict Fast (Wine and Oil)':'Fast: wine & oil','Wine, Oil and Caviar are Allowed':'Caviar','Wine is Allowed':'Wine','Meat Fast':'Meat fast'})[s.fast_exception_desc]||'Fast';
+   from='Orthocal projection';
+  }
+ }
+ return {...row,headline:a?.headline,fasting,from,annual:!!a,Event:event};
+}
+const context=id('context');
+function restore(){
+ let saved;
+ try{saved=localStorage.getItem('serbian-diocese')}catch{}
+ const value=new URLSearchParams(location.search).get('diocese')||saved||defaultRegion;
+ context.value=Object.hasOwn(regions,value)?value:defaultRegion;
+}
+context.onchange=()=>{
+ try{localStorage.setItem('serbian-diocese',context.value)}catch{}
+ if(location.protocol!=='file:'){
+ const url=new URL(location.href);url.searchParams.set('diocese',context.value);history.replaceState(null,'',url);
+ }
+ render();
+};
+if(location.protocol!=='file:')window.onpopstate=restore;
+for(const w of ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'])add(id('week'),'span',w);
+function dot(p,color){add(p,'i').style.setProperty('--dot',color||'transparent')}
+let monthRequest=0;
+async function drawMonth(y,m){
+ id('year').value=String(y);
+ month.selectedIndex=m;id('prev').disabled=m===0&&y===startYear;id('next').disabled=m===11&&y===endYear;
+ const token=++monthRequest;
+ const focus=grid.contains(document.activeElement);
+ grid.replaceChildren();
+ const prefix=y+'-'+String(m+1).padStart(2,'0');
+ if(!byDate.get(prefix+'-01')?.Orthocal){
+  try{await loadMonth(prefix)}catch(error){
+   if(token===monthRequest)add(grid,'button','Retry').onclick=()=>drawMonth(y,m);
+   return;
+  }
+ }
+ if(token!==monthRequest)return;
+ const inMonth=dataset.filter(x=>x.Date.startsWith(prefix)).map(regional);
+ const d=inMonth[0];
+ const scope=d.annual?'Eastern America monthly calendar':d.Projected?'Shared Slavic Julian calendar':'Shared Serbian calendar';
+ id('scope').textContent=(d.Projected?'Projected · ':'')+scope+(d.annual?' · A blank day has no fasting notation.':' · Local practice may differ.');
+
+ const start=new Date(y,m,1).getDay();
+ for(let i=0;i<start;i++)add(grid,'span',new Date(y,m,1-start+i).getDate(),'out');
+ for(const x of inMonth){
+ const b=add(grid,'button',local(x).getDate());b.setAttribute('aria-pressed',x.Date===current.Date);
+ if(x.Date===today?.Date)b.setAttribute('aria-current','date');
+ b.title=[x.Date,x.Event?.Title,x.headline,x.fasting||'No fasting notation'].filter(Boolean).join(' · ');
+ b.setAttribute('aria-label',b.title);b.onclick=()=>choose(x,true);
+ if(x.headline||x.Event)add(b,'b','✦');
+ dot(b,colors[x.fasting]?.[1]);
+ }
+ for(let i=1;grid.childElementCount%7;i++)add(grid,'span',i,'out');
+ if(focus)grid.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
+ const legend=id('legend');legend.replaceChildren();
+ for(const [key,[label,color]] of Object.entries(colors))if(inMonth.some(x=>x.fasting===key)){
+ const item=add(legend,'span');dot(item,color);item.append(label);
+ }
+ if(inMonth.some(x=>x.headline||x.Event))add(legend,'span','✦  Diocesan entry').style.color='#896029';
+}
+const fastSentences={
+ 'Fast':'Today is a fast day, with no special allowances listed.',
+ 'Fast: Strict fast':'A strict fast is observed today, without meat, dairy, eggs, fish, wine or oil.',
+ 'Fast: wine & oil':'Wine and oil are allowed today, while the fast from meat, dairy, eggs and fish continues.',
+ 'Fast: fish, wine, & oil':'Fish, wine and oil are allowed today, while the fast from meat, dairy and eggs continues.',
+ 'Fast: dairy, fish, wine, & oil':'Today we abstain from meat, with dairy, fish, wine and oil allowed.',
+ 'Fast free':'Today is fast-free.',
+ 'Water':'Today’s fast calls for food prepared without oil, with no meat, dairy, eggs or fish.',
+ 'Fish':'Fish is allowed during today’s fast.',
+ 'Oil':'Oil is allowed during today’s fast.',
+ 'White fast':'Today we abstain from meat, with dairy and eggs allowed.',
+ 'No specific allowance':'The Serbian calendar gives no specific fasting allowance today.',
+ 'Wine':'Wine is allowed during today’s fast.',
+ 'Caviar':'Wine, oil and caviar are allowed during today’s fast.',
+ 'Meat fast':'Today we abstain from meat.'
+};
+function fastingSentence(d){
+ if(!d.fasting)return 'The diocesan calendar gives no fasting instruction for today.';
+ const sentence=fastSentences[d.fasting]||'The calendar lists a fast today, with local details to be confirmed.';
+ return d.from==='Orthocal projection'?'Projected · '+sentence:sentence;
+}
+// Fragment URIs stay valid on file:// and any hosting path. Keep the
+// originating day in browser history, outside the permanent identifier.
+function navigate(record){
+ history.pushState({date:current.Date},'',record.URI);
+ render();
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#"]');
+ if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const record=resolveRecord(a.hash);
+ if(record){e.preventDefault();navigate(record)}
+});
+function resolveRecord(hash){
+ const match=/^#book\/([a-z0-9-]+)\/([a-z0-9-]+)$/.exec(hash);
+ if(match){
+  const sections=offices.Books[match[1]]?.Sections;
+  return sections&&Object.hasOwn(sections,match[2])?sections[match[2]]:null;
+ }
+ const [,kind,key]=/^#(saint|life|media)\/([a-z0-9-]+)$/.exec(hash)||[];
+ if(kind==='saint'&&directory.Redirects?.[key])return bySaint[directory.Redirects[key]];
+ const records={saint:bySaint,life:directory.Lives,media:icons}[kind];
+ return records&&Object.hasOwn(records,key)?records[key]:null;
+}
+modal.onclose=()=>{
+ if(!modal.open&&resolveRecord(location.hash))history.replaceState(null,'','#'+current.Date);
+};
+let navigation=0;
+function failure(error){
+ console.error(error);
+ if(modal.open)modal.close();
+ const status=id('loading');status.hidden=false;
+ status.scrollIntoView({block:'center'});
+ status.textContent=location.protocol==='file:'?'Open this calendar using make preview.':'The calendar could not load this date. ';
+ add(status,'button','Retry','btn').onclick=()=>location.reload();
+}
+async function render(){
+ const token=++navigation;
+ try{
+ id('loading').hidden=false;
+ id('loading').textContent='Loading the calendar…';
+ if(calendar.open)calendar.close();
+ if(/^#(saint|life|media)\//.test(location.hash)){
+  const [links]=await Promise.all([jsonFile('links.json'),allCatalogs()]);
+  if(token!==navigation)return;
+  Object.assign(directory,links);
+ }
+ const record=resolveRecord(location.hash);
+ const [,key]=(record?.URI||location.hash).split('/');
+ let raw=byDate.get(location.hash.slice(1));
+ if(record){
+  raw=byDate.get(history.state?.date);
+  if(!raw&&record.Fixed)raw=dataset.find(d=>d.Fixed===record.Fixed);
+  if(!raw&&record.Feast)raw=byDate.get(feastYears[startYear].find(f=>f.Name===record.Feast)?.Date);
+  if(!raw&&!record.URI.startsWith('#book/'))raw=byDate.get(directory.First[record.Subjects?.[0]||key]);
+  if(raw?.Date!==current?.Date)active=0;
+ }else if(modal.open)modal.close();
+ raw=raw||today||dataset[0];
+ const nextYear=Number(raw.Date.slice(0,4));
+ await Promise.all([loadMonth(raw.Date.slice(0,7)),loadFixed(raw.Fixed),loadCatalog(raw.Fixed.slice(0,2))]);
+ if(token!==navigation)return;
+ region=regions[context.value];
+ const d=regional(raw);
+ await prepareDay(d,record);
+ if(token!==navigation)return;
+ id('loading').hidden=true;
+ if(record&&current?.Date===d.Date){showRecord(record,key);return}
+ year=nextYear;current=d;
+ id('year').value=String(year);
+ const t=local(d),s=d.Orthocal;
+ id('backDay').disabled=d.Date===dataset[0].Date;
+ id('forwardDay').disabled=d.Date===dataset.at(-1).Date;
+ id('today').disabled=d.Date===today?.Date;
+ id('weekday').textContent=fmt(t,{weekday:'long'});
+ id('date').textContent=fmt(t,{month:'long',day:'numeric',year:'numeric'});
+ id('julian').textContent='Julian · '+julian(d)+', '+s.Year+(d.Tone?' · Tone '+d.Tone:'');
+ const title=d.headline||s.Feasts?.[0]||pretty(fixedPages.get(d.Fixed).querySelector('article h2').textContent);
+ id('headline').textContent=title;
+ dayIcons(d);
+ id('event').hidden=!d.Event;id('event').textContent=d.Event?.Title||'';
+ id('origin').textContent=[d.Projected?'Projected':null,d.headline?'Diocesan calendar':s.Feasts?.length?'Orthocal · Julian':'Prologue of Ohrid'].filter(Boolean).join(' · ');
+ id('subtitle').textContent=(s.Titles||[]).filter(x=>x.toLowerCase()!==title.toLowerCase()).join('; ');
+ $('#fast span').textContent=fastingSentence(d);
+ document.title=title+' · '+id('date').textContent;
+ show(active);
+ if(record)showRecord(record,key);
+ }catch(error){if(token===navigation)failure(error)}
+}
+function showRecord(record,key){
+ if(record.URI.startsWith('#saint/'))saintProfile(current,key);
+ else if(record.URI.startsWith('#life/'))lifeProfile(record);
+ else if(record.URI.startsWith('#book/'))showOffice(current,record);
+ else viewIcon(record);
+ id('close').focus({preventScroll:true});
+}
+id('plan').onclick=()=>{
+ calendar.close();
+ openBox('Feast planner');
+ add(body,'p','Civil dates follow the Julian calendar and Pascha. Local transfers may differ. Beyond the daily calendar, select a feast to see its icon.','muted');
+ const select=add(body,'select','','chooser');select.setAttribute('aria-label','Planner year');
+ for(const y of Object.keys(feastYears))add(select,'option',y);
+ select.value=String(year);
+ const list=add(body,'div');
+ function display(){
+ list.replaceChildren();
+ for(const f of feastYears[select.value]){
+ const d=byDate.get(f.Date);
+ const line=add(list,'button','','entry');
+ add(line,'span',fmt(local(f),{month:'short',day:'numeric'}),'feastDate');
+ add(line,'span',f.Name);
+ if(!d){line.onclick=()=>navigate(icons[media.Feasts[f.Name]]);add(line,'span','Icon','muted')}
+ else{line.onclick=()=>{modal.close();active=0;choose(d,true)};
+ line.insertAdjacentHTML('beforeend','<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>')}
+ }
+ }
+ select.onchange=display;display();
+};
+// Transliteration is only for discovery. The catalogue decides identity.
+const serbianLatin=Object.fromEntries([...'абвгдђежзијклљмнњопрстћуфхцчџш'].map((c,i)=>[c,'a b v g d dj e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split(' ')[i]]));
+const fold=text=>text.toLowerCase().replace(/[а-яђјљњћџ]/g,c=>serbianLatin[c]||c).replaceAll('đ','dj').normalize('NFD').replace(/\p{M}/gu,'');
+id('find').onclick=()=>{
+ openBox('Search '+year);
+ const input=add(body,'input');input.type='search';input.placeholder='Saint, feast, date or Bible reference';input.setAttribute('aria-label','Search calendar entries');
+ const list=add(body,'div');
+ let change=0;
+ async function display(){
+ const token=++change;
+ list.replaceChildren();const q=fold(input.value.trim().replace(/^https?:\/\/(?:www\.wikidata\.org\/(?:entity|wiki)|id\.loc\.gov\/authorities\/names)\//i,''));
+ if(!q){add(list,'p','Try “Sava”, “Pascha”, “Luke 18” or “2026-11-29”.','muted');return}
+ if(/^[^:;]*[a-z].*\d/i.test(q)&&!/^([qn]|nb|no|nr|ns)\d+$/i.test(q)){
+  let parts;
+  try{parts=bibleReferences(input.value,scripture)}
+  catch(error){if(q.includes(':')||q.includes(';'))add(list,'p',error.message,'rubric')}
+  if(parts){
+   entry(list,'Open in Bible',()=>browseBible(input.value,editionFor({Sr:true},language)));
+   const verses=add(list,'div','Loading Scripture…');
+   try{
+    await fetchRanges(parts);
+    if(token!==change)return;
+    showRanges(verses,parts,editionFor({Sr:true},language));
+   }catch(error){verses.textContent='Scripture unavailable. ';add(verses,'button','Retry').onclick=display}
+   const dates=more(list,'Calendar results for '+year);
+   dates.ontoggle=()=>{if(dates.open&&!dates.querySelector('div'))calendarResults(add(dates,'div'),q,token)};
+   return;
+  }
+ }
+ await calendarResults(list,q,token);
+ }
+ async function calendarResults(list,q,token){
+ const status=add(list,'p','Loading the year…','muted');
+ try{await Promise.all([loadYear(year),allCatalogs()])}catch(error){
+  status.textContent='Search unavailable. ';add(status,'button','Retry').onclick=display;return;
+ }
+ if(token!==change)return;
+ status.remove();
+ for(const day of dataset){
+ if(!day.Date.startsWith(String(year)))continue;
+ const d=regional(day);
+ const o=d.Orthocal;
+ const saintHit=[...daySaints(d).keys()].find(key=>{
+  const p=bySaint[key];return [p.Name,p.Wikidata,p.LCCN,...Object.values(p.Forms||{}),...p.Aliases||[]].some(v=>v&&fold(v).includes(q));
+ });
+ const fields=[d.Event?.Title,d.headline,...prologue[d.Fixed].Lives.map(x=>pretty(x.Heading)),...o.Feasts||[],...o.Saints||[],...o.Titles||[],...dailySource(d)?.Commemorations||[],...dailySource(d)?.Readings?.map(r=>r.Reference)||[],d.Serbian.Commemorations,d.Date,fmt(local(d),{month:'long',day:'numeric'}),d.Matins,...(d.Local||d.General||[])?.map(r=>r.Display)||[],...o.Readings.map(l=>l.Display)];
+ const match=saintHit?saintName(bySaint[saintHit]):fields.find(f=>f&&fold(f).includes(q));
+ if(!match)continue;
+ const r=add(list,'button','','result');
+ add(r,'strong',fmt(local(d),{month:'short',day:'numeric'}));add(r,'span',match);
+ r.onclick=()=>{modal.close();active=0;choose(d,true)};
+ }
+ if(!list.childElementCount)add(list,'p','No matches this year.');
+ }
+ input.focus();
+ input.oninput=display;display();
+};
+id('library').onclick=()=>{
+ openBox('Daily library');
+ const b=block(body,id('date').textContent);
+ entry(b,'Browse Scripture by book',()=>browseBible());
+ entry(b,'Scripture readings',()=>{modal.close();show(0);id('day').scrollIntoView()});
+ saintList(current,body);
+ dailyBook(current,body);
+ for(const book of Object.values(offices.Books)){
+  const list=block(body,book.Title);
+  add(list,'p',book.Coverage,'muted');
+  const rule=offices.Rules[region.PrayerRule];
+  const appointed=new Set([rule[current.Morning],rule[current.Evening]]);
+  for(const office of Object.values(book.Sections)){
+   const label=office.Title+(appointed.has(office.URI.slice(6))?' · Selected for this day':'');
+   internal(list,label,office,'entry');
+  }
+ }
+};
+function donationLink(parent){
+ const link=$('footer .donate').cloneNode(true);
+ parent.append(link);
+}
+id('support').onclick=()=>{
+ openBox('Support a calendar source');
+ add(body,'p','The Diocese of Eastern America publishes the monthly calendar and daily commemorations used here. Its donation form opens on Tithe.ly.','text');
+ donationLink(body);
+ add(body,'p','Gifts go to the diocese. This project collects no payments.','muted');
+};
+id('about').onclick=()=>{
+ openBox('About this calendar');
+ add(body,'p',$('.projectNote').textContent);
+ add(body,'p','This is an independent project. It does not speak for the Church or any diocese. Only Eastern America has a complete monthly source here. Other profiles share reference data.');
+ add(body,'p','Serbian Sunday notes and commemorations for 2026 and 2027 come from Crkveni kalendar. Orthocal by Brian Glass supplies Slavic Julian weekday readings and projected schedules. Future diocesan calendars may change.');
+ add(body,'p','Old Testament readings use the Septuagint in English (LXX2012). Composite lections show biblical parallels for study. New Testament readings use the World English Bible Classic, Vuk Karadžić’s Serbian text and the 1904 Patriarchal Greek text with eBible corrections. All four editions are public domain at eBible.org. Verse numbering and textual variants differ between editions. These are study texts for home use.');
+ add(body,'p','Feast icons are historic works from Wikimedia Commons. Select an icon to see its source and credit. They follow the nominal date in the feast planner.');
+ add(body,'p',credit);
+ add(body,'p','Translation source: github.com/ochrid-com/prologue-from-ochrid. Formatting adapted for this reader. Adapted Prologue content is shared under the same license. License: creativecommons.org/licenses/by-sa/4.0/.');
+ add(body,'p','Morning Prayers and Before Sleep follow the public-domain St. Tikhon’s Prayer Book text from Ochrid. The seasonal hymns and Paschal Hours are independent English renderings for home prayer. Services lists book titles only.');
+ add(more(body,'Orthocal, Literata and Inter licenses'),'pre',{{.License}});
+};
+async function start(){
+ const initial=byDate.get(location.hash.slice(1))||today||dataset[0];
+ const [reader]=await Promise.all([
+  jsonFile('reader.json'),loadCatalog(),
+  ...(!location.hash.includes('/')?[loadMonth(initial.Date.slice(0,7)),loadFixed(initial.Fixed),loadCatalog(initial.Fixed.slice(0,2))]:[])
+ ]);
+ offices=reader.Offices;regions=reader.Regions;media=reader.Icons;icons=media.Icons;
+ feastYears=reader.Feasts;translations=reader.Metadata;passages=reader.Passages;
+ scripture.Books=reader.Books;scripture.Chapters=reader.Chapters;scripture.ChaptersPerFile=reader.ChaptersPerFile;
+ restore();
+ window.onhashchange=render;
+ await render();
+}
+document.querySelectorAll('nav,header,main').forEach(el=>el.inert=true);
+start().then(()=>document.querySelectorAll('nav,header,main').forEach(el=>el.inert=!current)).catch(failure);
+</script></body></html>

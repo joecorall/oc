@@ -1,0 +1,42 @@
+{
+  "Books": {
+    "tikhon": {
+      "Title": "St. Tikhon’s Prayer Book",
+      "Kind": "Prayer book",
+      "Language": "en",
+      "Source": "https://app.ochrid.com/prayers/",
+      "Rights": "Public-domain prayer text via Ochrid. Seasonal changes are editorial.",
+      "Coverage": "Morning Prayers and Before Sleep for home use",
+      "Sections": {
+        "morning": {"Title": "Morning Prayers", "File": "prayers.json", "Part": "morning-prayers"},
+        "evening": {"Title": "Before Sleep", "File": "prayers.json", "Part": "before-sleep"},
+        "pascha-morning": {"Title": "Morning Prayers · Paschal season", "File": "prayers.json", "Part": "morning-prayers", "Season": "pascha"},
+        "pascha-evening": {"Title": "Before Sleep · Paschal season", "File": "prayers.json", "Part": "before-sleep", "Season": "pascha"},
+        "ascension-morning": {"Title": "Morning Prayers · Ascension season", "File": "prayers.json", "Part": "morning-prayers", "Season": "ascension"},
+        "ascension-evening": {"Title": "Before Sleep · Ascension season", "File": "prayers.json", "Part": "before-sleep", "Season": "ascension"}
+      }
+    },
+    "horologion": {
+      "Title": "Book of Hours",
+      "Kind": "Horologion",
+      "Language": "en",
+      "Source": "https://slovesitsa.org/chasy/paskha",
+      "Rights": "Traditional prayers in an independent English adaptation for home use.",
+      "Coverage": "Paschal Hours only",
+      "Sections": {
+        "paschal-hours": {"Title": "Paschal Hours", "File": "paschal-hours.json"}
+      }
+    }
+  },
+  "Rules": {
+    "serbian-home": {
+      "morning-prayers": "tikhon/morning",
+      "before-sleep": "tikhon/evening",
+      "bright": "horologion/paschal-hours",
+      "pascha-morning-prayers": "tikhon/pascha-morning",
+      "pascha-before-sleep": "tikhon/pascha-evening",
+      "ascension-morning-prayers": "tikhon/ascension-morning",
+      "ascension-before-sleep": "tikhon/ascension-evening"
+    }
+  }
+}

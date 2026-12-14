@@ -1,0 +1,81 @@
+package main
+
+import (
+	"bytes"
+	"encoding/json"
+	"slices"
+	"strings"
+	"testing"
+)
+
+func TestJulianPage(t *testing.T) {
+	s := site{}
+	life := Life{Heading: "A & B", Text: "First\n\nSecond <script>\n\n### Heading"}
+	book := map[string]PrologueDay{"02-29": {Lives: []Life{life}, Homily: "Sunday"}}
+	dir := &SaintDirectory{Lives: map[string]*Biography{"account": {Fixed: "02-29", Heading: life.Heading}}}
+	if err := s.fixedPages(book, dir); err != nil {
+		t.Fatal(err)
+	}
+	page := string(s["days/02-29/index.html"])
+	for _, want := range []string{`data-fixed="02-29"`, `<article id="account"><h2>A &amp; B</h2>`, `First</p><p class="text prose">Second &lt;script&gt;`, `<h3>Heading</h3>`, `id="Homily"`, "CC BY-SA 4.0"} {
+		if !strings.Contains(page, want) {
+			t.Errorf("missing %q", want)
+		}
+	}
+}
+
+func TestMonthlyCalendarsAndSharedLives(t *testing.T) {
+	s := site{}
+	days := []Day{
+		{Date: "2026-12-17", Fixed: "12-04", Tone: 1},
+		{Date: "2027-01-17", Fixed: "01-04", Tone: 2},
+		{Date: "2027-12-17", Fixed: "12-04", Tone: 3},
+	}
+	dir := &SaintDirectory{
+		Dates:  map[string]map[string][]string{},
+		People: map[string]*Saint{"shared": {Lives: []string{"shared-life"}}, "local": {}},
+		Lives:  map[string]*Biography{"shared-life": {Fixed: "12-04", Text: "once only", Subjects: []string{"shared"}}},
+	}
+	for _, d := range days {
+		dir.Dates[d.Date] = map[string][]string{"Orthocal": {"shared"}}
+	}
+	dir.Dates["2026-12-17"]["Serbian"] = []string{"local"}
+	if err := s.calendarFiles(days, nil, dir, &Media{}); err != nil {
+		t.Fatal(err)
+	}
+	for _, d := range days {
+		var block struct{ Days []pageDay }
+		if err := json.Unmarshal(s["months/"+d.Date[:7]+".json"], &block); err != nil {
+			t.Fatal(err)
+		}
+		if len(block.Days) != 1 || block.Days[0].Date != d.Date || block.Days[0].Tone != d.Tone {
+			t.Fatal("lost civil day", d.Date)
+		}
+	}
+	common, december := s["catalog.json"], s["saints/12.json"]
+	if !bytes.Contains(common, []byte(`"shared-life"`)) || bytes.Contains(common, []byte("once only")) ||
+		!bytes.Contains(december, []byte(`"local"`)) || bytes.Contains(december, []byte(`"shared"`)) {
+		t.Fatal("expected one common account and a separate December authority")
+	}
+}
+
+func TestChapterFiles(t *testing.T) {
+	s := site{}
+	chapters, err := s.bibleFiles(&Scripture{Editions: map[string]bible{
+		"eng-web": {"MAT": {4: {1: "English"}, 5: {1: "next"}}},
+		"srp1868": {"MAT": {4: {1: "Serbian"}}},
+	}})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !slices.Equal(chapters["MAT"], []int{4, 5}) || len(s) != 2 {
+		t.Fatal(chapters)
+	}
+	var block chapterBlock
+	if err := json.Unmarshal(s["bible/MAT-0.json"], &block); err != nil {
+		t.Fatal(err)
+	}
+	if block["eng-web"][4][1] != "English" || block["srp1868"][4][1] != "Serbian" || block["eng-web"][5] != nil || !bytes.Contains(s["bible/MAT-1.json"], []byte("next")) {
+		t.Fatal("lost translation or incorrect boundary", block)
+	}
+}

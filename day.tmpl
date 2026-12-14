@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prologue of Ohrid · {{.Date}} Julian</title>
+<link rel="stylesheet" href="../../type.css"><script src="../../type.js"></script>
+<style>body{max-width:42rem;margin:3em auto;padding:0 1em;font:var(--text-size)/var(--leading) var(--font);color:#302c26;background:#faf8f2}h1,h2{line-height:1.2;color:#822e31}h2{font-size:1.15em}footer{font-size:.85em}</style>
+<main data-fixed="{{.Date}}">
+<button class="typeButton" style="float:right" aria-label="Reading settings">Aa</button>
+<h1>Prologue of Ohrid · {{.Date}} Julian</h1>
+{{range .Lives}}<article id="{{.Key}}"><h2>{{.Heading}}</h2><div>{{template "prose" .Text}}</div></article>
+{{end}}
+{{range .Chapters}}<section id="{{.Kind}}"><h2>{{.Kind}}</h2><div>{{template "prose" .Text}}</div></section>
+{{end}}</main>
+<footer>St. Nikolai Velimirović · The Prologue from Ochrid · English translation by Marcian Sakarya, ochrid.com · Formatting adapted · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></footer>
+</html>
+{{define "prose"}}{{range paragraphs .}}{{if eq .Kind "heading"}}<h3>{{.Text}}</h3>{{else}}<p class="text prose">{{.Text}}</p>{{end}}{{end}}{{end}}
