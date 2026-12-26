@@ -12,5 +12,4 @@
   <path fill="url(#red)" d="M0 0h512v512H0z"/>
   <circle cx="256" cy="256" r="188" stroke="#e9ae67" stroke-width="6" fill="none"/>
   <path fill="url(#gold)" d="M237 91h38v44h56v32h-56v35h111v38H275v79l59 26v35l-59-26v67h-38v-84l-59-26v-35l59 26v-62H126v-38h111v-35h-56v-32h56z"/>
-  <path fill="#ffdfa0" d="m135 260 6 16 16 6-16 6-6 16-6-16-16-6 16-6zm242 0 6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
 </svg>

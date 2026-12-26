@@ -42,7 +42,7 @@ func bookParagraphs(text string) []Paragraph {
 
 // Each fixed commemoration is shared across civil years. Preserve the edition's
 // order and use the existing biography keys as fragment IDs.
-func (s site) fixedPages(book map[string]PrologueDay, dir *SaintDirectory) error {
+func (s site) fixedPages(book map[string]PrologueDay, dir *SaintDirectory, media *Media) error {
 	tpl, err := template.New("day.tmpl").Funcs(template.FuncMap{"paragraphs": bookParagraphs}).ParseFiles("day.tmpl")
 	if err != nil {
 		return err
@@ -53,7 +53,10 @@ func (s site) fixedPages(book map[string]PrologueDay, dir *SaintDirectory) error
 			keys[l.Fixed+"|"+l.Heading] = id
 		}
 	}
-	type article struct{ Key, Heading, Text string }
+	type article struct {
+		Key, Heading, Text string
+		Images             []*Icon
+	}
 	for fixed, day := range book {
 		var lives []article
 		for _, l := range day.Lives {
@@ -61,7 +64,11 @@ func (s site) fixedPages(book map[string]PrologueDay, dir *SaintDirectory) error
 			if key == "" {
 				return fmt.Errorf("missing account on %s: %s", fixed, l.Heading)
 			}
-			lives = append(lives, article{key, l.Heading, l.Text})
+			a := article{Key: key, Heading: l.Heading, Text: l.Text}
+			for _, id := range dir.Lives[key].Media {
+				a.Images = append(a.Images, media.Icons[id])
+			}
+			lives = append(lives, a)
 		}
 		chapters := []Paragraph{{"Hymn", day.Hymn}, {"Reflection", day.Reflection}, {"Contemplation", day.Contemplation}, {"Homily", day.Homily}}
 		var page bytes.Buffer
@@ -73,7 +80,8 @@ func (s site) fixedPages(book map[string]PrologueDay, dir *SaintDirectory) error
 	return nil
 }
 
-const chaptersPerFile = 4
+// Leave room for individual artwork files in the Pages upload.
+const chaptersPerFile = 24
 
 type chapterBlock map[string]map[int]map[int]string
 
@@ -182,6 +190,8 @@ func (s site) catalogFiles(dir *SaintDirectory, months map[string]string) error 
 		if l.Fixed != "" {
 			month = l.Fixed[:2]
 			copy.Text = "" // already in the Julian HTML page
+		} else if l.Orthocal != nil {
+			month = months[l.Subjects[0]]
 		}
 		for _, key := range l.Subjects {
 			if months[key] != month {

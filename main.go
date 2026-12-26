@@ -146,6 +146,9 @@ func main() {
 	case "prayers":
 		check(prayers())
 		return
+	case "stories":
+		check(importStories())
+		return
 	case "lives":
 		check(livesIndex())
 		return
@@ -287,7 +290,7 @@ func main() {
 	fmt.Printf("%d references available offline. Composite readings use labeled biblical parallels.\n", len(scripture.Passages))
 	files := site{}
 	check(files.readerAssets())
-	check(files.fixedPages(prologue, directory))
+	check(files.fixedPages(prologue, directory, icons))
 	check(files.calendarFiles(days, daily, directory, icons))
 	chapters, err := files.bibleFiles(scripture)
 	check(err)

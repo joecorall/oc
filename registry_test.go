@@ -27,7 +27,7 @@ func TestDirectory(t *testing.T) {
 		const name = "Righteous Philaret the Merciful of Amnia in Asia Minor (792)."
 		daily = map[string]eastern.Day{"2026-12-14": {Commemorations: []string{name}, Lives: map[string][]string{name: {"December/01-02.htm"}}}}
 	}
-	for d, k := range map[string]string{"2026-12-14": "12-01", "2026-12-15": "12-02", "2026-05-09": "04-26", "2026-01-27": "01-14", "2026-05-10": "04-27", "2026-12-19": "12-06"} {
+	for d, k := range map[string]string{"2026-12-14": "12-01", "2026-12-15": "12-02", "2026-05-09": "04-26", "2026-01-27": "01-14", "2026-05-10": "04-27", "2026-12-19": "12-06", "2026-06-03": "05-21"} {
 		days = append(days, Day{Date: d, Fixed: k, Witness: records[d]})
 	}
 	icons, err := feastIcons(planner(2026, 2026))
@@ -39,6 +39,27 @@ func TestDirectory(t *testing.T) {
 		t.Fatal(err)
 	}
 	testDay := dir.Dates["2026-12-14"]
+	shared := dir.Lives["ohrid-s-ced6e8c0d5d7-s-ecee4a4d4d17"]
+	if !slices.Equal(shared.Media, []string{"constantine", "helena"}) ||
+		icons.Icons["helena"].License != "https://creativecommons.org/licenses/by/3.0/" {
+		t.Fatal("lost shared portraits or attribution")
+	}
+	for _, key := range []string{"entry-b33fb89f9a9ee1ae", "entry-e06df3ee8f516998"} {
+		if !slices.Equal(dir.People[key].Media, []string{"icon-vladimir"}) {
+			t.Errorf("missing shared Vladimir icon for %s", key)
+		}
+	}
+	if !slices.Equal(dir.People["akathist-icon"].Media, []string{"icon-hilandar"}) {
+		t.Fatal("lost image for a commemoration without a life")
+	}
+	for id, slug := range map[string]string{
+		"s-ced6e8c0d5d7": "constantine-great-roman-emperor",
+		"s-ecee4a4d4d17": "st-helena-elaine-colchester",
+	} {
+		if person := dir.People[id]; person == nil || person.Family != slug {
+			t.Errorf("missing family link for %s", id)
+		}
+	}
 	if len(testDay["Eastern"]) > 1 {
 		if len(testDay["Eastern"]) != 13 || !slices.Contains(testDay["Eastern"], "ananias-persia") || !slices.Contains(testDay["Eastern"], "ananias-ephesus") {
 			t.Fatal(testDay)
@@ -174,10 +195,10 @@ func TestDecember17Identities(t *testing.T) {
 	}
 	const ref = "https://www.holytrinityorthodox.com/calendar/los/December/04-03.htm"
 	person := dir.People[gen]
-	if len(person.Lives) != 1 || !slices.Contains(person.References, ref) {
+	if !slices.Equal(person.Lives, []string{"ohrid-" + gen, "orthocal-6185"}) || !slices.Contains(person.References, ref) {
 		t.Fatal("missing Gennadius or his diocesan reference")
 	}
-	life := dir.Lives[person.Lives[0]]
+	life := dir.Lives["ohrid-"+gen]
 	if life.Text == "" || !strings.Contains(life.Note, "1504") || !slices.Contains(life.References, ref) {
 		t.Fatal("missing Gennadius biography or year discrepancy")
 	}

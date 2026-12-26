@@ -15,9 +15,10 @@ import (
 // The fixed date and original heading identify an item in the source edition.
 type Biography struct {
 	URI, Heading, Text string
-	Note               string `json:",omitempty"`
-	Source             string `json:",omitempty"`
-	Fixed              string `json:",omitempty"`
+	Note               string            `json:",omitempty"`
+	Source             string            `json:",omitempty"`
+	Fixed              string            `json:",omitempty"`
+	Orthocal           *orthocalOccasion `json:",omitempty"`
 	Subjects           []string
 	Media              []string `json:",omitempty"`
 	References         []string `json:",omitempty"`
@@ -28,6 +29,7 @@ type Saint struct {
 	Kind      string   `json:",omitempty"`
 	Aliases   []string `json:",omitempty"`
 	Authority
+	Family     string   `json:",omitempty"`
 	Media      []string `json:",omitempty"`
 	Lives      []string `json:",omitempty"`
 	References []string `json:",omitempty"`
@@ -149,6 +151,11 @@ func saintDirectory(days []Day, book map[string]PrologueDay, daily map[string]ea
 		}
 		return []string{id}
 	}
+	load("data/saints/biographies.json", &dir.Lives)
+	stories, err := dir.addStories(days, resolve)
+	if err != nil {
+		return nil, err
+	}
 	fixedLives, err := dir.indexLives(book, media)
 	if err != nil {
 		return nil, err
@@ -177,6 +184,18 @@ func saintDirectory(days []Day, book map[string]PrologueDay, daily map[string]ea
 		}
 		add("Orthocal", d.Orthocal.Saints, false)
 		add("Orthocal", d.Orthocal.Feasts, true)
+		for _, date := range []string{d.Fixed, "civil-" + d.Date[5:]} {
+			for _, life := range stories[date] {
+				source := "Orthocal"
+				if life.Orthocal.Tradition == "greek" {
+					source = "OrthocalGreek"
+				} else if slices.Contains(d.Orthocal.Saints, life.Heading) ||
+					(slices.Contains(d.Orthocal.Feasts, life.Heading) && len(resolve(d.Fixed, life.Heading, true)) > 0) {
+					continue // already recorded from the monthly calendar
+				}
+				record(source, life.Heading, life.Subjects, nil)
+			}
+		}
 		add("Serbian", strings.Split(monthPrefix.ReplaceAllString(d.Serbian.Commemorations, ""), ";"), false)
 		day := daily[d.Date]
 		for _, label := range day.Commemorations {
@@ -197,6 +216,18 @@ func saintDirectory(days []Day, book map[string]PrologueDay, daily map[string]ea
 			}
 		}
 		dir.Dates[d.Date] = entries
+	}
+	// Reviewed links use the stable saint ID, never a display name. A build
+	// covering a single year may omit entries from other years.
+	var family map[string]string
+	load("data/saints/family.json", &family)
+	for id, slug := range family {
+		if !entityID.MatchString(id) || !entityID.MatchString(slug) {
+			return nil, fmt.Errorf("invalid family tree link for %s", id)
+		}
+		if person := dir.People[id]; person != nil {
+			person.Family = slug
+		}
 	}
 	// Keep bookmarks for formerly unmatched entries. Never send a group,
 	// an ambiguous label or a still-used entry to a different person.
@@ -233,7 +264,6 @@ func saintDirectory(days []Day, book map[string]PrologueDay, daily map[string]ea
 }
 
 func (dir *SaintDirectory) indexLives(book map[string]PrologueDay, media *Media) (map[string][]*Biography, error) {
-	load("data/saints/biographies.json", &dir.Lives)
 	for key, art := range media.Icons {
 		art.Lives = nil
 		for _, id := range art.Subjects {
@@ -243,6 +273,9 @@ func (dir *SaintDirectory) indexLives(book map[string]PrologueDay, media *Media)
 			}
 			person.Media = append(person.Media, key)
 		}
+	}
+	for _, p := range dir.People {
+		slices.Sort(p.Media)
 	}
 	// Join by source heading so a reordered edition cannot silently change a URI.
 	positions := map[string]string{}
@@ -261,7 +294,7 @@ func (dir *SaintDirectory) indexLives(book map[string]PrologueDay, media *Media)
 			}
 			l.Source = prologueMarkdown + l.Fixed[:2] + "/" + l.Fixed + ".md"
 			positions[pos] = key
-		} else if l.Text == "" || len(l.References) == 0 {
+		} else if l.Orthocal == nil && (l.Text == "" || len(l.References) == 0) {
 			return nil, fmt.Errorf("missing editorial text or reference for %s", key)
 		}
 		for _, ref := range l.References {
@@ -276,6 +309,13 @@ func (dir *SaintDirectory) indexLives(book map[string]PrologueDay, media *Media)
 				return nil, fmt.Errorf("unknown subject %s in %s", id, key)
 			}
 			person.Lives = append(person.Lives, key)
+			// Portraits follow their subjects. A planner scene belongs only
+			// to the accounts that explicitly reference that feast.
+			for _, image := range person.Media {
+				if media.Icons[image].Feast == "" && !slices.Contains(l.Media, image) {
+					l.Media = append(l.Media, image)
+				}
+			}
 		}
 		for _, id := range l.Media {
 			icon := media.Icons[id]
@@ -302,7 +342,6 @@ func (dir *SaintDirectory) indexLives(book map[string]PrologueDay, media *Media)
 		return nil, fmt.Errorf("%d biography mappings missing from source", len(positions))
 	}
 	for _, p := range dir.People {
-		slices.Sort(p.Media)
 		slices.Sort(p.Lives)
 	}
 	for _, art := range media.Icons {

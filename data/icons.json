@@ -5,7 +5,10 @@
     "File": "mary-birth.webp",
     "Credit": "Pskov Museum · 16th–17th century",
     "Source": "https://commons.wikimedia.org/wiki/File:Icon_birth_mary.JPG",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-911a884df9879e90"
+    ]
   },
   "cross": {
     "Title": "Exaltation of the Cross",
@@ -13,7 +16,10 @@
     "File": "cross.webp",
     "Credit": "Late 15th century",
     "Source": "https://commons.wikimedia.org/wiki/File:Feast_of_the_Cross_Nouharad_Last_XV_c.jpg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-57c6c0099ed53d1a"
+    ]
   },
   "entrance": {
     "Title": "Entrance of the Theotokos",
@@ -32,7 +38,10 @@
     "File": "christmas.webp",
     "Credit": "Annunciation Cathedral, Moscow · 15th century",
     "Source": "https://commons.wikimedia.org/wiki/File:Nativity_(15th_c.,_Annunciation_Cathedral_in_Moscow).jpg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-8fad4a1ba0862b1e"
+    ]
   },
   "theophany": {
     "Title": "Theophany",
@@ -42,7 +51,8 @@
     "Source": "https://commons.wikimedia.org/wiki/File:Epiphany_(XVIc).jpg",
     "Rights": "Public domain",
     "Subjects": [
-      "john-baptist"
+      "john-baptist",
+      "s-4c36c567a3af"
     ]
   },
   "meeting": {
@@ -51,7 +61,10 @@
     "File": "meeting.webp",
     "Credit": "Russian icon · late 15th century",
     "Source": "https://commons.wikimedia.org/wiki/File:Sretenie.jpg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-2fb4315acce3"
+    ]
   },
   "annunciation": {
     "Title": "Annunciation",
@@ -59,7 +72,10 @@
     "File": "annunciation.webp",
     "Credit": "Tretyakov Gallery · 1408",
     "Source": "https://commons.wikimedia.org/wiki/File:Annunciation_from_Vasilyevskiy_chin_(1408,_Tretyakov_gallery).jpg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-5c4ce3316f361356"
+    ]
   },
   "transfiguration": {
     "Title": "Transfiguration",
@@ -67,7 +83,10 @@
     "File": "transfiguration.webp",
     "Credit": "Novgorod · 15th century",
     "Source": "https://commons.wikimedia.org/wiki/File:Preobrazhenie.jpg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-61c4b6c34a8cd1b8"
+    ]
   },
   "dormition": {
     "Title": "Dormition",
@@ -75,7 +94,10 @@
     "File": "dormition.webp",
     "Credit": "Dormition of the Theotokos · 14th century",
     "Source": "https://commons.wikimedia.org/wiki/File:Theofanus_uspenie.jpg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-4afa58bb73417a76"
+    ]
   },
   "palms": {
     "Title": "Palm Sunday",
@@ -166,7 +188,10 @@
     "File": "protection.webp",
     "Credit": "Novgorod · 1399",
     "Source": "https://commons.wikimedia.org/wiki/File:Pokrov_(icon,_1399).jpeg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-5a395cd6a0db0e9a"
+    ]
   },
   "circumcision": {
     "Title": "Circumcision of the Lord",
@@ -174,7 +199,10 @@
     "File": "circumcision.webp",
     "Credit": "19th century",
     "Source": "https://commons.wikimedia.org/wiki/File:Circumcision_of_Christ_(19th_c.,_priv.coll).jpg",
-    "Rights": "Public domain"
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-2f58c38e21d294d0"
+    ]
   },
   "forerunner-birth": {
     "Title": "Nativity of St. John the Baptist",
@@ -296,6 +324,3345 @@
     "Rights": "Public domain",
     "Subjects": [
       "s-09bf4ce1aa50"
+    ]
+  },
+  "jacob": {
+    "Title": "Jacob",
+    "File": "jacob.webp",
+    "Credit": "Early 18th-century icon, Kizhi",
+    "Source": "https://commons.wikimedia.org/wiki/File:Jacob_(Israel).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-53a52713c6c7"
+    ]
+  },
+  "isaac": {
+    "Title": "The Sacrifice of Isaac",
+    "File": "isaac.webp",
+    "Credit": "Caravaggio",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sacrifice_of_Isaac-Caravaggio_(c._1603).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-07ffb583e912"
+    ]
+  },
+  "abraham": {
+    "Title": "Abraham Dismissing Hagar",
+    "File": "abraham.webp",
+    "Credit": "Detail from Guercino, Web Gallery of Art",
+    "Source": "https://commons.wikimedia.org/wiki/File:Guercino_Abramo_ripudia_Agar_(cropped).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a77eb956e42c",
+      "s-3337d7210c29"
+    ]
+  },
+  "david": {
+    "Title": "King David Playing the Harp",
+    "File": "david.webp",
+    "Credit": "Gerard van Honthorst, Centraal Museum, Utrecht",
+    "Source": "https://commons.wikimedia.org/wiki/File:King_David,_the_King_of_Israel.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-6d81d15e92cc"
+    ]
+  },
+  "constantine": {
+    "Title": "Colossus of Constantine, Rome",
+    "File": "constantine.webp",
+    "Credit": "Jean-Christophe BENOIST",
+    "Source": "https://commons.wikimedia.org/wiki/File:Rome-Capitole-StatueConstantin.jpg",
+    "Rights": "CC BY-SA 3.0",
+    "Subjects": [
+      "s-ced6e8c0d5d7"
+    ]
+  },
+  "helena": {
+    "Title": "Saint Helena by Andrea Bolgi, St. Peter’s Basilica",
+    "File": "helena.webp",
+    "Credit": "Jean-Pol GRANDMONT",
+    "Source": "https://commons.wikimedia.org/wiki/File:0_Statue_de_Sainte_H%C3%A9l%C3%A8ne_par_Andrea_Bolgi_-_Basilique_St-Pierre_-_Vatican.JPG",
+    "Rights": "CC BY 3.0",
+    "Subjects": [
+      "s-ecee4a4d4d17"
+    ]
+  },
+  "theodosius": {
+    "Title": "Theodosius I, coin portrait",
+    "File": "theodosius.webp",
+    "Credit": "Classical Numismatic Group, Inc. · www.cngcoins.com",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theodosius1cng11100822obverse.jpg",
+    "Rights": "CC BY-SA 2.5",
+    "Subjects": [
+      "s-7232b45f1b63"
+    ]
+  },
+  "eudocia": {
+    "Title": "Empress Eudocia",
+    "File": "eudocia.webp",
+    "Credit": "Historical depiction via Pitichinaccio",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hagia_Eudokia.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a706b4b85c629e81"
+    ]
+  },
+  "olaf": {
+    "Title": "Saint Olaf at Överselö Church",
+    "File": "olaf.webp",
+    "Credit": "Klafui, JPEG by Väsk",
+    "Source": "https://commons.wikimedia.org/wiki/File:Olof_Overselo.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "olaf-norway"
+    ]
+  },
+  "boris-bulgaria": {
+    "Title": "Boris I of Bulgaria",
+    "File": "boris-bulgaria.webp",
+    "Credit": "Illustration from the Didactic Gospel",
+    "Source": "https://commons.wikimedia.org/wiki/File:TzarBorisDidacticGospelConstantinePreslavski.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-228392661498"
+    ]
+  },
+  "ludmila": {
+    "Title": "Saint Ludmila",
+    "File": "ludmila.webp",
+    "Credit": "Icon photographed by Иерей Максим Массалитин, 2009",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Ludmila_icon.jpg",
+    "Rights": "CC BY-SA 2.0",
+    "Subjects": [
+      "s-56f2d8f8dd2b"
+    ]
+  },
+  "yaroslav": {
+    "Title": "Yaroslav the Wise",
+    "File": "yaroslav.webp",
+    "Credit": "Novospassky Monastery fresco, 1680s, via icon-art.info and Arpieyn I",
+    "Source": "https://commons.wikimedia.org/wiki/File:Yaroslav_I_the_Wise_-_fresco_of_the_Novospassky_Monastery.png",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "entry-ec70c41622a7ee15"
+    ]
+  },
+  "vladimir-kiev": {
+    "Title": "Saint Vladimir with Boris and Gleb",
+    "File": "vladimir-kiev.webp",
+    "Credit": "Novgorod icon",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Vladimir_Boris_Gleb.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-d1e9d096bb11"
+    ]
+  },
+  "olga-kiev": {
+    "Title": "Saint Olga",
+    "File": "olga-kiev.webp",
+    "Credit": "Mikhail Nesterov, 1892",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Olga_by_Nesterov_in_1892.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a93138304dca"
+    ]
+  },
+  "ingegerd": {
+    "Title": "Yaroslav and Ingegerd",
+    "File": "ingegerd.webp",
+    "Credit": "Alexey Trankovsky",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2_%D0%9C%D1%83%D0%B4%D1%80%D1%8B%D0%B9_%D0%B8_%D0%98%D0%BD%D0%B3%D0%B8%D0%B3%D0%B5%D1%80%D0%B4_%D0%A2%D1%80%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d501413f588937f3"
+    ]
+  },
+  "icon-abalak": {
+    "Title": "Mother of God · The Sign of Abalak",
+    "File": "icon-abalak.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Abalakskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-242dda63ce011aae",
+      "entry-79b46b1e2e1bff30"
+    ]
+  },
+  "icon-august": {
+    "Title": "Mother of God · August",
+    "File": "icon-august.webp",
+    "Credit": "1916",
+    "Source": "https://commons.wikimedia.org/wiki/File:Avgustovskaya_icona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-39aa49f9fe875e8e"
+    ]
+  },
+  "icon-hilandar": {
+    "Title": "Mother of God · Akathist of Hilandar",
+    "File": "icon-hilandar.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Hilandar.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "akathist-icon"
+    ]
+  },
+  "icon-albazin": {
+    "Title": "Mother of God · Albazin",
+    "File": "icon-albazin.webp",
+    "Credit": "Late 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ablazinskay_icona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-f03e2714aba411c3"
+    ]
+  },
+  "icon-andronikos": {
+    "Title": "Mother of God · Andronikos",
+    "File": "icon-andronikos.webp",
+    "Credit": "Late 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Andronik_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d839560f66efca1a",
+      "entry-ab7eae2f11f10f46"
+    ]
+  },
+  "icon-armatian": {
+    "Title": "Mother of God · Armatian",
+    "File": "icon-armatian.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Armatiyskaya_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-e533c27858c41509"
+    ]
+  },
+  "icon-akhtyrka": {
+    "Title": "Mother of God · Akhtyrka",
+    "File": "icon-akhtyrka.webp",
+    "Credit": "18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Axtirskay_icona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-afe4a85b54d35182"
+    ]
+  },
+  "icon-balikin": {
+    "Title": "Mother of God · Balikin",
+    "File": "icon-balikin.webp",
+    "Credit": "18–19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Balikinskaj.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a5f6420233fa7be1"
+    ]
+  },
+  "icon-belynich": {
+    "Title": "Mother of God · Belynich",
+    "File": "icon-belynich.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D1%8B%D0%BD%D0%B8%D1%87%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%B2_%D0%A1%D0%BD%D0%BE%D0%B2%D0%B5.png",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c5a67c25322924ce"
+    ]
+  },
+  "icon-converser": {
+    "Title": "Mother of God · The Converser",
+    "File": "icon-converser.webp",
+    "Credit": "End of XVI c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Besednaya_2.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-4718fc7e10423568"
+    ]
+  },
+  "icon-blessed-heaven": {
+    "Title": "Mother of God · Blessed Heaven",
+    "File": "icon-blessed-heaven.webp",
+    "Credit": "Between 1678 and 1680",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%82%D0%BD%D0%BE%D0%B5_%D0%BD%D0%B5%D0%B1%D0%BE_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D1%81%D0%B5%D0%BC%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%BE%D0%B3%D0%BE_%D0%B2%D0%B5%D0%BA%D0%B0.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-ab0b8808ce9920b4"
+    ]
+  },
+  "icon-bogoliubov": {
+    "Title": "Mother of God · Bogoliubov",
+    "File": "icon-bogoliubov.webp",
+    "Credit": "12th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Bogolubskaya_ikona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-9d7dffa612f16d40",
+      "entry-014df8db6bd002d5"
+    ]
+  },
+  "icon-ufa": {
+    "Title": "Mother of God · Bogorodsk-Ufa",
+    "File": "icon-ufa.webp",
+    "Credit": "Before 1917",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ufimskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-5e8b1f6f0c5b16e4"
+    ]
+  },
+  "icon-borkolabovo": {
+    "Title": "Mother of God · Borkolabovo",
+    "File": "icon-borkolabovo.webp",
+    "Credit": "1659",
+    "Source": "https://commons.wikimedia.org/wiki/File:Borkolabovskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-773eea19a04c3f60"
+    ]
+  },
+  "icon-paramythia": {
+    "Title": "Mother of God · Paramythia of Vatopedi",
+    "File": "icon-paramythia.webp",
+    "Credit": "Vatopedi Monastery, Mount Athos",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D1%80%D0%B0%D0%B4%D0%B0.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-e9403365234e0e34"
+    ]
+  },
+  "icon-perishing": {
+    "Title": "Mother of God · In Search of the Perishing",
+    "File": "icon-perishing.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Vziskanie_pogibshix.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-83d63f91a0a7f376"
+    ]
+  },
+  "icon-byzantine": {
+    "Title": "Mother of God · Byzantine",
+    "File": "icon-byzantine.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_Bizantium.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-80a78bbf4284a86d",
+      "entry-ab7eae2f11f10f46"
+    ]
+  },
+  "icon-vilna": {
+    "Title": "Mother of God · Vilna",
+    "File": "icon-vilna.webp",
+    "Credit": "Aušros Vartu 10 · 9 November 2022",
+    "Source": "https://commons.wikimedia.org/wiki/File:Vilenskaja.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "entry-d89c8a8181bd4679",
+      "entry-ae90904b6b7667fa"
+    ]
+  },
+  "icon-vladimir": {
+    "Title": "Mother of God · Vladimir",
+    "File": "icon-vladimir.webp",
+    "Credit": "12th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Vladimirskaja_ikona_Bo%C5%BEiej_Materi.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-b33fb89f9a9ee1ae",
+      "entry-e06df3ee8f516998",
+      "entry-1d23586e79af254d",
+      "entry-f98b38bf5a076cf3"
+    ]
+  },
+  "icon-blachernae": {
+    "Title": "Mother of God · Blachernae",
+    "File": "icon-blachernae.webp",
+    "Credit": "Blachernitissa · Moscow Kremlin",
+    "Source": "https://commons.wikimedia.org/wiki/File:Vlahernskaya-GMMK.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-da3543c54d158015",
+      "entry-c04f9646afddfbaf"
+    ]
+  },
+  "icon-volokolamsk": {
+    "Title": "Mother of God · Volokolamsk",
+    "File": "icon-volokolamsk.webp",
+    "Credit": "1572",
+    "Source": "https://commons.wikimedia.org/wiki/File:Volokolamskaya_Vladimirskaya_ikona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-97a5c3a3224fbb90"
+    ]
+  },
+  "icon-upbringing": {
+    "Title": "Mother of God · Upbringing",
+    "File": "icon-upbringing.webp",
+    "Credit": "Before the twentieth century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%92%D0%BE%D1%81%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D0%B5_-6.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-71db36bfb7bda781"
+    ]
+  },
+  "icon-vutivansk": {
+    "Title": "Mother of God · Vutivansk",
+    "File": "icon-vutivansk.webp",
+    "Credit": "XVIII-XIX c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_Vutivanskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-22af8f6402c9e70c"
+    ]
+  },
+  "icon-galich": {
+    "Title": "Mother of God · Galich-Chukhloma",
+    "File": "icon-galich.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Galichskaya_icona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-242dda63ce011aae",
+      "entry-08b66cfa856de802"
+    ]
+  },
+  "icon-gerontissa": {
+    "Title": "Mother of God · Gerontissa",
+    "File": "icon-gerontissa.webp",
+    "Credit": "Gerontissa · Mount Athos",
+    "Source": "https://commons.wikimedia.org/wiki/File:Gerontissa.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-e980c71d5ae065dd",
+      "entry-ba0c176d7918510f"
+    ]
+  },
+  "icon-glykophilousa": {
+    "Title": "Mother of God · Glykophilousa · Sweet Kissing",
+    "File": "icon-glykophilousa.webp",
+    "Credit": "Museum of the Russian icon · June 2012",
+    "Source": "https://commons.wikimedia.org/wiki/File:Panagia_Glykophilousa.Crete.15cent.Museum.of.the.Russian.icon.png",
+    "Rights": "CC BY-SA 3.0",
+    "Subjects": [
+      "entry-d23c35e3cc4f89f1",
+      "entry-e7f29a599d088856"
+    ]
+  },
+  "icon-reigning": {
+    "Title": "Mother of God · Reigning",
+    "File": "icon-reigning.webp",
+    "Credit": "1917",
+    "Source": "https://commons.wikimedia.org/wiki/File:IconaDerzhavnaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a7171be461835ab7"
+    ]
+  },
+  "icon-don": {
+    "Title": "Mother of God · Of the Don",
+    "File": "icon-don.webp",
+    "Credit": "Theophanes the Greek (1335–1410) · 1390s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Feofan_Donskaja.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-630f7663b136d15e"
+    ]
+  },
+  "icon-axion-estin": {
+    "Title": "Mother of God · It Is Truly Meet · Axion Estin",
+    "File": "icon-axion-estin.webp",
+    "Credit": "Mount Athos · Axion Estin",
+    "Source": "https://commons.wikimedia.org/wiki/File:Mount_Athos'_Axion_Estin_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-11565cd4cc578511",
+      "entry-7d739d1706e59703"
+    ]
+  },
+  "icon-dubensk": {
+    "Title": "Mother of God · Dubensk-Krasnogorodsk",
+    "File": "icon-dubensk.webp",
+    "Credit": "1864",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_Dubenskaya_1864.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-e8e83d7702d9d42d"
+    ]
+  },
+  "icon-spring": {
+    "Title": "Mother of God · The Life-Giving Spring",
+    "File": "icon-spring.webp",
+    "Credit": "Mid 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:The_Mother_of_God_The_Life-bearing_Spring.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-73d28b99b71994ba"
+    ]
+  },
+  "icon-zhirovits": {
+    "Title": "Mother of God · Zhirovits",
+    "File": "icon-zhirovits.webp",
+    "Credit": "18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Maci_Bo%C5%BEaja_%C5%BDyrovickaja,_Bycie%C5%84._%D0%9C%D0%B0%D1%86%D1%96_%D0%91%D0%BE%D0%B6%D0%B0%D1%8F_%D0%96%D1%8B%D1%80%D0%BE%D0%B2%D1%96%D1%86%D0%BA%D0%B0%D1%8F,_%D0%91%D1%8B%D1%86%D0%B5%D0%BD%D1%8C_(XVIII).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-64927e588bf9b080"
+    ]
+  },
+  "icon-sign": {
+    "Title": "Mother of God · The Sign",
+    "File": "icon-sign.webp",
+    "Credit": "18 century icon painter · Early 18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Mother_of_God_-Znameniye.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-3a567ab97af57d20"
+    ]
+  },
+  "icon-iveron": {
+    "Title": "Mother of God · Iveron",
+    "File": "icon-iveron.webp",
+    "Credit": "Iveron Monastery, Mount Athos",
+    "Source": "https://commons.wikimedia.org/wiki/File:Iveron.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-5b5698c678ac8385",
+      "entry-f4b5e24895df0f81",
+      "entry-f3280c6cd8b0f2c2",
+      "entry-72820ef4247722b2",
+      "entry-1a435a531e11119a"
+    ]
+  },
+  "icon-jerusalem": {
+    "Title": "Mother of God · Jerusalem",
+    "File": "icon-jerusalem.webp",
+    "Credit": "Sophia0406 · 3 December 2022",
+    "Source": "https://commons.wikimedia.org/wiki/File:Jeruzal%C3%A9msk%C3%A1_ikona.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "entry-cbe939353b221839"
+    ]
+  },
+  "icon-kazan": {
+    "Title": "Mother of God · Kazan",
+    "File": "icon-kazan.webp",
+    "Credit": "Moscow · 17th-century copy",
+    "Source": "https://commons.wikimedia.org/wiki/File:Kazan_moscow.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d323893d7aee9bf0",
+      "entry-0b19e2f17ca948ed",
+      "entry-ff948fdb16b134d7",
+      "entry-6fb9b10fec39b835"
+    ]
+  },
+  "icon-kaluga": {
+    "Title": "Mother of God · Kaluga",
+    "File": "icon-kaluga.webp",
+    "Credit": "Late 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Kaluzhskaya_ikona_3.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-cbe939353b221839",
+      "entry-1b4e3d5b13dd2881",
+      "entry-32aea5fed5ff7583",
+      "entry-b5e496401bcfcd75"
+    ]
+  },
+  "icon-kaplunovka": {
+    "Title": "Mother of God · Kazan of Kaplunovka",
+    "File": "icon-kaplunovka.webp",
+    "Credit": "80s of the 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%9A%D0%B0%D0%BF%D0%BB%D1%83%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-17668ca1a032041a"
+    ]
+  },
+  "icon-kasperov": {
+    "Title": "Mother of God · Kasperov",
+    "File": "icon-kasperov.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Kasperova.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-b4d9a129e2715f0a",
+      "entry-546d4b6fbec7020d",
+      "entry-c186c9bbcce5e744"
+    ]
+  },
+  "icon-kozelshchanskaya": {
+    "Title": "Mother of God · Kozelshchanskaya",
+    "File": "icon-kozelshchanskaya.webp",
+    "Credit": "Kozelshchanskaya · Wikimedia Commons",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_Kozelshanskaya.jpeg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-5aaf6b0f67101242"
+    ]
+  },
+  "icon-konevits": {
+    "Title": "Mother of God · Konevits",
+    "File": "icon-konevits.webp",
+    "Credit": "1600s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Konevskaya_(Golubitskaya)_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-0b107f0c05074f8a"
+    ]
+  },
+  "icon-korsun": {
+    "Title": "Mother of God · Korsun",
+    "File": "icon-korsun.webp",
+    "Credit": "13th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Korsunskaya_Hodegetria_(Byzantine,_13th_c.,_Kremlin_museum).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-2291e803113222e3"
+    ]
+  },
+  "icon-kursk-root": {
+    "Title": "Mother of God · Kursk-Root",
+    "File": "icon-kursk-root.webp",
+    "Credit": "Kursk-Root · 15th–19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Kursko-Korennaya_ikona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-268a3ec229175ee0",
+      "entry-72759d8bf7af4d91",
+      "entry-b794757b6a26a0b1",
+      "entry-79b46b1e2e1bff30"
+    ]
+  },
+  "icon-lydda": {
+    "Title": "Mother of God · Lydda · Roman",
+    "File": "icon-lydda.webp",
+    "Credit": "15 July 1588",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B8%D0%B4%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-89c3b6a44ff1e762",
+      "entry-9bf41a445766409c",
+      "entry-811950bb46c4dc2e"
+    ]
+  },
+  "icon-maximov": {
+    "Title": "Mother of God · Maximov",
+    "File": "icon-maximov.webp",
+    "Credit": "Between 1299 and 1305",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_Maksimovskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-f17ef4a9a858d76a"
+    ]
+  },
+  "icon-milk-giver": {
+    "Title": "Mother of God · The Milk-Giver",
+    "File": "icon-milk-giver.webp",
+    "Credit": "Makarios · c. 1784",
+    "Source": "https://commons.wikimedia.org/wiki/File:Makarios_Galaktotrophousa.png",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-d7cf7483241b"
+    ]
+  },
+  "icon-mozdok": {
+    "Title": "Mother of God · Mozdok",
+    "File": "icon-mozdok.webp",
+    "Credit": "Mozdok · Reproduction via Oc-pecypc",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theotokos_of_Mozdok.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "entry-3765a3f98e9d849b",
+      "entry-e8e83d7702d9d42d",
+      "entry-11a36e4b8dae874f"
+    ]
+  },
+  "icon-molchensk": {
+    "Title": "Mother of God · Molchensk",
+    "File": "icon-molchensk.webp",
+    "Credit": "1405 / before 1917 (reproduction)",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D0%BB%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_1405_%D0%9F%D1%83%D1%82%D0%B8%D0%B2%D0%BB%D1%8C.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-e25af5c955c1b57d",
+      "entry-b2acf4128fa7415f"
+    ]
+  },
+  "icon-burning-bush": {
+    "Title": "Mother of God · The Unburnt Bush",
+    "File": "icon-burning-bush.webp",
+    "Credit": "Wikimedia Commons · Neopalimaya Kupina",
+    "Source": "https://commons.wikimedia.org/wiki/File:Neopalimaya_Kupina.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-7b7efd24eaeb6ee9"
+    ]
+  },
+  "icon-unbreakable-wall": {
+    "Title": "Mother of God · The Unbreakable Wall",
+    "File": "icon-unbreakable-wall.webp",
+    "Credit": "13th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Neryshimaya_stena.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-486c565a51e2aa6a"
+    ]
+  },
+  "icon-unfading-flower": {
+    "Title": "Mother of God · The Unfading Flower",
+    "File": "icon-unfading-flower.webp",
+    "Credit": "18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Neuvyadaemii_cvet_18th_century_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-f3280c6cd8b0f2c2"
+    ]
+  },
+  "icon-cup": {
+    "Title": "Mother of God · The Inexhaustible Cup",
+    "File": "icon-cup.webp",
+    "Credit": "Невідомий іконописець · бл. 18-19 ст.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Neupyvayama_Chasha.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-70739bc26b9a54f8"
+    ]
+  },
+  "icon-novgorod": {
+    "Title": "Mother of God · The Sign of Novgorod",
+    "File": "icon-novgorod.webp",
+    "Credit": "Novgorod · 12th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Orthodox_icon_of_Our_Lady_of_the_Sign._Veliky_Novgorod,_Russia.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a59e6588cf7260ff"
+    ]
+  },
+  "icon-novoniketas": {
+    "Title": "Mother of God · Novoniketas",
+    "File": "icon-novoniketas.webp",
+    "Credit": "Симон Ушаков. Михаил Милютин. · between 1677 and 1678",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nikitskaya_(Ushakov,_Milutin,_1677-8._Kremlin).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-e1856e31671b79a4"
+    ]
+  },
+  "icon-ozeryansk": {
+    "Title": "Mother of God · Ozeryansk",
+    "File": "icon-ozeryansk.webp",
+    "Credit": "Intercession Monastery, Kharkiv",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D1%8F%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B6%D1%8C%D0%B5%D0%B9_%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8.%D0%A5%D0%B0%D1%80%D1%8C%D0%BA%D0%BE%D0%B2.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-6f2dfd61dc746798"
+    ]
+  },
+  "icon-gate-of-dawn": {
+    "Title": "Mother of God · Gate of Dawn",
+    "File": "icon-gate-of-dawn.webp",
+    "Credit": "Gate of Dawn, Vilnius",
+    "Source": "https://commons.wikimedia.org/wiki/File:Lady_of_the_Gate_of_Dawn,_Vilnius_Lithuania.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-18d06b868673190c"
+    ]
+  },
+  "icon-petrovskaya": {
+    "Title": "Mother of God · Petrovskaya",
+    "File": "icon-petrovskaya.webp",
+    "Credit": "End of XIV - beg. of XV c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_Petrovskaya_01.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d7da0df92aae6900"
+    ]
+  },
+  "icon-pimen": {
+    "Title": "Mother of God · Pimen",
+    "File": "icon-pimen.webp",
+    "Credit": "1380s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pimenovskaya_(GTG,_1380s).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-66c5d0ae7ed2ca51"
+    ]
+  },
+  "icon-svensk": {
+    "Title": "Mother of God · Svensk of the Kiev Caves",
+    "File": "icon-svensk.webp",
+    "Credit": "Svensk · 1288",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%9F%D0%B5%D1%87%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F)_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-17bcac1840aa735b",
+      "entry-c04f9646afddfbaf"
+    ]
+  },
+  "icon-diveyevo": {
+    "Title": "Mother of God · Tenderness of Diveyevo",
+    "File": "icon-diveyevo.webp",
+    "Credit": "Before 1833",
+    "Source": "https://commons.wikimedia.org/wiki/File:Serafimovo_Umilenie.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d9b6b1f00306e58b"
+    ]
+  },
+  "icon-quick-to-hear": {
+    "Title": "Mother of God · Quick to Hear",
+    "File": "icon-quick-to-hear.webp",
+    "Credit": "Before 20th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8_%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D0%BF%D0%BE%D1%81%D0%BB%D1%83%D1%88%D0%BD%D0%B8%D1%86%D0%B0.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-de2690766f0d3ea5",
+      "entry-9abde384568cfad7"
+    ]
+  },
+  "icon-smolensk": {
+    "Title": "Mother of God · Smolensk · Hodegetria",
+    "File": "icon-smolensk.webp",
+    "Credit": "Dionisius (1444–1502) · 1482",
+    "Source": "https://commons.wikimedia.org/wiki/File:Odigitriya_Smolenskaya_Dionisiy.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-b77f3b1f08e27789",
+      "entry-6fd0ffcef11c8015"
+    ]
+  },
+  "icon-grain": {
+    "Title": "Mother of God · She Who Ripens the Grain",
+    "File": "icon-grain.webp",
+    "Credit": "Иеромонах Даниил · 1890",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sporitelnitsa_hlebov_1890.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-7ec2a4b50791ebbb"
+    ]
+  },
+  "icon-surety": {
+    "Title": "Mother of God · Surety of Sinners",
+    "File": "icon-surety.webp",
+    "Credit": "Sporuchiza greshnyh",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sporuchiza_greshnyh.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-4d6dc2b01b4b0c0a"
+    ]
+  },
+  "icon-old-russa": {
+    "Title": "Mother of God · Old Russa",
+    "File": "icon-old-russa.webp",
+    "Credit": "Circa 1888",
+    "Source": "https://commons.wikimedia.org/wiki/File:Starorusskaja_iona1.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-de96c6f42efe3a03",
+      "entry-b2acf4128fa7415f"
+    ]
+  },
+  "icon-passion": {
+    "Title": "Mother of God · Of the Passion",
+    "File": "icon-passion.webp",
+    "Credit": "Wikimedia Commons · Strastnaya",
+    "Source": "https://commons.wikimedia.org/wiki/File:Strastnaya_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-61938e7983cf694a",
+      "entry-8e50333ec584712a"
+    ]
+  },
+  "icon-tikhvin": {
+    "Title": "Mother of God · Tikhvin",
+    "File": "icon-tikhvin.webp",
+    "Credit": "Tikhvin · 15th–16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B8%D1%85%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-715f0efdb91c6842"
+    ]
+  },
+  "icon-tolga": {
+    "Title": "Mother of God · Tolga",
+    "File": "icon-tolga.webp",
+    "Credit": "Circa 1314",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BB%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%A2%D0%BE%D0%BB%D0%B3%D1%81%D0%BA%D0%BE%D0%B9_%D0%91%D0%BE%D0%B3%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d8346eb2e0496e06"
+    ]
+  },
+  "icon-three-hands": {
+    "Title": "Mother of God · Of the Three Hands · Trojeručica",
+    "File": "icon-three-hands.webp",
+    "Credit": "Hilandar Monastery, Mount Athos",
+    "Source": "https://commons.wikimedia.org/wiki/File:VergineTricherusa.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-3e353d94881231d9",
+      "entry-92b527070d3ac637",
+      "entry-f7c3cb10653891ec"
+    ]
+  },
+  "icon-trubchevsk": {
+    "Title": "Mother of God · Trubchevsk",
+    "File": "icon-trubchevsk.webp",
+    "Credit": "Евфимий (иеромонахом Чолнского мужского монастыря) · 1765",
+    "Source": "https://commons.wikimedia.org/wiki/File:Trubchevskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a3ab3f464429b1d5"
+    ]
+  },
+  "icon-assuage": {
+    "Title": "Mother of God · Assuage My Sorrow",
+    "File": "icon-assuage.webp",
+    "Credit": "1640",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%A3%D1%82%D0%BE%D0%BB%D0%B8_%D0%BC%D0%BE%D1%8F_%D0%BF%D0%B5%D1%87%D0%B0%D0%BB%D0%B8.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-955c3a5e02e17f00",
+      "entry-2291e803113222e3"
+    ]
+  },
+  "icon-feodorovskaya": {
+    "Title": "Mother of God · Feodorovskaya",
+    "File": "icon-feodorovskaya.webp",
+    "Credit": "1239",
+    "Source": "https://commons.wikimedia.org/wiki/File:Fedorovskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d018df063896f448",
+      "entry-71311d476b106a2b"
+    ]
+  },
+  "icon-philermos": {
+    "Title": "Mother of God · Philermos",
+    "File": "icon-philermos.webp",
+    "Credit": "User:shakko · 2012",
+    "Source": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Philermos_(1852,_museum_of_Porziuncola)_02_by_shakko.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "entry-fd1e69d1a2b960d5"
+    ]
+  },
+  "icon-czestochowa": {
+    "Title": "Mother of God · Częstochowa",
+    "File": "icon-czestochowa.webp",
+    "Credit": "By 1385",
+    "Source": "https://commons.wikimedia.org/wiki/File:Obraz_Matki_Bo%C5%BCej_Cz%C4%99stochowskiej_bez_ram.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-ab0b8808ce9920b4"
+    ]
+  },
+  "icon-shui": {
+    "Title": "Mother of God · Shuysk-Smolensk",
+    "File": "icon-shui.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B3%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D1%8C_%C2%AB%D0%A8%D1%83%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%C2%BB._XVI_%D0%B2.,_%D0%93%D0%A2%D0%93.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-25356093deede3e6",
+      "entry-51a7ed4ce4a6e6f1"
+    ]
+  },
+  "icon-yaroslavl": {
+    "Title": "Mother of God · Yaroslavl",
+    "File": "icon-yaroslavl.webp",
+    "Credit": "Second half of 15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-f1b7a8d8ca8c4689"
+    ]
+  },
+  "icon-pechersk": {
+    "Title": "Mother of God · Yaroslavl-Pechersk",
+    "File": "icon-pechersk.webp",
+    "Credit": "С. Снессорева (S. Snessoreva) · 1898",
+    "Source": "https://commons.wikimedia.org/wiki/File:Jaroslavsraja.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c392aae7af30a73a"
+    ]
+  },
+  "icon-yakhrom": {
+    "Title": "Mother of God · Yakhrom",
+    "File": "icon-yakhrom.webp",
+    "Credit": "15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:YahromskayaIkona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-80debc851d8e29ce"
+    ]
+  },
+  "icon-joy": {
+    "Title": "Mother of God · Joy of All Who Sorrow",
+    "File": "icon-joy.webp",
+    "Credit": "Vetka · Early 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B3%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D1%8C_%C2%AB%D0%92%D1%81%D0%B5%D1%85_%D1%81%D0%BA%D0%BE%D1%80%D0%B1%D1%8F%D1%89%D0%B8%D1%85_%D1%80%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D1%8C%C2%BB.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-25f961c75481",
+      "entry-3db8936d2df0699d"
+    ]
+  },
+  "icon-synaxis": {
+    "Title": "Synaxis of the Theotokos",
+    "File": "icon-synaxis.webp",
+    "Credit": "15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Synaxis_of_the_Theotokos_(15th_c.,_P.Korin's_house-museum).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-41f3667f9afc510c"
+    ]
+  },
+  "icon-pochaev": {
+    "Title": "Mother of God · Pochaev",
+    "File": "icon-pochaev.webp",
+    "Credit": "Pochaev Lavra",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pochaevskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-faebf469f165d0c8",
+      "entry-ff1de941332555b3",
+      "entry-1270bdb8e924038b",
+      "entry-b794757b6a26a0b1"
+    ]
+  },
+  "icon-hodegetria": {
+    "Title": "Mother of God · Hodegetria",
+    "File": "icon-hodegetria.webp",
+    "Credit": "15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hodegetria_-_Byzantine_Empire_-_15th_century.JPG",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c7d6f5e35e7983f0",
+      "entry-bda9a8d57ed135fb"
+    ]
+  },
+  "icon-rublev-trinity": {
+    "Title": "Holy Trinity · Andrei Rublev",
+    "File": "icon-rublev-trinity.webp",
+    "Credit": "Andrei Rublev (–1430) · from 1425 until 1427",
+    "Source": "https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-ce50ffb5b273469d"
+    ]
+  },
+  "icon-ustiug": {
+    "Title": "Mother of God · Annunciation of Ustiug",
+    "File": "icon-ustiug.webp",
+    "Credit": "Ustiug Annunciation · 12th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A3%D1%81%D1%82%D1%8E%D0%B6%D1%81%D0%BA%D0%BE%D0%B5_-_Google_Art_Project.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-f504658e5c6ecd09"
+    ]
+  },
+  "icon-unexpected-joy": {
+    "Title": "Mother of God · Unexpected Joy",
+    "File": "icon-unexpected-joy.webp",
+    "Credit": "Russian icon · 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nechayannay_Radost_009.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-cdf26d724409cf82",
+      "entry-955c3a5e02e17f00",
+      "entry-ab7eae2f11f10f46"
+    ]
+  },
+  "icon-minds": {
+    "Title": "Mother of God · Enlightener of Minds",
+    "File": "icon-minds.webp",
+    "Credit": "1780s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pribavlenie_uma.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-ec21af9176dd637f"
+    ]
+  },
+  "icon-mandylion": {
+    "Title": "Image of Christ Not Made by Hands",
+    "File": "icon-mandylion.webp",
+    "Credit": "Circa 1100",
+    "Source": "https://commons.wikimedia.org/wiki/File:Christos_Acheiropoietos.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-743ef7a6afbc51e7"
+    ]
+  },
+  "icon-coins": {
+    "Title": "Mother of God · Joy of All Who Sorrow · With Coins",
+    "File": "icon-coins.webp",
+    "Credit": "Saint Petersburg · 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Vseh_skorbyaschih_Radost_(original).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-b87d3b1f9ff60eb8"
+    ]
+  },
+  "icon-yelets": {
+    "Title": "Mother of God · Yelets-Chernigov",
+    "File": "icon-yelets.webp",
+    "Credit": "18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Elezkaja2.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c4e6c1c27fa0f541",
+      "entry-83d63f91a0a7f376"
+    ]
+  },
+  "icon-penza": {
+    "Title": "Mother of God · Kazan of Penza",
+    "File": "icon-penza.webp",
+    "Credit": "2nd quarter - mid-17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D0%9F%D0%B5%D0%BD%D0%B7%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-19f058e563ede6d3"
+    ]
+  },
+  "icon-stromyn": {
+    "Title": "Mother of God · Cyprus of Stromyn",
+    "File": "icon-stromyn.webp",
+    "Credit": "Stromyn · Wikimedia Commons",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%8B_%D0%9A%D0%B8%D0%BF%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D0%A1%D1%82%D1%80%D0%BE%D0%BC%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-3edc4b17d7462773",
+      "entry-a1a2818fdbd26db1"
+    ]
+  },
+  "icon-novodvor": {
+    "Title": "Mother of God · Novodvor",
+    "File": "icon-novodvor.webp",
+    "Credit": "Sofia Snessoreva · Novodvor",
+    "Source": "https://commons.wikimedia.org/wiki/File:Novodvorskaja.jpeg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a5805137ae8675eb"
+    ]
+  },
+  "icon-fiery": {
+    "Title": "Mother of God · Fiery Vision",
+    "File": "icon-fiery.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D0%B0_%D0%9E%D0%B3%D0%BD%D0%B5%D0%B2%D0%B8%D0%B4%D0%BD%D0%B0%D1%8F.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-d1ff89cbf2b1a54c"
+    ]
+  },
+  "icon-yug": {
+    "Title": "Mother of God · Yug",
+    "File": "icon-yug.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%B3%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-88ff51770262e94e"
+    ]
+  },
+  "icon-pisidia": {
+    "Title": "Mother of God · Pisidia",
+    "File": "icon-pisidia.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pisidijskaya1.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-b1b2bf72093480f0"
+    ]
+  },
+  "icon-before-birth": {
+    "Title": "Mother of God · Before Birth and After Birth the Virgin",
+    "File": "icon-before-birth.webp",
+    "Credit": "София Снессорева · 1898",
+    "Source": "https://commons.wikimedia.org/wiki/File:Prezde_Rozdestva_Deva.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-615c6fe1e113fbba"
+    ]
+  },
+  "icon-seliger": {
+    "Title": "Mother of God · Vladimir of Seliger",
+    "File": "icon-seliger.webp",
+    "Credit": "1898",
+    "Source": "https://commons.wikimedia.org/wiki/File:Seligerskaya-1.jpg",
+    "Rights": "CC0",
+    "Subjects": [
+      "entry-cf5ae59bb984006d"
+    ]
+  },
+  "icon-slovensk": {
+    "Title": "Mother of God · Slovensk",
+    "File": "icon-slovensk.webp",
+    "Credit": "XVII",
+    "Source": "https://commons.wikimedia.org/wiki/File:Slovinskaya_icon_of_Our_Lady_1628.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-544c8ac92224369a"
+    ]
+  },
+  "icon-tupichevsk": {
+    "Title": "Mother of God · Tupichevsk",
+    "File": "icon-tupichevsk.webp",
+    "Credit": "Early 20th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hodegetria_Tupichovskaya.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-23765e46d1f492d4"
+    ]
+  },
+  "icon-pskov": {
+    "Title": "Mother of God · Tenderness of the Pskov Caves",
+    "File": "icon-pskov.webp",
+    "Credit": "Иеромонах Арсений · 1520",
+    "Source": "https://commons.wikimedia.org/wiki/File:Umilenie.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-9c062a95d23644dc",
+      "entry-114c5f5eeeb9a845",
+      "entry-77368e882aebfac2"
+    ]
+  },
+  "icon-caves-dormition": {
+    "Title": "Mother of God · Dormition of the Kiev Caves",
+    "File": "icon-caves-dormition.webp",
+    "Credit": "Kyiv · 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%86%D0%BA%D0%BE%D0%BD%D0%B0_%D0%A3%D1%81%D0%BF%D1%96%D0%BD%D0%BD%D1%8F_%D0%9F%D1%80%D0%B5%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%97_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%96_%D0%9B%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D1%96%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0_%D1%88%D0%BA%D0%BE%D0%BB%D0%B0.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a6a0a06f47ac1e2e",
+      "entry-48bee1a119ea9400"
+    ]
+  },
+  "icon-chirsk": {
+    "Title": "Mother of God · Chirsk",
+    "File": "icon-chirsk.webp",
+    "Credit": "Lumaca · 15 June 2021",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8_2.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "entry-b9fe1b0825b7bda9"
+    ]
+  },
+  "icon-pec": {
+    "Title": "Mother of God · Peć",
+    "File": "icon-pec.webp",
+    "Credit": "Teofilovic37 · 13 October 2025",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%83%D0%B4%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%BD%D0%B0_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%9C%D0%B0%D1%98%D0%BA%D0%B5_%D0%91%D0%BE%D0%B6%D0%B8%D1%98%D0%B5,_%D0%9F%D0%B5%D1%9B%D0%BA%D0%B0_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B8%D1%86%D0%B0.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "entry-b4af4f6eb7f1f482"
+    ]
+  },
+  "icon-wisdom": {
+    "Title": "Holy Wisdom · Kiev",
+    "File": "icon-wisdom.webp",
+    "Credit": "Russian Museum · 1812",
+    "Source": "https://commons.wikimedia.org/wiki/File:Holy_Wisdom_(1812,_Russian_museum).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-bbd5b29f7182a1a8"
+    ]
+  },
+  "icon-igor": {
+    "Title": "Mother of God · Igor",
+    "File": "icon-igor.webp",
+    "Credit": "Кон. XIV - нач. XV вв",
+    "Source": "https://commons.wikimedia.org/wiki/File:Igorevskaya_ikona_GRM.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "igor-icon"
+    ]
+  },
+  "icon-arabia": {
+    "Title": "Mother of God · Arabia",
+    "File": "icon-arabia.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Arapetskaya_icona.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c01bc5d38e90cdf1"
+    ]
+  },
+  "portrait-athanasius-alexandria": {
+    "Title": "St. Athanasius the Great of Alexandria",
+    "File": "portrait-athanasius-alexandria.webp",
+    "Credit": "Icon of Athanasius of Alexandria · Wikimedia Commons",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ikone_Athanasius_von_Alexandria.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "athanasius-alexandria"
+    ]
+  },
+  "portrait-entry-149b31572ae3d54d": {
+    "Title": "St. Stephen Vladislav I of Serbia",
+    "File": "portrait-entry-149b31572ae3d54d.webp",
+    "Credit": "Mileševa Monastery · via Boban Marković",
+    "Source": "https://commons.wikimedia.org/wiki/File:Fresco_of_Stefan_Vladislav,_Mile%C5%A1eva,_edited.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-149b31572ae3d54d"
+    ]
+  },
+  "portrait-entry-390c17d0e643591f": {
+    "Title": "Venerable Paisius of Uglich",
+    "File": "portrait-entry-390c17d0e643591f.webp",
+    "Credit": "Артель Федора Рожнова · circa 1706",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B8%D1%81%D0%B8%D0%B9_%D0%A3%D0%B3%D0%BB%D0%B8%D1%87%D1%81%D0%BA%D0%B8%D0%B9.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-390c17d0e643591f"
+    ]
+  },
+  "portrait-entry-1a56afd2f4cc448f": {
+    "Title": "St. Milica of Serbia, in monasticism Eugenia",
+    "File": "portrait-entry-1a56afd2f4cc448f.webp",
+    "Credit": "Ljubostinja Monastery · 1402–1405",
+    "Source": "https://commons.wikimedia.org/wiki/File:Milica_Ljubostinja1.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-1a56afd2f4cc448f"
+    ]
+  },
+  "portrait-entry-458f12786d849e98": {
+    "Title": "Venerable Pachomius of Nerekhta",
+    "File": "portrait-entry-458f12786d849e98.webp",
+    "Credit": "1707",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pachomius_of_Nerekhta.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-458f12786d849e98"
+    ]
+  },
+  "portrait-entry-529dcf7b40436ec0": {
+    "Title": "St. Ioasaph, Bishop of Belgorod",
+    "File": "portrait-entry-529dcf7b40436ec0.webp",
+    "Credit": "18-19 c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Joasaph_of_Belgorod_(GIM).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-529dcf7b40436ec0"
+    ]
+  },
+  "portrait-entry-5eaee87c46fe16aa": {
+    "Title": "St. Paul, metropolitan of Tobolsk (1770)",
+    "File": "portrait-entry-5eaee87c46fe16aa.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pavel_of_Tobolsk.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-5eaee87c46fe16aa"
+    ]
+  },
+  "portrait-entry-611fb0d2bf29bf7e": {
+    "Title": "St. Arsenius, Bishop of Tver",
+    "File": "portrait-entry-611fb0d2bf29bf7e.webp",
+    "Credit": "1654",
+    "Source": "https://commons.wikimedia.org/wiki/File:Arseny_of_Tver_(fresco).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-611fb0d2bf29bf7e"
+    ]
+  },
+  "portrait-entry-864fba3e08b0b212": {
+    "Title": "Martyr Abraham of Bulgaria",
+    "File": "portrait-entry-864fba3e08b0b212.webp",
+    "Credit": "Икона · Конец XIX в.",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2._%D0%BC%D1%83%D1%87._%D0%90%D0%B2%D1%80%D0%B0%D0%B0%D0%BC%D0%B8%D0%B9_%D0%91%D0%BE%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D0%B9_(%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BD%D1%86%D0%B0_XIX_%D0%B2.).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-864fba3e08b0b212"
+    ]
+  },
+  "portrait-entry-90ab1ad2fba279a1": {
+    "Title": "Venerable Shio of Mgvime",
+    "File": "portrait-entry-90ab1ad2fba279a1.webp",
+    "Credit": "14 c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Shio_of_Mgvime.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-90ab1ad2fba279a1"
+    ]
+  },
+  "portrait-entry-a9d186dd3ac579b5": {
+    "Title": "St. Vsevolod, Prince of Pskov",
+    "File": "portrait-entry-a9d186dd3ac579b5.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Vsevolod_of_Pskov.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a9d186dd3ac579b5"
+    ]
+  },
+  "portrait-entry-b9e71af01654e7c4": {
+    "Title": "St. Spyridon, Patriarch of Serbia",
+    "File": "portrait-entry-b9e71af01654e7c4.webp",
+    "Credit": "Fresco painter of the Patriarchate of Peć · circa 1396",
+    "Source": "https://commons.wikimedia.org/wiki/File:Serbian_Patriarch_Spiridon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-b9e71af01654e7c4"
+    ]
+  },
+  "portrait-entry-c3798f977c24d9d2": {
+    "Title": "Blessed Xenia of St. Petersburg",
+    "File": "portrait-entry-c3798f977c24d9d2.webp",
+    "Credit": "1900s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ksenia_of_petersbourg.jpeg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c3798f977c24d9d2"
+    ]
+  },
+  "portrait-john-chrysostom": {
+    "Title": "St. John Chrysostom",
+    "File": "portrait-john-chrysostom.webp",
+    "Credit": "Hagia Sophia, Constantinople · Mosaic",
+    "Source": "https://commons.wikimedia.org/wiki/File:Johnchrysostom.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "john-chrysostom"
+    ]
+  },
+  "portrait-s-12f8521d9512": {
+    "Title": "St. Ephraim, Patriarch of Serbia",
+    "File": "portrait-s-12f8521d9512.webp",
+    "Credit": "1621/1622",
+    "Source": "https://commons.wikimedia.org/wiki/File:Patrijarh_srpski_Jefrem.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-12f8521d9512"
+    ]
+  },
+  "portrait-s-1852102d3658": {
+    "Title": "Saint Anna, Mother of the Prophet Samuel",
+    "File": "portrait-s-1852102d3658.webp",
+    "Credit": "10th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Anne_BnF_Grec_139_fol._428v.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-1852102d3658"
+    ]
+  },
+  "portrait-s-277d94bf3954": {
+    "Title": "Venerable Sergius of Radonezh",
+    "File": "portrait-s-277d94bf3954.webp",
+    "Credit": "Embroidered shroud · 1420s · via Arpieyn I",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D0%B9_%D0%A0%D0%B0%D0%B4%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B8%D0%B9_%D0%9F%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-277d94bf3954"
+    ]
+  },
+  "portrait-s-3b5b74b4ac02": {
+    "Title": "Saint Gregory Palamas, Archbishop of Thessalonica",
+    "File": "portrait-s-3b5b74b4ac02.webp",
+    "Credit": "15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_14%D0%B2.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-3b5b74b4ac02"
+    ]
+  },
+  "portrait-s-3c75b27bec56": {
+    "Title": "Venerable Naum the Wonderworker of Ohrid",
+    "File": "portrait-s-3c75b27bec56.webp",
+    "Credit": "Last quarter 14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:SaintNaum.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-3c75b27bec56"
+    ]
+  },
+  "portrait-s-3d804b380a5e": {
+    "Title": "St. Gleb, Passion-Bearer of Rus’",
+    "File": "portrait-s-3d804b380a5e.webp",
+    "Credit": "Between 1301 and 1325",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Gleb_(1301-1325).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-3d804b380a5e"
+    ]
+  },
+  "portrait-s-443a9129a83c": {
+    "Title": "Venerable Paul the Simple",
+    "File": "portrait-s-443a9129a83c.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Paul_the_Simple_of_Egypt_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-443a9129a83c"
+    ]
+  },
+  "portrait-s-46e4bebe8388": {
+    "Title": "Venerable Sabbas of Storozhev, Abbot of Zvenigorod",
+    "File": "portrait-s-46e4bebe8388.webp",
+    "Credit": "Shroud · 1647–1649 · via Arpieyn I",
+    "Source": "https://commons.wikimedia.org/wiki/File:Savva_Storozhevsky_-_shroud.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-46e4bebe8388"
+    ]
+  },
+  "portrait-s-54fc7a0f8e41": {
+    "Title": "Venerable Barlaam the Wonderworker of Khutyn",
+    "File": "portrait-s-54fc7a0f8e41.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Barlaam_of_Khutyn.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-54fc7a0f8e41"
+    ]
+  },
+  "portrait-s-5851283ada68": {
+    "Title": "Venerable Isaac the Confessor",
+    "File": "portrait-s-5851283ada68.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%98%D1%81%D0%B0%D0%B0%D0%BA%D0%B8%D0%B9_%D0%94%D0%B0%D0%BB%D0%BC%D0%B0%D1%82%D1%81%D0%BA%D0%B8%D0%B9._%D0%98%D0%BA%D0%BE%D0%BD%D0%B0._%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F,_XVII_%D0%B2%D0%B5%D0%BA.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-5851283ada68"
+    ]
+  },
+  "portrait-s-5e2150ecbef1": {
+    "Title": "Venerable Theodosius of the Kiev Caves",
+    "File": "portrait-s-5e2150ecbef1.webp",
+    "Credit": "Ок. 1288",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theodosius_of_the_Caves_from_Pecherskaya_(Svenskaya)_icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-5e2150ecbef1"
+    ]
+  },
+  "portrait-s-644b2a1afe65": {
+    "Title": "Holy Great-Martyr Euphemia of Chalcedon",
+    "File": "portrait-s-644b2a1afe65.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Euphemia.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-644b2a1afe65"
+    ]
+  },
+  "portrait-s-6a993d3d1eb9": {
+    "Title": "Venerable Ephraim of the Kiev Caves, Bishop of Pereyaslavl",
+    "File": "portrait-s-6a993d3d1eb9.webp",
+    "Credit": "17th century · via Arpieyn I",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%95%D1%84%D1%80%D0%B5%D0%BC,_%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%9F%D0%B5%D1%80%D0%B5%D1%8F%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.png",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-6a993d3d1eb9"
+    ]
+  },
+  "portrait-s-6eac48a4c4a6": {
+    "Title": "Venerable Anthony the Roman of Novgorod",
+    "File": "portrait-s-6eac48a4c4a6.webp",
+    "Credit": "1573 · via Arpieyn I",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Anthony_the_Roman.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-6eac48a4c4a6"
+    ]
+  },
+  "portrait-s-74ffd6012eef": {
+    "Title": "Saint Mary of Egypt",
+    "File": "portrait-s-74ffd6012eef.webp",
+    "Credit": "Hrom.nv · 31 March 2026",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%8F_%D0%84%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D1%8C%D0%BA%D0%B0_%D0%B7_%D0%B6%D0%B8%D1%82%D1%96%D1%94%D0%BC._%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D1%96%D0%BA%D0%BE%D0%BD%D0%B0_%D0%BA%D1%96%D0%BD%D1%86%D1%8F_XVII_%D1%81%D1%82._%D0%A1%D0%B5%D0%BB%D0%BE_%D0%9B%D1%96%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D1%82%D0%B5._-_Mary_of_Egypt_with_her_Life._Ukrainian_icon,_late_17th_century._Liskovate_village..jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-74ffd6012eef"
+    ]
+  },
+  "portrait-s-88f7aaf888b7": {
+    "Title": "Holy Martyr Stephen Dechanski, King of Serbia",
+    "File": "portrait-s-88f7aaf888b7.webp",
+    "Credit": "14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stefan_Decanski_ktitor.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-88f7aaf888b7"
+    ]
+  },
+  "portrait-s-8cc137852186": {
+    "Title": "St. Cyril, Teacher of the Slavs",
+    "File": "portrait-s-8cc137852186.webp",
+    "Credit": "Sławomir Czyż · 27 June 2006",
+    "Source": "https://commons.wikimedia.org/wiki/File:Icon_of_Saint_Cyril,_The_Holy_Mount_of_Grabarka.jpg",
+    "Rights": "CC BY 3.0",
+    "Subjects": [
+      "s-8cc137852186"
+    ]
+  },
+  "portrait-s-979c8db6f824": {
+    "Title": "St. Boris, Passion-Bearer of Rus’",
+    "File": "portrait-s-979c8db6f824.webp",
+    "Credit": "Between 1301 and 1325",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Boris_(1301-1325).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-979c8db6f824"
+    ]
+  },
+  "portrait-s-9857be0b16af": {
+    "Title": "Saint Alexander Nevsky",
+    "File": "portrait-s-9857be0b16af.webp",
+    "Credit": "Collective of Kremlin Armory artists · 1672",
+    "Source": "https://commons.wikimedia.org/wiki/File:AlexanderNevskyTitul.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-9857be0b16af"
+    ]
+  },
+  "portrait-s-a9419173909e": {
+    "Title": "Venerable John of Rila",
+    "File": "portrait-s-a9419173909e.webp",
+    "Credit": "1 January 1259",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2._%D0%98%D0%B2%D0%B0%D0%BD_%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8.jpg",
+    "Rights": "CC0",
+    "Subjects": [
+      "s-a9419173909e"
+    ]
+  },
+  "portrait-s-98afe7523080": {
+    "Title": "Saint Nicephorus the Confessor, Patriarch of Constantinople",
+    "File": "portrait-s-98afe7523080.webp",
+    "Credit": "Middle of the 9th Century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Chludov_Nikephoros_I_of_Constantinople.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-98afe7523080"
+    ]
+  },
+  "portrait-s-a957f50e333f": {
+    "Title": "Venerable Acacius of Sinai",
+    "File": "portrait-s-a957f50e333f.webp",
+    "Credit": "1380",
+    "Source": "https://commons.wikimedia.org/wiki/File:Akakiy_of_Sinay.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a957f50e333f"
+    ]
+  },
+  "portrait-s-a955c312f830": {
+    "Title": "St. Anna, Mother of the Theotokos",
+    "File": "portrait-s-a955c312f830.webp",
+    "Credit": "(1440 - 1460)",
+    "Source": "https://commons.wikimedia.org/wiki/File:Chanter_Angelos_Akotandos_-_St_Anne_with_the_Virgin_-_Google_Art_Project.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a955c312f830"
+    ]
+  },
+  "portrait-s-a9cae00ea2dc": {
+    "Title": "St. Joanikije II, First Patriarch of Serbia",
+    "File": "portrait-s-a9cae00ea2dc.webp",
+    "Credit": "Dilic · 3 May 2014",
+    "Source": "https://commons.wikimedia.org/wiki/File:Joanikije2.jpg",
+    "Rights": "CC BY-SA 3.0",
+    "Subjects": [
+      "s-a9cae00ea2dc"
+    ]
+  },
+  "portrait-s-ae74694cc0df": {
+    "Title": "Holy Apostle Aquila",
+    "File": "portrait-s-ae74694cc0df.webp",
+    "Credit": "Circa 1318",
+    "Source": "https://commons.wikimedia.org/wiki/File:Martyrdom_of_St._Aquila_(Kosovo,_Grachanica,_c._1318).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-ae74694cc0df"
+    ]
+  },
+  "portrait-s-bebe28868e4b": {
+    "Title": "Hieromartyr Alexander, Bishop of Jerusalem",
+    "File": "portrait-s-bebe28868e4b.webp",
+    "Credit": "15th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Alexander_of_Jerusalem.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-bebe28868e4b"
+    ]
+  },
+  "portrait-s-c531d1ab38bd": {
+    "Title": "St. Stefan Lazarević, Despot of Serbia",
+    "File": "portrait-s-c531d1ab38bd.webp",
+    "Credit": "Wikimedia Commons · Stefan Lazarevic",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stefan_Lazarevic.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-c531d1ab38bd"
+    ]
+  },
+  "portrait-s-c2c5f15f0f9e": {
+    "Title": "St. Danilo II, Archbishop of Serbia",
+    "File": "portrait-s-c2c5f15f0f9e.webp",
+    "Credit": "1300s",
+    "Source": "https://commons.wikimedia.org/wiki/File:DaniloII.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-c2c5f15f0f9e"
+    ]
+  },
+  "portrait-s-cb555d404783": {
+    "Title": "Saint Sava II, Archbishop of Serbia",
+    "File": "portrait-s-cb555d404783.webp",
+    "Credit": "XIV century Serbian painter · 1346/1347",
+    "Source": "https://commons.wikimedia.org/wiki/File:Loza_Nemanjica_Decani_e_5.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-cb555d404783"
+    ]
+  },
+  "portrait-s-cfd7e499056a": {
+    "Title": "Saint Jonah, Metropolitan of Moscow",
+    "File": "portrait-s-cfd7e499056a.webp",
+    "Credit": "16th century · via Arpieyn I",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8_%D0%92%D1%81%D0%B5%D1%8F_%D0%A0%D1%83%D1%81%D0%B8_%D0%98%D0%BE%D0%BD%D0%B0.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-cfd7e499056a"
+    ]
+  },
+  "portrait-s-d88bbc56eee0": {
+    "Title": "St. Arsenije I Sremac, Archbishop of Serbia",
+    "File": "portrait-s-d88bbc56eee0.webp",
+    "Credit": "14/15. Century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Arsenije_I_Sremac.jpeg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-d88bbc56eee0"
+    ]
+  },
+  "portrait-s-dbc63c30de19": {
+    "Title": "St. Methodius, Teacher of the Slavs",
+    "File": "portrait-s-dbc63c30de19.webp",
+    "Credit": "Kirsan · 6 October 2015",
+    "Source": "https://commons.wikimedia.org/wiki/File:Icon_of_Saint_Methodius,_The_Holy_Mount_of_Grabarka.png",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-dbc63c30de19"
+    ]
+  },
+  "portrait-s-e0eed83868ce": {
+    "Title": "St. Clement, Archbishop of Ohrid",
+    "File": "portrait-s-e0eed83868ce.webp",
+    "Credit": "Ohrid · 13th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Clement_of_Ohrid_(icon,_13th-14th_century).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e0eed83868ce"
+    ]
+  },
+  "portrait-s-dd8491338b0e": {
+    "Title": "Saint Philip, Metropolitan of Moscow",
+    "File": "portrait-s-dd8491338b0e.webp",
+    "Credit": "Simon Ushakov (1626–1686) · second part XVII c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Philip_Metropolitan_of_Moscow_(icon).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-dd8491338b0e"
+    ]
+  },
+  "portrait-s-e4e89a73d9a6": {
+    "Title": "Venerable Nil Sorsky",
+    "File": "portrait-s-e4e89a73d9a6.webp",
+    "Credit": "Wikimedia Commons · Nilsora",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nilsora.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e4e89a73d9a6"
+    ]
+  },
+  "portrait-s-e8ee6a067279": {
+    "Title": "Blessed Maximus the Greek",
+    "File": "portrait-s-e8ee6a067279.webp",
+    "Credit": "XVI-XVII",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC_%D0%93%D1%80%D0%B5%D0%BA.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e8ee6a067279"
+    ]
+  },
+  "portrait-s-ea96616fd8a8": {
+    "Title": "Venerable Maximus the Confessor",
+    "File": "portrait-s-ea96616fd8a8.webp",
+    "Credit": "Icon of Maximus the Confessor · Wikimedia Commons",
+    "Source": "https://commons.wikimedia.org/wiki/File:Maksim_ispovednik.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-ea96616fd8a8"
+    ]
+  },
+  "portrait-s-f0600c88b9e2": {
+    "Title": "Holy Great-Martyr Theodore the General",
+    "File": "portrait-s-f0600c88b9e2.webp",
+    "Credit": "Manuel Panselinos",
+    "Source": "https://commons.wikimedia.org/wiki/File:Teodor_Stratilat.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-f0600c88b9e2"
+    ]
+  },
+  "portrait-seraphim-sarov": {
+    "Title": "St. Seraphim of Sarov",
+    "File": "portrait-seraphim-sarov.webp",
+    "Credit": "Saint Seraphim of Sarov · via ElNoveletenio123",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Seraphim_of_Sarov.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "seraphim-sarov"
+    ]
+  },
+  "portrait-simeon-serbia": {
+    "Title": "St. Simeon the Myrrh-streaming",
+    "File": "portrait-simeon-serbia.webp",
+    "Credit": "1568",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stefan_Nemanja.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "simeon-serbia"
+    ]
+  },
+  "portrait-valaam-herman": {
+    "Title": "Venerable Sergius and Herman of Valaam",
+    "File": "portrait-valaam-herman.webp",
+    "Credit": "19th century icon",
+    "Source": "https://commons.wikimedia.org/wiki/File:SergiyandHermanofValaam.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "valaam-herman",
+      "valaam-sergius"
+    ]
+  },
+  "portrait-basil-caesarea": {
+    "Title": "St. Basil the Great",
+    "File": "portrait-basil-caesarea.webp",
+    "Credit": "Hosios Loukas · 11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Basil_of_Caesarea.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "basil-caesarea"
+    ]
+  },
+  "portrait-entry-b1d1af1f7f2d8315": {
+    "Title": "Virgin-martyr Euphrasia of Nicomedia (303)",
+    "File": "portrait-entry-b1d1af1f7f2d8315.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Euphrasia_of_Nicomedia_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-b1d1af1f7f2d8315"
+    ]
+  },
+  "portrait-entry-c210bd1cce749830": {
+    "Title": "St. Moses, archbishop of Novgorod (1362)",
+    "File": "portrait-entry-c210bd1cce749830.webp",
+    "Credit": "До XIX века",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9C%D0%BE%D0%B8%D1%81%D0%B5%D0%B9,_%D0%90%D1%80%D1%85%D0%B8%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%B9.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c210bd1cce749830"
+    ]
+  },
+  "portrait-entry-ed83d7917ad54a0e": {
+    "Title": "Venerable Juliana of Lazarevskoye (1604)",
+    "File": "portrait-entry-ed83d7917ad54a0e.webp",
+    "Credit": "1870s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Juliana_of_Murom.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-ed83d7917ad54a0e"
+    ]
+  },
+  "portrait-entry-dcf943d2d0c2b62a": {
+    "Title": "St Theophan the Recluse",
+    "File": "portrait-entry-dcf943d2d0c2b62a.webp",
+    "Credit": "P.F. Borel · 1860",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theophan_the_Recluse.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-dcf943d2d0c2b62a"
+    ]
+  },
+  "portrait-s-0f5a600017c3": {
+    "Title": "Venerable Macarius the Great",
+    "File": "portrait-s-0f5a600017c3.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Macarius_the_Great.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-0f5a600017c3"
+    ]
+  },
+  "portrait-s-17489a9d46ee": {
+    "Title": "Venerable Martyr Anastasius the Persian",
+    "File": "portrait-s-17489a9d46ee.webp",
+    "Credit": "Liturgia Latina · 19 May 2019",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Anastasius_the_Persian.jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-17489a9d46ee"
+    ]
+  },
+  "portrait-s-18d3a7dbf406": {
+    "Title": "Venerable Isaac the Syrian",
+    "File": "portrait-s-18d3a7dbf406.webp",
+    "Credit": "1389",
+    "Source": "https://commons.wikimedia.org/wiki/File:Issac_Syrus_1389.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-18d3a7dbf406"
+    ]
+  },
+  "portrait-s-60a78a274d71": {
+    "Title": "Venerable Theodosius the Great",
+    "File": "portrait-s-60a78a274d71.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theodosius_the_Cenobiarch_(mosaic_in_Nea_Moni).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-60a78a274d71"
+    ]
+  },
+  "portrait-s-66e6eeec7f53": {
+    "Title": "Saint Gregory the Theologian, Archbishop of Constantinople",
+    "File": "portrait-s-66e6eeec7f53.webp",
+    "Credit": "Before XXc.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sv_Gr_Bogoslov_Simonopetra_kr18v.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-66e6eeec7f53"
+    ]
+  },
+  "portrait-s-7793db4d3f2b": {
+    "Title": "Venerable Anthony the Great",
+    "File": "portrait-s-7793db4d3f2b.webp",
+    "Credit": "Michael Damaskinos (1530–1593) · between 1550 and 1593",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Anthony_(Damaskinos).png",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-7793db4d3f2b"
+    ]
+  },
+  "portrait-s-a802fb15f7b2": {
+    "Title": "Venerable Euthymius the Great",
+    "File": "portrait-s-a802fb15f7b2.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Euthymius_the_Great_(mosaic_in_Nea_Moni).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a802fb15f7b2"
+    ]
+  },
+  "portrait-s-b35eb2621567": {
+    "Title": "Saint Gregory, Bishop of Nyssa",
+    "File": "portrait-s-b35eb2621567.webp",
+    "Credit": "14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Gregory_of_Nyssa.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b35eb2621567"
+    ]
+  },
+  "portrait-s-e33f4609f95e": {
+    "Title": "Saint Mark, Archbishop of Ephesus",
+    "File": "portrait-s-e33f4609f95e.webp",
+    "Credit": "Late 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Mark_of_Ephesus.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e33f4609f95e"
+    ]
+  },
+  "portrait-s-e47322becd77": {
+    "Title": "Venerable Ephraim the Syrian",
+    "File": "portrait-s-e47322becd77.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ephrem_the_Syrian_(mosaic_in_Nea_Moni).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e47322becd77"
+    ]
+  },
+  "portrait-s-fb86b96c0fef": {
+    "Title": "Saint Dominica",
+    "File": "portrait-s-fb86b96c0fef.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Domnica_of_Constantinople_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-fb86b96c0fef"
+    ]
+  },
+  "portrait-entry-144a6b67f4c7feeb": {
+    "Title": "Venerable Tryphon, abbot, of Vyatka (1612)",
+    "File": "portrait-entry-144a6b67f4c7feeb.webp",
+    "Credit": "End of XVII c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Trifon-Vyatskiy.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-144a6b67f4c7feeb"
+    ]
+  },
+  "portrait-entry-16cb779454fb2745": {
+    "Title": "St. Stefan Dragutin, in Monasticism Theoctistus",
+    "File": "portrait-entry-16cb779454fb2745.webp",
+    "Credit": "1296",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stefan_Dragutin,_Arilje.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-16cb779454fb2745"
+    ]
+  },
+  "portrait-entry-1ebc8286129c6a13": {
+    "Title": "Venerable Ambrose of Optina",
+    "File": "portrait-entry-1ebc8286129c6a13.webp",
+    "Credit": "Via Lozman · Russian Wikipedia",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ambrosius_of_Optina.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-1ebc8286129c6a13"
+    ]
+  },
+  "portrait-s-049e07ab3242": {
+    "Title": "Venerable Martyr Lucian, Presbyter of Antioch",
+    "File": "portrait-s-049e07ab3242.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Lucian_of_Antioch_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-049e07ab3242"
+    ]
+  },
+  "portrait-s-0670c5bc0270": {
+    "Title": "Hieromartyr Dionysius the Areopagite",
+    "File": "portrait-s-0670c5bc0270.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Areopagita.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-0670c5bc0270"
+    ]
+  },
+  "portrait-s-071b6dc164f5": {
+    "Title": "St. Peter of Cetinje, Metropolitan of Montenegro",
+    "File": "portrait-s-071b6dc164f5.webp",
+    "Credit": "Via Nikola Smolenski and TRAJAN 117",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Peter_of_Cetinje.jpg",
+    "Rights": "CC BY-SA 3.0",
+    "Subjects": [
+      "s-071b6dc164f5"
+    ]
+  },
+  "portrait-s-0b345b54397e": {
+    "Title": "Saint Ignatius, Patriarch of Constantinople",
+    "File": "portrait-s-0b345b54397e.webp",
+    "Credit": "Wikimedia Commons · Hagia Sophia Constantinople (cropped)",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Constantinople_(cropped).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-0b345b54397e"
+    ]
+  },
+  "portrait-s-24fa7672e784": {
+    "Title": "Saint Hilarion, Bishop of Meglen",
+    "File": "portrait-s-24fa7672e784.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ilarion_Meglenski.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-24fa7672e784"
+    ]
+  },
+  "portrait-s-4efedc17804b": {
+    "Title": "Great Martyr Demetrius of Thessalonica",
+    "File": "portrait-s-4efedc17804b.webp",
+    "Credit": "Manuel Panselinos · between 1290 and 1310",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Demetrius_of_Protat.JPG",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-4efedc17804b"
+    ]
+  },
+  "portrait-s-7557a38fbc43": {
+    "Title": "Venerable Hilarion the Great",
+    "File": "portrait-s-7557a38fbc43.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hilarion_the_Great_(Menologion_of_Basil_II)_(cropped).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-7557a38fbc43"
+    ]
+  },
+  "portrait-s-8a39e6a9d1f3": {
+    "Title": "Holy Prophet Hosea",
+    "File": "portrait-s-8a39e6a9d1f3.webp",
+    "Credit": "18 century icon painter · Early 18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hosea.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-8a39e6a9d1f3"
+    ]
+  },
+  "portrait-s-bcce6f6caf32": {
+    "Title": "Venerable Theophanes the Branded",
+    "File": "portrait-s-bcce6f6caf32.webp",
+    "Credit": "11-13th cent.",
+    "Source": "https://commons.wikimedia.org/wiki/File:TheophanesG.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-bcce6f6caf32"
+    ]
+  },
+  "portrait-s-a78f323481cd": {
+    "Title": "Venerable Prohor of Pčinja",
+    "File": "portrait-s-a78f323481cd.webp",
+    "Credit": "Before XX Century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Prohor_Pchinski_Fresco.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a78f323481cd"
+    ]
+  },
+  "portrait-s-dc2cffbe22b1": {
+    "Title": "Holy King Milutin",
+    "File": "portrait-s-dc2cffbe22b1.webp",
+    "Credit": "14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ljevis31.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-dc2cffbe22b1"
+    ]
+  },
+  "portrait-s-f2611e3c8aa8": {
+    "Title": "St. Stefan Štiljanović, Despot of Serbia",
+    "File": "portrait-s-f2611e3c8aa8.webp",
+    "Credit": "Stefan Štiljanović",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stefan_%C5%A0tiljanovi%C4%87.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-f2611e3c8aa8"
+    ]
+  },
+  "portrait-entry-a4aa1c001d86ba30": {
+    "Title": "St. John Maximovitch, Metropolitan of Tobolsk",
+    "File": "portrait-entry-a4aa1c001d86ba30.webp",
+    "Credit": "18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:John_of_Tobolsk_(2part_XVIII).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-a4aa1c001d86ba30"
+    ]
+  },
+  "portrait-s-51075dc93707": {
+    "Title": "Saint Sampson the Hospitable",
+    "File": "portrait-s-51075dc93707.webp",
+    "Credit": "Attributed to the Dikariev workshop · circa 1900",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sampson_the_Hospitable_att._to_M.Dikarev_(c._1900,_Sotheby's).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-51075dc93707"
+    ]
+  },
+  "portrait-s-68f4ea1c343a": {
+    "Title": "Venerable David of Thessalonica",
+    "File": "portrait-s-68f4ea1c343a.webp",
+    "Credit": "Before XIX c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:David_of_Thessalonica.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-68f4ea1c343a"
+    ]
+  },
+  "portrait-s-85876b6386ba": {
+    "Title": "Saint Callistus I, Patriarch of Constantinople",
+    "File": "portrait-s-85876b6386ba.webp",
+    "Credit": "18th_Century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Callistus_I_of_Constantinople_-_18th_Century_Icon_Detail.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-85876b6386ba"
+    ]
+  },
+  "portrait-s-8bc3d7affd1a": {
+    "Title": "Hieromartyr Eusebius, Bishop of Samosata",
+    "File": "portrait-s-8bc3d7affd1a.webp",
+    "Credit": "Menaion icon · 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menaion_icon_(17_c.,_TsAK)_-_June_-_35_Eusebius_of_Samosata.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-8bc3d7affd1a"
+    ]
+  },
+  "portrait-s-77a75636835f": {
+    "Title": "Holy Martyr Justin the Philosopher",
+    "File": "portrait-s-77a75636835f.webp",
+    "Credit": "End XIX c.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Justin_filozof.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-77a75636835f"
+    ]
+  },
+  "portrait-s-eedc56d02e1d": {
+    "Title": "Saint Cyril of Belozersk",
+    "File": "portrait-s-eedc56d02e1d.webp",
+    "Credit": "Dionisy Glushitsky",
+    "Source": "https://commons.wikimedia.org/wiki/File:Kirill_Belozerskiy_icon_Dionisiy_Glushitskiy.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-eedc56d02e1d"
+    ]
+  },
+  "portrait-s-fc8af8da10f4": {
+    "Title": "Hieromartyr Dorotheus, Bishop of Tyre",
+    "File": "portrait-s-fc8af8da10f4.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Dorotheus_of_Tyre_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-fc8af8da10f4"
+    ]
+  },
+  "portrait-entry-4f41a993adc27472": {
+    "Title": "St. Andrei Rublev, Iconographer",
+    "File": "portrait-entry-4f41a993adc27472.webp",
+    "Credit": "Miniature · c. 1592",
+    "Source": "https://commons.wikimedia.org/wiki/File:Andrei_Rublev_(miniature,_16_c)_detail.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-4f41a993adc27472",
+      "entry-3d83def725437e07"
+    ]
+  },
+  "portrait-entry-dcdb200c3544c4ba": {
+    "Title": "Venerable Nicodemus of the Holy Mountain",
+    "File": "portrait-entry-dcdb200c3544c4ba.webp",
+    "Credit": "Αντώνιος Ζουλιάνης εχάραξε. 1818 Venezia · 1819",
+    "Source": "https://commons.wikimedia.org/wiki/File:%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%9D%CE%B9%CE%BA%CF%8C%CE%B4%CE%B7%CE%BC%CE%BF%CF%82_%CE%BF_%CE%91%CE%B3%CE%B9%CE%BF%CF%81%CE%B5%CE%AF%CF%84%CE%B7%CF%82.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-dcdb200c3544c4ba"
+    ]
+  },
+  "portrait-s-2fe82005bf54": {
+    "Title": "Venerable Michael Maleinos",
+    "File": "portrait-s-2fe82005bf54.webp",
+    "Credit": "1630s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Mihail_malein.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-2fe82005bf54"
+    ]
+  },
+  "portrait-s-2931c6756c99": {
+    "Title": "St. Simeon the Fool for Christ of Emesa",
+    "File": "portrait-s-2931c6756c99.webp",
+    "Credit": "Before the end of 19-th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Simeon_yurodovy_and_ioann.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-2931c6756c99"
+    ]
+  },
+  "portrait-s-326d9f429936": {
+    "Title": "Hieromartyr Apollinaris",
+    "File": "portrait-s-326d9f429936.webp",
+    "Credit": "Saint Apollenaris",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Apollenaris.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-326d9f429936"
+    ]
+  },
+  "portrait-s-3cec097521e6": {
+    "Title": "Venerable Athanasius of Athos",
+    "File": "portrait-s-3cec097521e6.webp",
+    "Credit": "Manuel Panselinos · 1290",
+    "Source": "https://commons.wikimedia.org/wiki/File:Athanasios.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-3cec097521e6"
+    ]
+  },
+  "portrait-s-43695fd11612": {
+    "Title": "Venerable Thomas of Malea",
+    "File": "portrait-s-43695fd11612.webp",
+    "Credit": "Menaion icon · 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menaion_icon_(17_c.,_TsAK)_-_July_-_09_-_Thomas_Malea1.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-43695fd11612"
+    ]
+  },
+  "portrait-s-4e4759febf88": {
+    "Title": "Holy Prophet Ezekiel",
+    "File": "portrait-s-4e4759febf88.webp",
+    "Credit": "18 century icon painter · Early 18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ezekiel-icon.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-4e4759febf88"
+    ]
+  },
+  "portrait-s-8079eaed60aa": {
+    "Title": "Holy Great Martyr Panteleimon",
+    "File": "portrait-s-8079eaed60aa.webp",
+    "Credit": "Pushkin Museum · 15th century · Shakko",
+    "Source": "https://commons.wikimedia.org/wiki/File:Panteleimon_by_Byzantine_anonymous_(15th_c.,_Pushkin_museum).jpg",
+    "Rights": "CC BY-SA 3.0",
+    "Subjects": [
+      "s-8079eaed60aa"
+    ]
+  },
+  "portrait-s-99f3e5da600a": {
+    "Title": "Holy Prophet Elijah",
+    "File": "portrait-s-99f3e5da600a.webp",
+    "Credit": "Pskov school · 13th/14th cent.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Iliya_prorok_ikona_Pskov.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-99f3e5da600a"
+    ]
+  },
+  "portrait-s-a35e0caad162": {
+    "Title": "Venerable Macrina the Younger",
+    "File": "portrait-s-a35e0caad162.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Macrina_the_Younger.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a35e0caad162"
+    ]
+  },
+  "portrait-s-b83587a9bbfc": {
+    "Title": "Holy Great Martyr Kyriake (Nedelja)",
+    "File": "portrait-s-b83587a9bbfc.webp",
+    "Credit": "Bulgaria · 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_nedelja_(kyriaki)_bulgaria_icon.gif",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b83587a9bbfc"
+    ]
+  },
+  "portrait-s-cc45c4f35700": {
+    "Title": "Holy Andrew, Archbishop of Crete",
+    "File": "portrait-s-cc45c4f35700.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Andrew_of_Crete_(fresco).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-cc45c4f35700"
+    ]
+  },
+  "portrait-s-f0670cf6aec3": {
+    "Title": "Venerable Stephen the Sabaite",
+    "File": "portrait-s-f0670cf6aec3.webp",
+    "Credit": "Menaion icon · 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menaion_icon_(17_c.,_TsAK)_-_July_-_18_-_Stephen_the_Sabaite.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-f0670cf6aec3"
+    ]
+  },
+  "portrait-philip-bethsaida": {
+    "Title": "Apostle Philip of Bethsaida",
+    "File": "portrait-philip-bethsaida.webp",
+    "Credit": "10th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Icon_of_Apostle_Philip_(10th_c,_St._Catherine_monastery,_Sinai).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "philip-bethsaida"
+    ]
+  },
+  "portrait-s-02345dfc9526": {
+    "Title": "Saint Justinian, Byzantine Emperor",
+    "File": "portrait-s-02345dfc9526.webp",
+    "Credit": "Petar Milošević · 27 April 2015",
+    "Source": "https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg",
+    "Rights": "CC BY-SA 4.0",
+    "Subjects": [
+      "s-02345dfc9526"
+    ]
+  },
+  "portrait-s-11cabe2e4d4b": {
+    "Title": "Holy Great Martyr Menas",
+    "File": "portrait-s-11cabe2e4d4b.webp",
+    "Credit": "Emmanuel Lambardos · first decades of the 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:S.Menas_by_E.Lambardos_(17th_c.).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-11cabe2e4d4b"
+    ]
+  },
+  "portrait-s-1f9d69e68fa1": {
+    "Title": "Venerable Nilus of Sinai",
+    "File": "portrait-s-1f9d69e68fa1.webp",
+    "Credit": "Yakov Bogatenko (1875 - 1941) · 1904",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nil_Postnik.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-1f9d69e68fa1"
+    ]
+  },
+  "portrait-s-3791e88bf915": {
+    "Title": "Venerable Stylianos",
+    "File": "portrait-s-3791e88bf915.webp",
+    "Credit": "Nikola Obrazopisov (1828–1915) · 1898",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nikola-Obrazopisov-St.Stilian-1898.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-3791e88bf915"
+    ]
+  },
+  "portrait-s-63f6067b2a00": {
+    "Title": "Venerable Theodore the Studite",
+    "File": "portrait-s-63f6067b2a00.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Studite.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-63f6067b2a00"
+    ]
+  },
+  "portrait-s-832c4c81e746": {
+    "Title": "Saint Amphilochius, Bishop of Iconium",
+    "File": "portrait-s-832c4c81e746.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Amphilochius_of_Iconium_(Menologion_of_Basil_II)_(cropped).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-832c4c81e746"
+    ]
+  },
+  "portrait-s-95321d0888af": {
+    "Title": "Venerable Nikon of Radonezh",
+    "File": "portrait-s-95321d0888af.webp",
+    "Credit": "Simon Ushakov (1626–1686) · 17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nikon_of_Radonej.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-95321d0888af"
+    ]
+  },
+  "portrait-s-a10f96f1a881": {
+    "Title": "Saint Isaac, Archbishop of Armenia",
+    "File": "portrait-s-a10f96f1a881.webp",
+    "Credit": "Stepanos Nersisyan (1815–1884) · before 1884",
+    "Source": "https://commons.wikimedia.org/wiki/File:St._Sahak_Partev.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a10f96f1a881"
+    ]
+  },
+  "portrait-s-a3286329260f": {
+    "Title": "Venerable Joannicius the Great",
+    "File": "portrait-s-a3286329260f.webp",
+    "Credit": "19 century or earlier",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Ioannikios.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a3286329260f"
+    ]
+  },
+  "portrait-s-cdfc9a752c7e": {
+    "Title": "Saint Gregory the Wonderworker, Bishop of Neocaesarea",
+    "File": "portrait-s-cdfc9a752c7e.webp",
+    "Credit": "14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Grigorii_chudotvoretz.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-cdfc9a752c7e"
+    ]
+  },
+  "portrait-s-d84fe3db6210": {
+    "Title": "Saint Paul the Confessor, Patriarch of Constantinople",
+    "File": "portrait-s-d84fe3db6210.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Paul_of_Constantinople.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-d84fe3db6210"
+    ]
+  },
+  "portrait-s-e1b23dc05d3a": {
+    "Title": "Hieromartyr Peter, Archbishop of Alexandria",
+    "File": "portrait-s-e1b23dc05d3a.webp",
+    "Credit": "1199",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pope_Peter_of_Alexandria.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e1b23dc05d3a"
+    ]
+  },
+  "portrait-entry-c9b313aad71f3f60": {
+    "Title": "Theodora the Righteous of Thessaloniki",
+    "File": "portrait-entry-c9b313aad71f3f60.webp",
+    "Credit": "Dionisius (1444–1502) · circa 1502",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theodora_of_Thessaloniki,_Russian_fresco_by_Dionisius,_1502.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c9b313aad71f3f60"
+    ]
+  },
+  "portrait-s-2484d3ffb1df": {
+    "Title": "Priest-Martyr Antipas, Bishop of Pergamon in Asia",
+    "File": "portrait-s-2484d3ffb1df.webp",
+    "Credit": "User:Erud",
+    "Source": "https://commons.wikimedia.org/wiki/File:Rousanu19.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-2484d3ffb1df"
+    ]
+  },
+  "portrait-s-51262c0bb0ac": {
+    "Title": "Priest-Martyr Artemon",
+    "File": "portrait-s-51262c0bb0ac.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA_%D0%90%D1%80%D1%82%D0%B5%D0%BC%D0%BE%D0%BD_%D0%9B%D0%B0%D0%BE%D0%B4%D0%B8%D0%BA%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9._%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_XVII_%D0%B2%D0%B5%D0%BA%D0%B0.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-51262c0bb0ac"
+    ]
+  },
+  "portrait-s-52bec820bfa3": {
+    "Title": "Holy Martyr Sava Stratelates",
+    "File": "portrait-s-52bec820bfa3.webp",
+    "Credit": "Prior to the 20-th cen.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sabbas_Stratelates.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-52bec820bfa3"
+    ]
+  },
+  "portrait-s-6b7c014f5d99": {
+    "Title": "Saint Basil of Ostrog",
+    "File": "portrait-s-6b7c014f5d99.webp",
+    "Credit": "Via Nikola Smolenski",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Basil_of_Ostrog.jpg",
+    "Rights": "CC BY-SA 3.0",
+    "Subjects": [
+      "s-6b7c014f5d99"
+    ]
+  },
+  "portrait-s-64197c028890": {
+    "Title": "Saint Acacius, Bishop of Melitene",
+    "File": "portrait-s-64197c028890.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Acathius_of_Melitene.jpeg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-64197c028890"
+    ]
+  },
+  "portrait-s-930945f1a370": {
+    "Title": "Saint Eutychius, Patriarch of Constantinople",
+    "File": "portrait-s-930945f1a370.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Eutychius_of_Constantinople.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-930945f1a370"
+    ]
+  },
+  "portrait-s-9b6542830715": {
+    "Title": "Saint Nicetas the Confessor",
+    "File": "portrait-s-9b6542830715.webp",
+    "Credit": "1380",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B5%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D0%B0_%D0%98%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA,_%D0%B8%D0%B3%D1%83%D0%BC%D0%B5%D0%BD_%D0%BE%D0%B1%D0%B8%D1%82%D0%B5%D0%BB%D0%B8_%D0%9C%D0%B8%D0%B4%D0%B8%D0%BA%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9._1380_%D0%B3%D0%BE%D0%B4._%D0%98%D0%B7_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%A1%D0%BF%D0%B0%D1%81%D0%B0_%D0%BD%D0%B0_%D0%9A%D0%BE%D0%B2%D0%B0%D0%BB%D1%91%D0%B2%D0%B5.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-9b6542830715"
+    ]
+  },
+  "portrait-s-bfd93f95a931": {
+    "Title": "Venerable Joseph the Hymnographer",
+    "File": "portrait-s-bfd93f95a931.webp",
+    "Credit": "Wikimedia Commons · Joseph the Hymnographer",
+    "Source": "https://commons.wikimedia.org/wiki/File:Joseph_the_Hymnographer.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-bfd93f95a931"
+    ]
+  },
+  "portrait-s-f3c354bb460a": {
+    "Title": "Venerable Daniel of Pereslavl",
+    "File": "portrait-s-f3c354bb460a.webp",
+    "Credit": "1668",
+    "Source": "https://commons.wikimedia.org/wiki/File:Daniil_of_Pereslavl.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-f3c354bb460a"
+    ]
+  },
+  "portrait-s-f6c875d69611": {
+    "Title": "Venerable Theodore of Sykeon",
+    "File": "portrait-s-f6c875d69611.webp",
+    "Credit": "1547",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Theodore_the_Sykeote.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-f6c875d69611"
+    ]
+  },
+  "portrait-entry-033602267b4a04f6": {
+    "Title": "Our Righteous Father Philogonius, Bishop of Antioch",
+    "File": "portrait-entry-033602267b4a04f6.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_II_-_Philogonius_bishop.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-033602267b4a04f6"
+    ]
+  },
+  "portrait-entry-16d350ffe9526d4e": {
+    "Title": "Our Holy Father Macarius, Metropolitan of Moscow and All Russia (1563)",
+    "File": "portrait-entry-16d350ffe9526d4e.webp",
+    "Credit": "Конец XIX – начало ХХ вв., Россия",
+    "Source": "https://commons.wikimedia.org/wiki/File:Macarius_of_Moscow_(19-20th_c.,_Atheism_museum).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-16d350ffe9526d4e"
+    ]
+  },
+  "portrait-entry-9839381d4174466f": {
+    "Title": "Ten Martyrs of Crete",
+    "File": "portrait-entry-9839381d4174466f.webp",
+    "Credit": "School of Crete · between 1668 and 1800",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ecole_cr%C3%A9toise_-_Les_dix_martyrs_de_Cr%C3%A8te_-_PPP4887_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-9839381d4174466f"
+    ]
+  },
+  "portrait-entry-ad2cb4c11e175b6b": {
+    "Title": "St. Sophronius, bishop of Cyprus (8th c.)",
+    "File": "portrait-entry-ad2cb4c11e175b6b.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sophronius,_Archbishop_of_Cyprus_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-ad2cb4c11e175b6b"
+    ]
+  },
+  "portrait-entry-bbcc6e33bfaea7d7": {
+    "Title": "Theodore, Patriarch of Constantinople",
+    "File": "portrait-entry-bbcc6e33bfaea7d7.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_II_-_Theodore_of_Constantinople.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-bbcc6e33bfaea7d7"
+    ]
+  },
+  "portrait-nahum": {
+    "Title": "Prophet Nahum",
+    "File": "portrait-nahum.webp",
+    "Credit": "Early 18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nahum-prophet.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "nahum"
+    ]
+  },
+  "portrait-s-187337c66944": {
+    "Title": "Saint Modestus, Patriarch of Jerusalem",
+    "File": "portrait-s-187337c66944.webp",
+    "Credit": "Spiritia",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Modestus_1851_Zidarovo.jpg",
+    "Rights": "CC0",
+    "Subjects": [
+      "s-187337c66944"
+    ]
+  },
+  "portrait-s-1f3c351981de": {
+    "Title": "Saint Ambrose, Bishop of Milan",
+    "File": "portrait-s-1f3c351981de.webp",
+    "Credit": "Milan · Mosaic",
+    "Source": "https://commons.wikimedia.org/wiki/File:AmbroseOfMilan.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-1f3c351981de"
+    ]
+  },
+  "portrait-s-2a39ef355e56": {
+    "Title": "Saint Spyridon the Wonderworker, Bishop of Trimythous",
+    "File": "portrait-s-2a39ef355e56.webp",
+    "Credit": "Between 1500 and 1600",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Spyridon_Icon.tif",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-2a39ef355e56"
+    ]
+  },
+  "portrait-s-54a8601a01d6": {
+    "Title": "Holy Hieromartyr Ignatius the God-Bearer",
+    "File": "portrait-s-54a8601a01d6.webp",
+    "Credit": "Byzantine",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(south_west_chapel,_south_side)_-_Ignatios.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-54a8601a01d6"
+    ]
+  },
+  "portrait-s-55652cec20fd": {
+    "Title": "Venerable Daniel the Stylite",
+    "File": "portrait-s-55652cec20fd.webp",
+    "Credit": "Theophanes the Greek (1335–1410) · 1378",
+    "Source": "https://commons.wikimedia.org/wiki/File:Spas_na_Ilyine_-_Stylite_Daniel.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-55652cec20fd"
+    ]
+  },
+  "portrait-s-6d047da38a6a": {
+    "Title": "St. Gennadius, Archbishop of Novgorod",
+    "File": "portrait-s-6d047da38a6a.webp",
+    "Credit": "1568",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%81%D0%B2%D1%8F%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%93%D0%B5%D0%BD%D0%BD%D0%B0%D0%B4%D0%B8%D1%8F_%D0%B2_%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF%D1%8B_%D0%BD%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B8%D0%B5.png",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-6d047da38a6a"
+    ]
+  },
+  "portrait-s-a69ba8516a36": {
+    "Title": "Venerable Luke the Stylite",
+    "File": "portrait-s-a69ba8516a36.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Luke_the_Stylites_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a69ba8516a36"
+    ]
+  },
+  "portrait-s-ab5903ed3769": {
+    "Title": "Venerable Sabas the Sanctified",
+    "File": "portrait-s-ab5903ed3769.webp",
+    "Credit": "Via Alekjds · English Wikipedia",
+    "Source": "https://commons.wikimedia.org/wiki/File:SabbastheSanctified.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-ab5903ed3769"
+    ]
+  },
+  "portrait-s-b4413b5d64ee": {
+    "Title": "St. Jovan Branković, Despot of Serbia",
+    "File": "portrait-s-b4413b5d64ee.webp",
+    "Credit": "Andreja Raičević · 1645",
+    "Source": "https://commons.wikimedia.org/wiki/File:Jovan_Brankovi%C4%87,_by_Andreja_Rai%C4%8Devi%C4%87.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b4413b5d64ee"
+    ]
+  },
+  "portrait-s-e224966d016e": {
+    "Title": "Blessed Theophylact, Archbishop of Ohrid",
+    "File": "portrait-s-e224966d016e.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theophylact_the_Bulgarian.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e224966d016e"
+    ]
+  },
+  "portrait-s-ea8f4b28e440": {
+    "Title": "Saint John of Damascus",
+    "File": "portrait-s-ea8f4b28e440.webp",
+    "Credit": "14th-15th Century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Athonite_Fresco_Icon_of_Saint_John_of_Damascus.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-ea8f4b28e440"
+    ]
+  },
+  "portrait-uros-serbia": {
+    "Title": "St. Uroš, Serbian Emperor",
+    "File": "portrait-uros-serbia.webp",
+    "Credit": "Wikimedia Commons · UrosV",
+    "Source": "https://commons.wikimedia.org/wiki/File:UrosV.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "uros-serbia"
+    ]
+  },
+  "portrait-entry-c388528f61daed84": {
+    "Title": "Venerable Adrian, abbot of Poshekhonye (1550)",
+    "File": "portrait-entry-c388528f61daed84.webp",
+    "Credit": "Russian icon · 18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Adrian_Poshekhonskiy.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c388528f61daed84"
+    ]
+  },
+  "portrait-makarije-sokolovic": {
+    "Title": "St. Makarije Sokolović, Patriarch of Peć",
+    "File": "portrait-makarije-sokolovic.webp",
+    "Credit": "Makarije Sokolovic",
+    "Source": "https://commons.wikimedia.org/wiki/File:Makarije_Sokolovic.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "makarije-sokolovic"
+    ]
+  },
+  "portrait-s-1ef7e85d8c47": {
+    "Title": "Holy Apostle Titus",
+    "File": "portrait-s-1ef7e85d8c47.webp",
+    "Credit": "14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Titus_(Kosovo,_14th_c._Pech_Patriarch.,_S._Nicholas_church).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-1ef7e85d8c47"
+    ]
+  },
+  "portrait-s-13c99b13ec3e": {
+    "Title": "Holy Martyr Eusignius",
+    "File": "portrait-s-13c99b13ec3e.webp",
+    "Credit": "Between 1322 and 1340",
+    "Source": "https://commons.wikimedia.org/wiki/File:Illuminated_Manuscript_Miniature_of_Saint_Eusygnios_of_Antioch.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-13c99b13ec3e"
+    ]
+  },
+  "portrait-s-2509c8dff2c9": {
+    "Title": "Venerable Martyr Dometius of Persia",
+    "File": "portrait-s-2509c8dff2c9.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_031.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-2509c8dff2c9"
+    ]
+  },
+  "portrait-s-4a5872f411d7": {
+    "Title": "Venerable Pimen the Great",
+    "File": "portrait-s-4a5872f411d7.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pimen.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-4a5872f411d7"
+    ]
+  },
+  "portrait-s-6ae225694602": {
+    "Title": "Hieromartyr Cyprian, Bishop of Carthage",
+    "File": "portrait-s-6ae225694602.webp",
+    "Credit": "Master of Messkirch ( fl. 1520–1540) · circa 1535/40",
+    "Source": "https://commons.wikimedia.org/wiki/File:Heiliger_Cyprianus.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-6ae225694602"
+    ]
+  },
+  "portrait-s-757acacf735c": {
+    "Title": "St. Paul IV, Patriarch of Constantinople",
+    "File": "portrait-s-757acacf735c.webp",
+    "Credit": "The Middle Ages.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Patriarch_Paul_the_New.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-757acacf735c"
+    ]
+  },
+  "portrait-s-78ee37bd246c": {
+    "Title": "Venerable Joachim of Osogovo",
+    "File": "portrait-s-78ee37bd246c.webp",
+    "Credit": "Via Simin · Bulgarian Wikipedia",
+    "Source": "https://commons.wikimedia.org/wiki/File:Ioakim-Ososgovski_ot_Poganovo.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-78ee37bd246c"
+    ]
+  },
+  "portrait-s-9b48f7b5af28": {
+    "Title": "Martyrs Adrian and Natalia of Nicomedia",
+    "File": "portrait-s-9b48f7b5af28.webp",
+    "Credit": "Wikimedia Commons · Agnatalia",
+    "Source": "https://commons.wikimedia.org/wiki/File:Agnatalia.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-9b48f7b5af28",
+      "s-c7a028378f57"
+    ]
+  },
+  "portrait-s-9c16fd8501d3": {
+    "Title": "Venerable Moses the Black",
+    "File": "portrait-s-9c16fd8501d3.webp",
+    "Credit": "13th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Moses_the_Black.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-9c16fd8501d3"
+    ]
+  },
+  "portrait-s-b4ded04e2888": {
+    "Title": "Hieromartyr Cosmas of Aetolia",
+    "File": "portrait-s-b4ded04e2888.webp",
+    "Credit": "Kosmas Aitolos",
+    "Source": "https://commons.wikimedia.org/wiki/File:Kosmas_Aitolos.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b4ded04e2888"
+    ]
+  },
+  "portrait-s-bb58ba81b70e": {
+    "Title": "Holy Apostle Matthias",
+    "File": "portrait-s-bb58ba81b70e.webp",
+    "Credit": "Workshop of Simone Martini · circa 1317",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Matthias.PNG",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-bb58ba81b70e"
+    ]
+  },
+  "portrait-s-c1de30ef7414": {
+    "Title": "Holy Martyr Euplus",
+    "File": "portrait-s-c1de30ef7414.webp",
+    "Credit": "Late 12 - early 13 Century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Euplius_Fresco_from_Saint_Nicholas_Church_in_Melnik,_12th_-_13th_Century.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-c1de30ef7414"
+    ]
+  },
+  "portrait-s-ed7b2d009d17": {
+    "Title": "St. Tikhon of Zadonsk, Bishop of Voronezh",
+    "File": "portrait-s-ed7b2d009d17.webp",
+    "Credit": "Последняя четверть XVIII века",
+    "Source": "https://commons.wikimedia.org/wiki/File:NH-TihonZadonsky-sait.JPG",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-ed7b2d009d17"
+    ]
+  },
+  "portrait-entry-073181c6bcbf45c3": {
+    "Title": "St. Symeon, archbishop of Thessalonica (1430)",
+    "File": "portrait-entry-073181c6bcbf45c3.webp",
+    "Credit": "1763 · Photo correction by Lunyo",
+    "Source": "https://commons.wikimedia.org/wiki/File:Symeon_of_Thessaloniki.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-073181c6bcbf45c3"
+    ]
+  },
+  "portrait-entry-7e418f7cc3e9e0e9": {
+    "Title": "Righteous Simeon of Verkhoturye",
+    "File": "portrait-entry-7e418f7cc3e9e0e9.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Simeon_Verchturskij.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-7e418f7cc3e9e0e9"
+    ]
+  },
+  "portrait-s-08115f7ebe16": {
+    "Title": "St. Pulcheria the Empress",
+    "File": "portrait-s-08115f7ebe16.webp",
+    "Credit": "Solntsev, F. G. (1801-1892) · 1869",
+    "Source": "https://commons.wikimedia.org/wiki/File:Pulcheria_(fresco).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-08115f7ebe16"
+    ]
+  },
+  "portrait-s-0d1e591d2ece": {
+    "Title": "Venerable Chariton the Confessor",
+    "File": "portrait-s-0d1e591d2ece.webp",
+    "Credit": "1660s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Chariton.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-0d1e591d2ece"
+    ]
+  },
+  "portrait-s-117024c728c5": {
+    "Title": "Hieromartyr Autonomus",
+    "File": "portrait-s-117024c728c5.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_016.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-117024c728c5"
+    ]
+  },
+  "portrait-s-18f1cbada25d": {
+    "Title": "Venerable Theodora of Alexandria",
+    "File": "portrait-s-18f1cbada25d.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Theodora_of_Alexandria_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-18f1cbada25d"
+    ]
+  },
+  "portrait-s-289d4012cccd": {
+    "Title": "Saint Gregory the Enlightener, Bishop of Armenia",
+    "File": "portrait-s-289d4012cccd.webp",
+    "Credit": "18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D4%B1%D5%B6%D5%B0%D5%A1%D5%B5%D5%BF_%D5%B0%D5%A1%D5%B5_%D5%B6%D5%AF%D5%A1%D6%80%D5%AB%D5%B9,_18-%D6%80%D5%A4_%D5%A4%D5%A1%D6%80_%D5%8D%D5%B8%D6%82%D6%80%D5%A2_%D4%B3%D6%80%D5%AB%D5%A3%D5%B8%D6%80_%D4%BC%D5%B8%D6%82%D5%BD%D5%A1%D5%BE%D5%B8%D6%80%D5%AB%D5%B9.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-289d4012cccd"
+    ]
+  },
+  "portrait-s-2dd998f8b15e": {
+    "Title": "Saint Joseph, Bishop of Alaverdi",
+    "File": "portrait-s-2dd998f8b15e.webp",
+    "Credit": "Mikhail Sabinin (1845–1900) · circa 1882",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sabinin._St._Ioseb_Alaverdeli.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-2dd998f8b15e"
+    ]
+  },
+  "portrait-s-64f9b8fd0f59": {
+    "Title": "Hieromartyr Anthimus",
+    "File": "portrait-s-64f9b8fd0f59.webp",
+    "Credit": "Theophanes the Cretan · 1547",
+    "Source": "https://commons.wikimedia.org/wiki/File:Agios_Anthimos_Dionysiou.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-64f9b8fd0f59"
+    ]
+  },
+  "portrait-s-7e0b2859ce76": {
+    "Title": "Hieromartyr Babylas",
+    "File": "portrait-s-7e0b2859ce76.webp",
+    "Credit": "18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:St_Babylas_fresco.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-7e0b2859ce76"
+    ]
+  },
+  "portrait-s-839e8cf4f6a8": {
+    "Title": "Saint Eumenius, Bishop of Gortyna, On Crete",
+    "File": "portrait-s-839e8cf4f6a8.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Eumenes,_Bishop_of_Gortyna_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-839e8cf4f6a8"
+    ]
+  },
+  "portrait-s-a98f67d2f22a": {
+    "Title": "Holy Martyr Ariadne",
+    "File": "portrait-s-a98f67d2f22a.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_060.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-a98f67d2f22a"
+    ]
+  },
+  "portrait-s-acce7dbd814f": {
+    "Title": "Holy Martyr Phocas the Gardener",
+    "File": "portrait-s-acce7dbd814f.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Phocas_the_Gardener_of_Sinope_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-acce7dbd814f"
+    ]
+  },
+  "portrait-s-b45482f06b84": {
+    "Title": "Saint Stephen, First-Crowned King of Serbia",
+    "File": "portrait-s-b45482f06b84.webp",
+    "Credit": "1230s-1240s",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stefan_the_First-Crowned,_fresco_from_Mile%C5%A1eva.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b45482f06b84"
+    ]
+  },
+  "portrait-s-b1c73248fbd5": {
+    "Title": "Venerable Simeon Stylites the Elder",
+    "File": "portrait-s-b1c73248fbd5.webp",
+    "Credit": "1465",
+    "Source": "https://commons.wikimedia.org/wiki/File:Simeon_Stylites_icon_1465.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b1c73248fbd5"
+    ]
+  },
+  "portrait-s-ee5810d07781": {
+    "Title": "Holy Great Martyr Nicetas the Goth",
+    "File": "portrait-s-ee5810d07781.webp",
+    "Credit": "Вторая половина XVI в.",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nikita_Martyr_(16th_c.,_Yaroslavl_museum).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-ee5810d07781"
+    ]
+  },
+  "portrait-entry-2a07c39f7e36977a": {
+    "Title": "St. Isaiah, bishop and wonderworker of Rostov (1090)",
+    "File": "portrait-entry-2a07c39f7e36977a.webp",
+    "Credit": "Woodcut by Ilia · 1661",
+    "Source": "https://commons.wikimedia.org/wiki/File:Svt._Isaiya_Chudotvorec_Rostovski.png",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-2a07c39f7e36977a"
+    ]
+  },
+  "portrait-entry-8a865400b8fd7fec": {
+    "Title": "Holy New Confessor John the Russian (1730)",
+    "File": "portrait-entry-8a865400b8fd7fec.webp",
+    "Credit": "1790",
+    "Source": "https://commons.wikimedia.org/wiki/File:John_the_Russian.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-8a865400b8fd7fec"
+    ]
+  },
+  "portrait-s-1b5b0b5f1b78": {
+    "Title": "Venerable Arsenius the Great",
+    "File": "portrait-s-1b5b0b5f1b78.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hosios_Luka_-_Arsenios.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-1b5b0b5f1b78"
+    ]
+  },
+  "portrait-s-213cd57a3f5a": {
+    "Title": "Holy Martyr John Vladimir, King of Serbia",
+    "File": "portrait-s-213cd57a3f5a.webp",
+    "Credit": "Greek icon · via Nikola Smolenski",
+    "Source": "https://commons.wikimedia.org/wiki/File:Jovan_Vladimir,_Greek_icon.jpg",
+    "Rights": "CC BY-SA 3.0",
+    "Subjects": [
+      "s-213cd57a3f5a"
+    ]
+  },
+  "portrait-s-c6e9e24d3a25": {
+    "Title": "Venerable Simeon the Stylite of the Wonderful Mountain",
+    "File": "portrait-s-c6e9e24d3a25.webp",
+    "Credit": "Simeon Stylites the Younger",
+    "Source": "https://commons.wikimedia.org/wiki/File:Simeon_Stylites_the_Younger.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-c6e9e24d3a25"
+    ]
+  },
+  "portrait-s-9794e06ed871": {
+    "Title": "Saint Epiphanius, Bishop of Cyprus",
+    "File": "portrait-s-9794e06ed871.webp",
+    "Credit": "Fresco · Kosovo",
+    "Source": "https://commons.wikimedia.org/wiki/File:Epiphanius-Kosovo.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-9794e06ed871"
+    ]
+  },
+  "portrait-s-d5aeca2740b6": {
+    "Title": "Venerable Pachomius the Great",
+    "File": "portrait-s-d5aeca2740b6.webp",
+    "Credit": "StPakhom",
+    "Source": "https://commons.wikimedia.org/wiki/File:StPakhom.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-d5aeca2740b6"
+    ]
+  },
+  "portrait-s-e5fb8519eb6d": {
+    "Title": "Saint Stephen, Patriarch of Constantinople",
+    "File": "portrait-s-e5fb8519eb6d.webp",
+    "Credit": "13th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Stephen_I_of_Constantinople.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-e5fb8519eb6d"
+    ]
+  },
+  "portrait-entry-c0b80eb310d76d69": {
+    "Title": "Eulogios, Patriarch of Alexandria",
+    "File": "portrait-entry-c0b80eb310d76d69.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Eulogius_of_Alexandria_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-c0b80eb310d76d69"
+    ]
+  },
+  "portrait-s-00ac7b569231": {
+    "Title": "St. Perpetua",
+    "File": "portrait-s-00ac7b569231.webp",
+    "Credit": "Venetian artist · c. 1280",
+    "Source": "https://commons.wikimedia.org/wiki/File:Perpetua.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-00ac7b569231"
+    ]
+  },
+  "portrait-s-1ce13bb3a9f1": {
+    "Title": "Holy Prophet Zechariah",
+    "File": "portrait-s-1ce13bb3a9f1.webp",
+    "Credit": "Early 18th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%B8%D1%8F_(%D0%9A%D0%B8%D0%B6%D0%B8).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-1ce13bb3a9f1"
+    ]
+  },
+  "portrait-s-32d821e2bba0": {
+    "Title": "Venerable John Cassian",
+    "File": "portrait-s-32d821e2bba0.webp",
+    "Credit": "Wikimedia Commons · John Cassian",
+    "Source": "https://commons.wikimedia.org/wiki/File:John_Cassian.jpeg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-32d821e2bba0"
+    ]
+  },
+  "portrait-s-386855e81a01": {
+    "Title": "Saint Flavian",
+    "File": "portrait-s-386855e81a01.webp",
+    "Credit": "19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Flavianos.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-386855e81a01"
+    ]
+  },
+  "portrait-s-39ab96eeff41": {
+    "Title": "Saint Eustathius, Archbishop of Antioch",
+    "File": "portrait-s-39ab96eeff41.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Eustathius_of_Antioch.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-39ab96eeff41"
+    ]
+  },
+  "portrait-s-4e423245dc37": {
+    "Title": "Venerable Nicholas the Confessor",
+    "File": "portrait-s-4e423245dc37.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Nicholas_the_Confessor,_Abbot_of_the_Studion_(Menologion_of_Basil_II).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-4e423245dc37"
+    ]
+  },
+  "portrait-s-5eed42c811ff": {
+    "Title": "Holy Priest-Martyr Polycarp, Bishop of Smyrna",
+    "File": "portrait-s-5eed42c811ff.webp",
+    "Credit": "Polycarp",
+    "Source": "https://commons.wikimedia.org/wiki/File:Polycarp.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-5eed42c811ff"
+    ]
+  },
+  "portrait-s-7baa08ea266a": {
+    "Title": "Saint Tarasius, Patriarch of Constantinople",
+    "File": "portrait-s-7baa08ea266a.webp",
+    "Credit": "Johann Conrad Dorner (1809–1867) · between 1848 and 1852",
+    "Source": "https://commons.wikimedia.org/wiki/File:Patriarch_Tarasios.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-7baa08ea266a"
+    ]
+  },
+  "portrait-s-81fa818ffeb4": {
+    "Title": "Venerable Luke of Hellas",
+    "File": "portrait-s-81fa818ffeb4.webp",
+    "Credit": "11th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Hosios_Loukas_(nave,_lunette_on_west_wall_of_north_cross-arm)_-_Luke_of_Steiris_01.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-81fa818ffeb4"
+    ]
+  },
+  "portrait-s-cd5352529cf6": {
+    "Title": "Holy Martyr George of Kratovo",
+    "File": "portrait-s-cd5352529cf6.webp",
+    "Credit": "17th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2._%D0%83%D0%BE%D1%80%D1%93%D0%B8_%D0%9A%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_(%D0%A1%D0%B2._%D0%90%D1%82%D0%B0%D0%BD%D0%B0%D1%81%D0%B8%D1%98_-%D0%96%D1%83%D1%80%D1%87%D0%B5).jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-cd5352529cf6"
+    ]
+  },
+  "portrait-s-c061558e2c87": {
+    "Title": "Venerable Auxentius of Bithynia",
+    "File": "portrait-s-c061558e2c87.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Auxentius,_monk_of_Bithynia_(Menologion_of_Basil_II).jpeg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-c061558e2c87"
+    ]
+  },
+  "portrait-entry-100a20c0a92595dc": {
+    "Title": "Forty Martyrs of Sebaste",
+    "File": "portrait-entry-100a20c0a92595dc.webp",
+    "Credit": "Late 19th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:FortyMartyrsofSebaste.JPG",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-100a20c0a92595dc"
+    ]
+  },
+  "portrait-entry-551de73289e4bcf6": {
+    "Title": "Ven. Makary of Kalyazinsk",
+    "File": "portrait-entry-551de73289e4bcf6.webp",
+    "Credit": "XVII",
+    "Source": "https://commons.wikimedia.org/wiki/File:Reverend_Macarius_of_Kalyazinsky,_overlooking_the_Trinity_Kalyazinsky_Monastery.png",
+    "Rights": "Public domain",
+    "Subjects": [
+      "entry-551de73289e4bcf6"
+    ]
+  },
+  "portrait-s-5a3d357a4031": {
+    "Title": "Saint Cyril, Archbishop of Jerusalem",
+    "File": "portrait-s-5a3d357a4031.webp",
+    "Credit": "14th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Cyril_of_Jerusalem.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-5a3d357a4031"
+    ]
+  },
+  "portrait-s-b6514d1d29c4": {
+    "Title": "Venerable John of the Ladder",
+    "File": "portrait-s-b6514d1d29c4.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Lestvichnik.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b6514d1d29c4"
+    ]
+  },
+  "portrait-s-b6741be62547": {
+    "Title": "Saint Sophronius, Patriarch of Jerusalem",
+    "File": "portrait-s-b6741be62547.webp",
+    "Credit": "Menologion of Basil II · c. 1000",
+    "Source": "https://commons.wikimedia.org/wiki/File:Sophronius_of_Jerusalem,_Menologion_of_Basil_II.png",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-b6741be62547"
+    ]
+  },
+  "portrait-s-d7d8d8dfcfb6": {
+    "Title": "Venerable Gerasimus",
+    "File": "portrait-s-d7d8d8dfcfb6.webp",
+    "Credit": "16th century",
+    "Source": "https://commons.wikimedia.org/wiki/File:Saint_Gerasimus_of_Jordan_with_a_Lion._Icon._Russia,_16th_century.jpg",
+    "Rights": "Public domain",
+    "Subjects": [
+      "s-d7d8d8dfcfb6"
     ]
   }
 }

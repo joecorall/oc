@@ -180,6 +180,7 @@ a.entry:hover span:first-child{text-decoration:underline}
 .artwork{float:right;display:flex;flex-direction:column;gap:8px;margin:6px 0 12px 18px}
 .artwork .saintIcon{margin:0}
 .artwork img{display:block}
+.artwork:has(a+a){float:none;flex-flow:row wrap;margin:12px 0;align-items:center}
 .references{clear:both;font-size:14px;line-height:1.7}
 .references a{display:block;margin-top:6px}
 #body .related{clear:both;padding-top:14px}
@@ -195,9 +196,14 @@ a.entry:hover span:first-child{text-decoration:underline}
 .account h3 a:hover,.nameRow a:hover{text-decoration:underline}
 .subjects a{display:inline}
 .saintsBlock .namesOnly{display:block;padding:23px 0 6px}
-.nameRow{border-bottom:1px solid var(--line);padding:12px 0}
+.nameRow{display:flow-root;border-bottom:1px solid var(--line);padding:12px 0}
+.nameRow .artwork{margin-block:0}
+.nameRow .saintIcon img{max-width:66px;max-height:88px}
 .nameRow a{font:18px/1.35 var(--font)}
 .nameRow .muted{display:block;margin-top:3px}
+.saintsBlock a.familyTree,#body a.familyTree{display:inline-flex;align-items:center;padding:4px 9px;margin:3px 0 3px 8px;background:#ebeee1;color:#395335;font:550 13px/1.5 Inter,sans-serif;border:1px solid #d4dbbf;border-radius:7px;text-decoration:none;white-space:nowrap;vertical-align:middle}
+#body>a.familyTree{margin:5px 0 12px;font-size:15px}
+.saintsBlock a.familyTree:hover,#body a.familyTree:hover{text-decoration:underline}
 @media(max-width:600px){.account .prose{font-size:18px}.account h3{font-size:22px}}
 .projectNote{max-width:810px;margin:20px auto 0;color:#615744;font-size:14px;line-height:1.55}
 #install{color:var(--red);text-decoration:underline;text-underline-offset:3px;white-space:nowrap;padding:4px 0}
@@ -454,24 +460,33 @@ function viewIcon(icon){
  const img=add(body,'img','','fullIcon');
  img.src=icon.Image;img.alt=icon.Title;
  add(body,'p',icon.Credit,'iconCredit');
- const source=add(body,'p',icon.Rights+' · ','muted iconCredit');
+ const source=add(body,'p','Scaled WebP · ','muted iconCredit');
+ if(icon.License)external(source,icon.Rights,icon.License);
+ else source.append(icon.Rights);
+ source.append(' · ');
  external(source,'Wikimedia Commons',icon.Source);
- related(icon.Subjects,bySaint,'Depicted',saintName);
+ related(icon.Subjects,bySaint,'Saints and commemorations',saintName);
  related(icon.Lives,directory.Lives,'Related lives',lifeName);
 }
 function dayIcons(d){
  const box=id('icons');box.replaceChildren();
  const ids=new Set(feastYears[year].filter(f=>f.Date===d.Date).map(f=>media.Feasts[f.Name]));
- // A portrait associated with today's account may have no planner feast.
+ // Keep planner feasts first, then icons commemorated today and portraits.
+ // The full galleries appear with the individual accounts below.
+ const people=[...daySaints(d).keys()].map(key=>bySaint[key]);
+ for(const person of people){
+  if(person.Kind==='icon')for(const img of person.Media||[])ids.add(img);
+ }
  for(const key of directory.Dates[d.Date].Prologue){
   for(const id of bySaint[key].Lives){
    const life=directory.Lives[id];
    if(life.Fixed===d.Fixed)for(const img of life.Media||[])if(!icons[img].Feast)ids.add(img);
   }
  }
- for(const key of ids){
+ for(const person of people)for(const img of person.Media||[])if(!icons[img].Feast)ids.add(img);
+ for(const key of [...ids].slice(0,2)){
   const icon=icons[key], button=add(box,'button'),img=add(button,'img');
-  button.title='Enlarge icon · '+icon.Title;button.setAttribute('aria-label',button.title);
+  button.title='Enlarge · '+icon.Title;button.setAttribute('aria-label',button.title);
   img.alt=icon.Title;img.src=icon.Image;
   button.onclick=()=>navigate(icon);
  }
@@ -639,10 +654,10 @@ function chapter(d,title){
 }
 const bySaint=directory.People;
 const saintName=p=>p.Name===p.Name.toUpperCase()?pretty(p.Name):p.Name;
-const witnesses={Eastern:'Eastern America',Prologue:'Prologue of Ohrid',Orthocal:'Orthocal',Serbian:'Serbian calendar'};
+const witnesses={Eastern:'Eastern America',Prologue:'Prologue of Ohrid',Orthocal:'Orthocal',OrthocalGreek:'Orthocal · Greek',Serbian:'Serbian calendar'};
 function daySaints(d){
  const rows=directory.Dates[d.Date], result=new Map();
- for(const source of ['Eastern','Prologue','Orthocal','Serbian']){
+ for(const source of ['Eastern','Prologue','Orthocal','OrthocalGreek','Serbian']){
   if(source==='Eastern'&&!dailySource(d))continue;
   for(const key of rows[source]||[]){
    if(bySaint[key]?.Kind==='rubric')continue;
@@ -658,7 +673,7 @@ function artwork(ids,parent=body){
  const gallery=add(parent,'div','','artwork');
  for(const id of ids){
   const icon=icons[id],a=internal(gallery,'',icon,'saintIcon'),img=add(a,'img');
-  img.src=icon.Image;img.alt=icon.Title;a.title='Enlarge · '+icon.Title;
+  img.loading='lazy';img.src=icon.Image;img.alt=icon.Title;a.title='Enlarge · '+icon.Title;
  }
 }
 function authority(person){
@@ -678,14 +693,23 @@ function references(links){
  const list=more(body,'External references');list.className='references';
  for(const href of links){
   const url=new URL(href);
-  const title=url.hostname==='github.com'?'Prologue of Ohrid · '+url.pathname.split('/').pop().slice(0,5)+' Julian':url.hostname==='www.holytrinityorthodox.com'?'Holy Trinity · '+url.pathname.split('/').slice(-2).join(' / '):url.hostname.replace(/^www\./,'');
+  const title=url.pathname.startsWith('/brianglass/orthocal-python/')?'Orthocal · Commemorations':url.hostname==='github.com'?'Prologue of Ohrid · '+url.pathname.split('/').pop().slice(0,5)+' Julian':url.hostname==='www.holytrinityorthodox.com'?'Holy Trinity · '+url.pathname.split('/').slice(-2).join(' / '):url.hostname.replace(/^www\./,'');
   external(list,title,href);
  }
 }
+function lifeOnDay(l,d){
+ if(!l.Orthocal)return l.Fixed===d.Fixed;
+ return l.Orthocal.Date===(l.Orthocal.Civil?d.Date.slice(5):d.Fixed);
+}
+function lifeSource(l){
+ if(l.Orthocal)return l.Orthocal.Tradition==='greek'?witnesses.OrthocalGreek:witnesses.Orthocal;
+ return l.Fixed?witnesses.Prologue:'Editorial summary';
+}
 function lifeCredit(l){
- if(!l.Fixed)return 'Editorial summary';
- const [m,n]=l.Fixed.split('-').map(Number);
- return 'Prologue of Ohrid · '+fmt(new Date(2000,m-1,n),{month:'long',day:'numeric'})+' Julian';
+ const o=l.Orthocal;
+ if(!l.Fixed&&!o)return lifeSource(l);
+ const [m,n]=(o?.Date||l.Fixed).split('-').map(Number);
+ return lifeSource(l)+' · '+fmt(new Date(2000,m-1,n),{month:'long',day:'numeric'})+(o?.Civil?' civil':' Julian');
 }
 function appendSection(parent,fixed,key){
  const content=fixedPages.get(fixed).getElementById(key).querySelector('div');
@@ -693,7 +717,10 @@ function appendSection(parent,fixed,key){
 }
 function lifeText(parent,l){
  if(l.Note)add(parent,'p',l.Note,'muted');
- if(l.Fixed)appendSection(parent,l.Fixed,l.URI.slice(6));else prose(parent,l.Text);
+ if(l.Fixed)appendSection(parent,l.Fixed,l.URI.slice(6));
+ else if(l.Orthocal){
+  for(const para of l.Text.split(/\n\s*\n/))add(parent,'p',para,'text prose');
+ }else prose(parent,l.Text);
 }
 function renderLife(l){
  add(body,'small',lifeCredit(l));
@@ -706,6 +733,13 @@ function lifeProfile(l){
  related(l.Subjects,bySaint,'In this account',saintName);
  references(new Set([l.Source,...l.References||[]].filter(Boolean)));
 }
+function familyLink(parent,person,full=false){
+ if(!person.Family)return;
+ const link=add(parent,'a',full?'View in the Corall family tree ↗':'Family tree ↗','familyTree');
+ link.href='https://www.joecorall.com/tree/'+encodeURIComponent(person.Family)+'/#lineage';
+ link.target='_blank';link.rel='noopener noreferrer';
+ link.setAttribute('aria-label','View '+saintName(person)+' in the Corall family tree (opens in a new tab)');
+}
 function saintProfile(d,key){
  const person=bySaint[key];
  openBox(saintName(person));
@@ -715,13 +749,16 @@ function saintProfile(d,key){
   add(body,'small',fmt(local(d),{month:'long',day:'numeric',year:'numeric'}));
   add(body,'p',sources.join(' · '),'muted');
  }
+ familyLink(body,person,true);
  artwork(person.Media);
  if(person.Aliases)add(body,'p',person.Aliases.join(' · '),'muted');
  const lives=(person.Lives||[]).map(id=>directory.Lives[id]);
- const links=new Set(person.References);
- for(const l of lives.sort((a,b)=>(b.Fixed===d.Fixed)-(a.Fixed===d.Fixed))){
+ const links=new Set(person.References),stories=new Set();
+ for(const l of lives.sort((a,b)=>lifeOnDay(b,d)-lifeOnDay(a,d))){
   internal(add(body,'h3'),lifeName(l),l);
-  renderLife(l);
+  if(l.Orthocal&&stories.has(l.Text))add(body,'small',lifeCredit(l)+' · Same account as above');
+  else renderLife(l);
+  if(l.Orthocal)stories.add(l.Text);
   if(l.Source)links.add(l.Source);
   for(const ref of l.References||[])links.add(ref);
   if(l.Subjects.length>1)related(l.Subjects.filter(k=>k!==key),bySaint,'Also in this account',saintName);
@@ -740,6 +777,7 @@ function saintLink(parent,key,cls){
  const person=bySaint[key];
  const link=internal(parent,saintName(person),person,cls);
  link.dataset.saint=key;
+ familyLink(parent,person);
  return link;
 }
 function saintList(d,parent){
@@ -749,21 +787,24 @@ function saintList(d,parent){
  const accounts=new Set();
  const names=[];
  for(const key of people.keys()){
-  const lives=bySaint[key].Lives;
+  // Orthocal narratives describe a specific occasion (e.g. repose or glorification).
+  const lives=bySaint[key].Lives?.filter(id=>{
+   const l=directory.Lives[id];return !l.Orthocal||lifeOnDay(l,d);
+  });
   if(!lives?.length||parent===body)names.push(key);
   else for(const id of lives)accounts.add(id);
  }
  // A shared account appears once, even when several of its subjects are
  // commemorated today. Give the book's entries for this Julian date priority.
- const ordered=[...accounts].map(id=>directory.Lives[id]).sort((a,b)=>(b.Fixed===d.Fixed)-(a.Fixed===d.Fixed));
- const listed=new Set();
+ const ordered=[...accounts].map(id=>directory.Lives[id]).sort((a,b)=>lifeOnDay(b,d)-lifeOnDay(a,d));
+ const listed=new Set(),shownArt=new Set();
  for(const l of ordered){
   const article=add(b,'div','','account');
   article.dataset.life=l.URI;
   const subjects=l.Subjects.filter(key=>people.has(key));
   const heading=add(article,'h3');
   const unlisted=subjects.filter(key=>!listed.has(key));
-  if(l.Subjects.length===1&&unlisted.length){
+  if(!l.Orthocal&&l.Subjects.length===1&&unlisted.length){
    saintLink(heading,subjects[0],'saint');
   }else{
    internal(heading,lifeName(l),l);
@@ -777,15 +818,17 @@ function saintList(d,parent){
   const meta=add(article,'div','','muted');
   internal(meta,lifeCredit(l),l);
   const sources=new Set(subjects.flatMap(key=>people.get(key)));
-  sources.delete(witnesses.Prologue);
+  sources.delete(lifeSource(l));
   if(sources.size)meta.append(' · '+[...sources].join(' · '));
-  artwork(l.Media,article);
+  artwork(l.Media?.filter(id=>!shownArt.has(id)),article);
+  for(const id of l.Media||[])shownArt.add(id);
   lifeText(article,l);
  }
  if(ordered.some(l=>l.Fixed))add(b,'p',credit,'muted');
- if(names.length&&parent!==body)add(b,'small','Other commemorations · names only','namesOnly');
+ if(names.length&&parent!==body)add(b,'small','Other commemorations','namesOnly');
  for(const key of names){
   const row=add(b,'div','','nameRow');
+  artwork(bySaint[key].Media,row);
   saintLink(row,key,'saint');
   add(row,'span',people.get(key).join(' · '),'muted');
  }
@@ -1083,7 +1126,7 @@ async function render(){
  let raw=byDate.get(location.hash.slice(1));
  if(record){
   raw=byDate.get(history.state?.date);
-  if(!raw&&record.Fixed)raw=dataset.find(d=>d.Fixed===record.Fixed);
+  if(!raw&&(record.Fixed||record.Orthocal))raw=dataset.find(d=>lifeOnDay(record,d));
   if(!raw&&record.Feast)raw=byDate.get(feastYears[startYear].find(f=>f.Name===record.Feast)?.Date);
   if(!raw&&!record.URI.startsWith('#book/'))raw=byDate.get(directory.First[record.Subjects?.[0]||key]);
   if(raw?.Date!==current?.Date)active=0;
@@ -1193,7 +1236,9 @@ id('find').onclick=()=>{
  const d=regional(day);
  const o=d.Orthocal;
  const saintHit=[...daySaints(d).keys()].find(key=>{
-  const p=bySaint[key];return [p.Name,p.Wikidata,p.LCCN,...Object.values(p.Forms||{}),...p.Aliases||[]].some(v=>v&&fold(v).includes(q));
+  const p=bySaint[key];
+  const stories=(p.Lives||[]).map(id=>directory.Lives[id]).filter(l=>l.Orthocal&&lifeOnDay(l,d));
+  return [p.Name,...stories.map(l=>l.Heading),p.Wikidata,p.LCCN,...Object.values(p.Forms||{}),...p.Aliases||[]].some(v=>v&&fold(v).includes(q));
  });
  const fields=[d.Event?.Title,d.headline,...prologue[d.Fixed].Lives.map(x=>pretty(x.Heading)),...o.Feasts||[],...o.Saints||[],...o.Titles||[],...dailySource(d)?.Commemorations||[],...dailySource(d)?.Readings?.map(r=>r.Reference)||[],d.Serbian.Commemorations,d.Date,fmt(local(d),{month:'long',day:'numeric'}),d.Matins,...(d.Local||d.General||[])?.map(r=>r.Display)||[],...o.Readings.map(l=>l.Display)];
  const match=saintHit?saintName(bySaint[saintHit]):fields.find(f=>f&&fold(f).includes(q));
@@ -1239,9 +1284,9 @@ id('about').onclick=()=>{
  openBox('About this calendar');
  add(body,'p',$('.projectNote span').textContent);
  add(body,'p','This is an independent project. It does not speak for the Church or any diocese. Only Eastern America has a complete monthly source here. Other profiles share reference data.');
- add(body,'p','Serbian Sunday notes and commemorations for 2026 and 2027 come from Crkveni kalendar. Orthocal by Brian Glass supplies Slavic Julian weekday readings and projected schedules. Future diocesan calendars may change.');
+ add(body,'p','Serbian Sunday notes and commemorations for 2026 and 2027 come from Crkveni kalendar. Orthocal by Brian Glass supplies Slavic Julian weekday readings and projected schedules. Orthocal’s lives of the saints come from John Brady’s Abbamoses.com. Paragraphs and lists are adapted for this reader. Greek commemorations are labeled separately. Future diocesan calendars may change.');
  add(body,'p','Old Testament readings use the Septuagint in English (LXX2012). Composite lections show biblical parallels for study. New Testament readings use the World English Bible Classic, Vuk Karadžić’s Serbian text and the 1904 Patriarchal Greek text with eBible corrections. All four editions are public domain at eBible.org. Verse numbering and textual variants differ between editions. These are study texts for home use.');
- add(body,'p','Feast icons are historic works from Wikimedia Commons. Select an icon to see its source and credit. They follow the nominal date in the feast planner.');
+ add(body,'p','Feast icons follow the nominal date in the planner. Saints and commemorations also include icons and historical portraits. Select an image for its Wikimedia Commons source, credit and reuse terms.');
  add(body,'p',credit);
  add(body,'p','Translation source: github.com/ochrid-com/prologue-from-ochrid. Formatting adapted for this reader. Adapted Prologue content is shared under the same license. License: creativecommons.org/licenses/by-sa/4.0/.');
  add(body,'p','Morning Prayers and Before Sleep follow the public-domain St. Tikhon’s Prayer Book text from Ochrid. The seasonal hymns and Paschal Hours are independent English renderings for home prayer. Services lists book titles only.');

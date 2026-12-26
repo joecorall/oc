@@ -628,7 +628,8 @@
     "Name": "Holy Martyr Peter of Avessalome"
   },
   "s-d7cf7483241b": {
-    "Name": "Milk-Giver"
+    "Name": "Milk-Giver",
+    "Kind": "icon"
   },
   "s-3ab42996e3f6": {
     "Name": "Venerable Mother Theodora"
@@ -6944,7 +6945,8 @@
   },
   "entry-11565cd4cc578511": {
     "Name": "CELEBRATION OF THE ICON \"IT IS TRULY MEET\"",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-b33fb89f9a9ee1ae": {
     "Name": "COMMEMORATION OF THE VLADIMIRSKAYA ICON OF THE MOST HOLY THEOTOKOS",
@@ -6953,11 +6955,13 @@
   },
   "entry-715f0efdb91c6842": {
     "Name": "THE FEAST OF THE TIKHVIN ICON",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-c7d6f5e35e7983f0": {
     "Name": "THE FEAST OF THE HODEGETRIA ICON",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-9bf41a445766409c": {
     "Name": "THE FEAST OF THE LYDDA ICON OF THE THEOTOKOS, ALSO CALLED THE ROMAN",
@@ -7009,7 +7013,8 @@
   },
   "entry-743ef7a6afbc51e7": {
     "Name": "THE IMAGE OF OUR LORD JESUS CHRIST NOT MADE BY HANDS",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-e06df3ee8f516998": {
     "Name": "Meeting of the Vladimir Icon of the Theotokos and the Deliverance of Moscow (1395)",
@@ -7036,7 +7041,8 @@
   },
   "entry-b5e496401bcfcd75": {
     "Name": "COMMEMORATION OF THE MIRACLE OF THE THEOTOKOS OF KALUG",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-7f6c60f99cf42fc1": {
     "Name": "HOLY SEVENTY MARTYRS",
@@ -7053,7 +7059,8 @@
   },
   "entry-ff1de941332555b3": {
     "Name": "FEAST OF THE ICON OF THE HOLY THEOTOKOS OF POCHAYIV",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-1eaaad00b7f016ae": {
     "Name": "COMMEMORATION OF THE THIRD ECUMENICAL COUNCIL",
@@ -7090,7 +7097,8 @@
   },
   "entry-0b19e2f17ca948ed": {
     "Name": "COMMEMORATION OF THE MIRACULOUS DELIVERANCE OF MOSCOW FROM THE LITHUANIANS BY THE MOST HOLY THEOTOKOS",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-6d3e8c943bfa83a2": {
     "Name": "HOLY ARCHANGEL MICHAEL AND THE OTHER BODILESS HEAVENLY POWERS",
@@ -8532,15 +8540,18 @@
   },
   "entry-d323893d7aee9bf0": {
     "Name": "Appearance of the \"Kazan\" icon of the Most Holy Theotokos (1579)",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-f7c3cb10653891ec": {
     "Name": "Икона Пресвете Богородице Тројеручице",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-1270bdb8e924038b": {
     "Name": "The Icons of the Most Holy Theotokos of Pochaev, Icon of the Mother of God",
-    "Entry": true
+    "Entry": true,
+    "Kind": "icon"
   },
   "entry-ac04761933a42edf": {
     "Name": "Begin Dormition Fast",
@@ -11053,5 +11064,662 @@
   },
   "entry-7091a31cd2ee9010": {
     "Name": "St. Theodore of Komogovina"
+  },
+  "entry-a706b4b85c629e81": {
+    "Name": "St. Eudocia the Empress (460), wife of Theodosius the Younger.",
+    "Entry": true
+  },
+  "entry-d501413f588937f3": {
+    "Name": "St. Anna of Novgorod, wife of Yaroslav I (1050).",
+    "Entry": true
+  },
+  "igor-icon": {
+    "Name": "Igor Icon of the Mother of God",
+    "Kind": "icon"
+  },
+  "entry-242dda63ce011aae": {
+    "Name": "\"Galich-Chukhlomsk\" \"Tenderness\" (1350), \"Abalatsk\" (\"Sign\") (1637) and Orshansk (1631) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-79b46b1e2e1bff30": {
+    "Name": "Znamenie-Sign Icons of the Mother of God: \"Kursk-Root\" (1295), \"Abalatsk\" (1637), \"Tsarskotsel'sk\" and \"Seraphimo-Ponetaevsk\" (1879), Verkhnetagilsk (1753) and named \"Korchemnaia\" (18 c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-39aa49f9fe875e8e": {
+    "Name": "\"Chernigov-Gethsemane\" (1869), Alexandria, August (1914) and named \"All-Blessed\" at Kazan Icons of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-f03e2714aba411c3": {
+    "Name": "\"Albazin\" Icon of the Most Holy Theotokos (\"The Word Was Made Flesh\") (1666).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d839560f66efca1a": {
+    "Name": "\"Andronikos\" and \"Jacobshtad\" (17th c.) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-ab7eae2f11f10f46": {
+    "Name": "The Tsarevokokshaisk, or \"Myrrh-Bearing\" (1647), Andronikos (14th c.), \"Unexpected Joy\" and Byzantine Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-e533c27858c41509": {
+    "Name": "The Armatian Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-afe4a85b54d35182": {
+    "Name": "\"Pozai\" (17th c.), \"Theodotiev\" (1487) and \"Akhtyr\" (1739) Icons of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-a5f6420233fa7be1": {
+    "Name": "\"Balikin\" (1711) and \"Gorbanevsk\" (1786) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-c5a67c25322924ce": {
+    "Name": "\"Murom\" (12th c.) and \"Belynich\" (13th c.) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-4718fc7e10423568": {
+    "Name": "\"Converser\" (1383) and \"Narva\" (1558) Icons of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-ab0b8808ce9920b4": {
+    "Name": "Icons of the Most Holy Theotokos \"Chenstokhovskaya\", \"Shestokhov\" (\"Hearth\"). \"Blessed Heaven\" Icon of the Most Holy Theotokos in Moscow.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-9d7dffa612f16d40": {
+    "Name": "\"Bogoliubov\" (1157) Icon of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-014df8db6bd002d5": {
+    "Name": "Reverence list of an \"Bogoliubov\" Icon of the Most Holy Theotokos: \"Zimarovsky\" (13th c.), Moscow (1157), \"Uglich\" and \"Iur'evsk\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-5e8b1f6f0c5b16e4": {
+    "Name": "\"Bogorodsko-Ufimsky\" Icon of the Mother of God (1621).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-773eea19a04c3f60": {
+    "Name": "\"Rzevsk\" or \"Okovetsk\" (1539) and \"Borkolabsky\" Icons of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-e9403365234e0e34": {
+    "Name": "Wonderworking Icon of the Most Holy Theotokos of Paramythia (Vatopedi, Mt. Athos).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-83d63f91a0a7f376": {
+    "Name": "\"Eletsk-Chernigov\" (1060), \"Sicilian\" or \"Divnogorsk\" (1092) and \"In Search of the Perishing\" (17th c.) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-80a78bbf4284a86d": {
+    "Name": "The Byzantine Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d89c8a8181bd4679": {
+    "Name": "\"Vilensk\" (transferred to Vilnius in 1495) and \"Dalmatian\" (1646) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-ae90904b6b7667fa": {
+    "Name": "\"Vilna\" Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-1d23586e79af254d": {
+    "Name": "The Meeting of the \"Vladimir\" Icon of the Most Holy Theotokos (was established to commemorate the deliverance of Moscow from an invasion of Tatars led by Khan Makhmet-Girei in 1521).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-f98b38bf5a076cf3": {
+    "Name": "The Meeting of the Vladimir Icon of the Most Holy Theotokos in memory of Saving of Moscow from the Invasion of Khan Achmed.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-da3543c54d158015": {
+    "Name": "Translation (1654) of the Icon of the Mother of God \"Vlaherensk\" to Russia.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-c04f9646afddfbaf": {
+    "Name": "Pechersk Not-Wrought-by-Hand (1085), \"Pechersk\" (with Sts. Anthony and Theodosius) (1085), \"Sven-Caves\" (1288), \"Yaskinsky\" and Vlakhernsky\" Icons of the Mother of God",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-97a5c3a3224fbb90": {
+    "Name": "\"Volokolamsk\" Icon of the Most Holy Theotokos (1572).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-71db36bfb7bda781": {
+    "Name": "\"Nurtured Up-Bringing\" Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-22af8f6402c9e70c": {
+    "Name": "\"Putivl'sk\" (1635) and \"Vutivansk\" Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-08b66cfa856de802": {
+    "Name": "\"Nikeysky\" (304), \"Chukhlomsky\" (Galich) (1350), \"Orlovsky\", \"Antiochsky\" and \"Tenderness\" Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-e980c71d5ae065dd": {
+    "Name": "Icon of the Mother of God, named \"Gerontissa\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-ba0c176d7918510f": {
+    "Name": "Icons of the Mother of God, named \"Gerontissa\" and \"Deliveress\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d23c35e3cc4f89f1": {
+    "Name": "\"Sladkoe lobzanie\" Icon of the Most Holy Theotokos (9th c.) (movable holiday on the Antipascha).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-e7f29a599d088856": {
+    "Name": "Icons of the Most Holy Theotokos on Mt. Athos \"Glykophylousa\" (\"Sweet-kissing\") and \"Of the Akathist\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-a7171be461835ab7": {
+    "Name": "Appearance of the Kolomenskoye Icon of the Most Holy Theotokos, \"Reigning\" (1917).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-630f7663b136d15e": {
+    "Name": "Icon of the Most Holy Theotokos \"Of the Don\" (1591).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-7d739d1706e59703": {
+    "Name": "Icon of the Most Holy Theotokos \"It is Truly Meet\" (\"Axion Estin\") (10th c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-e8e83d7702d9d42d": {
+    "Name": "\"Mozdok\" and \"Dubensk-Krasnogorodsk\" (17th c.) Icons of the Most Holy Theotokos (movable holiday on the Prepolovenie – Mid-Pentecost).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-73d28b99b71994ba": {
+    "Name": "\"Life- giving Spring\" Icon of the Most Holy Theotokos (movable holiday on the Friday of the Bright Week).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-64927e588bf9b080": {
+    "Name": "Icons of the Most Holy Theotokos \"Zhirovits\" (1470) and \"Lubech\" (11th c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-3a567ab97af57d20": {
+    "Name": "Icon of the Most Holy Theotokos named \"Znamenie\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-5b5698c678ac8385": {
+    "Name": "\"Iveron\" Icon of the Most Holy Theotokos (movable holiday on the Tuesday of the Bright Week).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-f4b5e24895df0f81": {
+    "Name": "Appearance of the \"Iberian\" (\"Iveron\") Icon of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-f3280c6cd8b0f2c2": {
+    "Name": "Icons of the Most Holy Theotokos \"The Unfading Flower\", and Iveron.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-72820ef4247722b2": {
+    "Name": "Iveron Icon (Moscow) of the Most Holy Theotokos (9th c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-1a435a531e11119a": {
+    "Name": "Translation into Moscow of the Iveron Icon of the Most Holy Theotokos (1648).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-cbe939353b221839": {
+    "Name": "\"Jerusalem\" (48), \"Yaroslav-Smolensk\" (1642), \"Rudensk\" (1687) and \"Kaluga\" (1748) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-ff948fdb16b134d7": {
+    "Name": "Reverence list of a \"Kazan\" Icon of the Most Holy Theotokos: at Moscow (1612), Kazan (1579), Petersburg (1721) and Shlisselburg (1702); \"Iaroslav\" (1588), \"Viazniky\" (1624), \"Nizhnelomov\" (1543), \"Tobolsk\" (1661), \"Kaplunovka\" (1689), \"Tambov\" (1695), \"Penza\" (1717), \"Peschanka\" (1754), \"Chimeev\" (1770), \"Vysochinovsky\" (18th c.), \"Vyshensky\" (1812).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-6fb9b10fec39b835": {
+    "Name": "The Kazan Icon of the Most Holy Theotokos, commemorating the deliverance from the Poles in 1612.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-1b4e3d5b13dd2881": {
+    "Name": "\"Kaluga\" Icon of the Most Holy Theotokos (1771) (movable holiday on the first Sunday of the Apostles' Fast).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-32aea5fed5ff7583": {
+    "Name": "\"Kaluga\" Icon of the Most Holy Theotokos (1771).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-17668ca1a032041a": {
+    "Name": "Weeping Kazan Icon of the Most Holy Theotokos, of \"Kaplunovka\" (1689).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b4d9a129e2715f0a": {
+    "Name": "\"Kasperov\" Icon of the Most Holy Theotokos (movable holiday on the Wednesday of the Bright Week).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-546d4b6fbec7020d": {
+    "Name": "\"Kasperovsk\" (1853-1855) Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-c186c9bbcce5e744": {
+    "Name": "Liublinsk, Pskov-Protection, Kasperovsk, Brailovsk, Gerbovetsk and Barsk Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-5aaf6b0f67101242": {
+    "Name": "\"Kozelshchanskaya\" (1881) Icon of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-0b107f0c05074f8a": {
+    "Name": "\"Konevits\" Icon of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-2291e803113222e3": {
+    "Name": "Icons of the Most Holy Theotokos \"Korsun\" (Cherson) and \"Assuage My Sorrow\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-268a3ec229175ee0": {
+    "Name": "\"Tabynsk\" and \"Kursk-Root\" Icons of the Most Holy Theotokos (movable holiday on the 9th Friday of Pascha).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-72759d8bf7af4d91": {
+    "Name": "Kursk \"Sign\" Icon (1898) Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b794757b6a26a0b1": {
+    "Name": "Venerable Icons of the Nativity of Most Holy Mother of God Syamsk (1524), Glinsk (16th C), Lukianovsk (16th C), Isaacovsk (1659), Kholmsk, Kursk \"Sign\" Icon (1259), Pochaev (1559), Lesninsk, Domnitsk (1696).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-89c3b6a44ff1e762": {
+    "Name": "Kazan \"Of the Seven Lakes\", \"Nemetsk\" (1399) and \"Lidda\" or Roman Icons of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-811950bb46c4dc2e": {
+    "Name": "The Lydda Icon of the Mother of God Not-Made-by-Hands (1st c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-f17ef4a9a858d76a": {
+    "Name": "\"Maximov\" Icon of the Mother of God (1299).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-3765a3f98e9d849b": {
+    "Name": "\"Mosdok\" (13th c.), \"Atskursk\" (1st. c.), \"Tsilkansk\" (4th c.), \"Vlakhernsk\" (Georgia), \"Vladimirsko-Rostovsky\" (12th c.), Gaenatsky (13th c.), \"Bakhchisaraysk\", \"Chukhlomsk\" (14th c.), \"Surdegsk\" (1530), \"Tupichevsk\" (17th c.) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-11a36e4b8dae874f": {
+    "Name": "The Mozdok Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-e25af5c955c1b57d": {
+    "Name": "\"Molchensk\" Icon (1405) of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b2acf4128fa7415f": {
+    "Name": "Molchensk (1405), named the \"Healer\" (18th C) and Starorussk (returned in 1888) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-7b7efd24eaeb6ee9": {
+    "Name": "Icon of the Most Holy Theotokos \"The Unburnt Bush\" (1680).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-486c565a51e2aa6a": {
+    "Name": "Icons of the Mother of God \"the Consoler of angry hearts\" and \"the Unbreakable Wall\" (movable holiday on the Sunday of All Saints).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-70739bc26b9a54f8": {
+    "Name": "Icon of the Most Holy Theotokos, \"Inexhaustible Cup\" (1878).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-a59e6588cf7260ff": {
+    "Name": "Commemoration of the miracle of the Weeping Icon of the Most Holy Theotokos \"Of the Sign\" at Novgorod in 1170.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-e1856e31671b79a4": {
+    "Name": "\"Novoniketas\" Icon of the Mother of God (372).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-6f2dfd61dc746798": {
+    "Name": "\"Ozeryansk\" (16th C) Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-18d06b868673190c": {
+    "Name": "\"Vilen-Ostrabramsk\", \"Three Joys\" or \"Merciful\", \" Barlovsk\" (1392) or \"the Blessed Womb\", \"Baibuzsk\" (1852) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d7da0df92aae6900": {
+    "Name": "Icon of the Most Holy Theotokos \"Petrovskaya\" (\"of St. Peter of Moscow\") (1306).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-66c5d0ae7ed2ca51": {
+    "Name": "\"Pimen\" Icon of the Mother of God (was brought to Moscow from Constantinople in 1381 by Metropolitan Pimen).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-17bcac1840aa735b": {
+    "Name": "\"Svensk\" (\"of the Kiev Caves\") (1288) Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d9b6b1f00306e58b": {
+    "Name": "Icon of the Mother of God \"Umileniye\" (\"of Tender Feeling\") (1885) of Diveyevo, before which St. Seraphim reposed.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-de2690766f0d3ea5": {
+    "Name": "Icon of the Most Holy Theotokos \"She Who is Quick to Hear\" (14th C).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-9abde384568cfad7": {
+    "Name": "Icon of the Most Holy Theotokos \"The Quick Hearer of Mt. Athos\" (10th c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b77f3b1f08e27789": {
+    "Name": "Appearance of the \"Smolensk\" \"Directress\" Icon of the Mother of God brought from Constantinople in 1046.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-6fd0ffcef11c8015": {
+    "Name": "Reverence list of an \"Smolensk\" Icon of the Mother of God: \"Ustiuzh\" (1290), \"Vydropussk\" (15th c.), \"Voronin\" (1524), \"Xristopor\" (16th c.), \"Supralsk\" (16th c.), \"Yug\" (1615), \"Igritsky\" (1624), \"Shuysk\" (1654-16-55), \"Sedmiezersk\" (17th c.), \"Sergievsk\" (Troitsk-Sergievsky Lavra) (1730).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-7ec2a4b50791ebbb": {
+    "Name": "Icon of the Most Holy Theotokos \"She Who Ripens the Grain\" (19th c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-4d6dc2b01b4b0c0a": {
+    "Name": "Icon of the Most Holy Theotokos \"Surety of Sinners\" in Korets (1622), Odrin (1843) and Moscow (1848).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-de96c6f42efe3a03": {
+    "Name": "Icon of the Mother of God \"Staro Rus\" Old Russian (1570).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-61938e7983cf694a": {
+    "Name": "\"Minsk\" (1500), \"Seven Arrows\" (1830) and \"Of the Passion\" (1641) Icons of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-8e50333ec584712a": {
+    "Name": "Icon of the Most Holy Theotokos \"Of the Passion\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d8346eb2e0496e06": {
+    "Name": "\"Tolga\" Icon of the Most Holy Theotokos (1314).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-3e353d94881231d9": {
+    "Name": "Icon of the Most Holy Theotokos \"Of the Three Hands\" (8th c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-92b527070d3ac637": {
+    "Name": "Synaxis of the Icon of our Most Holy Lady the Theotokos \"Of the Three Hands\"",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-a3ab3f464429b1d5": {
+    "Name": "Icon of the Most Holy Theotokos \"Trubchevsk\" (1765).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-955c3a5e02e17f00": {
+    "Name": "Icons of the Most Holy Theotokos \"Assuage My Sorrow\" and \"Unexpected Joy.\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d018df063896f448": {
+    "Name": "Icon of the Most Holy Theotokos of St. Theodore (\"Feodorovskaya\") (1613).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-71311d476b106a2b": {
+    "Name": "Icons of the Most Holy Theotokos of St. Theodore (\"Feodorovskaya\") (1239) and \"Triumph of Holy Theotokos\" (Port Artur) (1904).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-fd1e69d1a2b960d5": {
+    "Name": "Translation from Malta to Gatchina of a part of the Life-Creating Cross of the Lord, together with the Philermia Icon of the Mother of God, and the right hand of Saint John the Baptist (1799).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-25356093deede3e6": {
+    "Name": "\"Shuisky\" Icon of the Most Holy Theotokos (movable holiday on the Tuesday of the Bright Week).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-51a7ed4ce4a6e6f1": {
+    "Name": "\"Shuiu-Smolensk\" Wonderworking Icon of the Mother of God (1654-1655).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-f1b7a8d8ca8c4689": {
+    "Name": "\"Yaroslavl\" (13th c.) and \"Uriupinsk\" (1827) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-c392aae7af30a73a": {
+    "Name": "Trebensk (1654) and Yaroslavl (Pechersk) Icons of the Mother of God (1823).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-80debc851d8e29ce": {
+    "Name": "\"Yakhrom\" (15th c.) Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-3db8936d2df0699d": {
+    "Name": "\"The Joy of All who Sorrow\" (1863) Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-faebf469f165d0c8": {
+    "Name": "\"Pochaev\" Icon of the Most Holy Theotokos (movable holiday on the Friday of the Bright Week).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-bda9a8d57ed135fb": {
+    "Name": "The Hodigitria Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-ce50ffb5b273469d": {
+    "Name": "The Bringing of the Icon of the Holy and Life-Giving Trinity, Painted by St. Andrei Rublev, to the Holy Trinity-St. Sergius Lavra (2024).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-f504658e5c6ecd09": {
+    "Name": "Miracle of the Annunciation Icon of the Mother of God at Ustiug (1290).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-cdf26d724409cf82": {
+    "Name": "Icon of the Mother of God, named \"Unexpected Joy\".",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-ec21af9176dd637f": {
+    "Name": "Icon of the Mother of God \"Enlightener of Minds\" (movable holiday on the Sunday after August 15th).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b87d3b1f9ff60eb8": {
+    "Name": "Icons of the Most Holy Theotokos \"The Joy of All Who Sorrow\" (with coins) in St. Petersburg (1888).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-c4e6c1c27fa0f541": {
+    "Name": "\"Chernigov-Eletskaya\" Icon of the Most Holy Theotokos (1060).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-19f058e563ede6d3": {
+    "Name": "\"Kazan-Penza\" Icon of the Most Holy Theotokos.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-3edc4b17d7462773": {
+    "Name": "\"Cyprus\" Icon of the Most Holy Theotokos from the village Staromniy, Moscow region (movable holiday on the 1st Sunday of the Great Lent).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-a1a2818fdbd26db1": {
+    "Name": "\"Cyprus\" in the village of Stromyn (Moscow diocese) and \"Koloch\" (1413) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-a5805137ae8675eb": {
+    "Name": "\"Novodvorskaya\" and \"Lenkovskaya\" (Novgorod-Severny) named \"Rescuer of the Drowning\" Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-d1ff89cbf2b1a54c": {
+    "Name": "Icon of the Most Holy Theotokos of Areovindus (\"Fiery Vision\").",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-88ff51770262e94e": {
+    "Name": "\"Yougskaya\" Icon of the Most Holy Theotokos (1615).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b1b2bf72093480f0": {
+    "Name": "The Pisidia Icon of the Mother of God (608).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-615c6fe1e113fbba": {
+    "Name": "\"Before Birth and After Birth the Virgin\" (1827) and \"Deliverer\" (1889) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-cf5ae59bb984006d": {
+    "Name": "Icon of the Mother of God of Vladimir of Seligersk.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-544c8ac92224369a": {
+    "Name": "\"Slovensk\" Icon of the Mother of God (1635).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-23765e46d1f492d4": {
+    "Name": "\"Tupichevsk\" and \"Cyprus\" Icon of the Most Holy Theotokos (movable holiday on the Day Of the Holy Spirit).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-9c062a95d23644dc": {
+    "Name": "Honour list of Icon of the Mother of God \"Virgin of Tenderness\" from Pskov-Pechersk (1524), Zaonikievsky (1588), Krasnogorsk, or Chernogorsk (1603), Oransk (1634).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-114c5f5eeeb9a845": {
+    "Name": "Pskov Icon of the Most Holy Theotokos, \"Tenderness\" (1524), Zaonikeevsk (1588), and \"Vratarnitsa\"(1894) Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-77368e882aebfac2": {
+    "Name": "Pskov Icon of the Mother of God named \"Tenderness\" (1524).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-a6a0a06f47ac1e2e": {
+    "Name": "Reverence list of the Dormition Icon of the Mother of God: \"Kievo-Pechersk\" (1073), \"Ovinovsk\" (1425), \"Pskov-Pechersk\" (1472), \"Semigorodnaya\" (15th c.) and \"Piukhtitsk\" (16th c.).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-48bee1a119ea9400": {
+    "Name": "Translation of the Dormition Icon of the Mother of God from Constantinople to the Kiev-Pechersk Far Caves (1073).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b9fe1b0825b7bda9": {
+    "Name": "\"Chirsk\" (1420) (\"Pskovsky\") Icon of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-b4af4f6eb7f1f482": {
+    "Name": "Пећка икона Пресвете Богородице",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-bbd5b29f7182a1a8": {
+    "Name": "Icon of Sophia, the Wisdom of God (Kiev).",
+    "Entry": true,
+    "Kind": "icon"
+  },
+  "entry-c01bc5d38e90cdf1": {
+    "Name": "Kiev-Bratsk (1654) and Arabia Icons of the Mother of God.",
+    "Entry": true,
+    "Kind": "icon"
   }
 }

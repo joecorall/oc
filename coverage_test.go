@@ -1,6 +1,7 @@
 package main
 
 import (
+	"slices"
 	"strings"
 	"testing"
 
@@ -71,6 +72,30 @@ func TestPublicationCoverage(t *testing.T) {
 	dir, err := saintDirectory(all, p, daily, icons)
 	if err != nil {
 		t.Fatal(err)
+	}
+	checkOrthocalStories(t, all, dir)
+	var family map[string]string
+	load("data/saints/family.json", &family)
+	for key := range family {
+		if person := dir.People[key]; person == nil || len(person.Media) == 0 {
+			t.Errorf("missing family archive portrait for %s", key)
+		}
+	}
+	for key, person := range dir.People {
+		for _, image := range person.Media {
+			art := icons.Icons[image]
+			if art == nil || !slices.Contains(art.Subjects, key) {
+				t.Fatalf("missing artwork link between %s and %s", key, image)
+			}
+			if art.Feast != "" {
+				continue
+			}
+			for _, id := range person.Lives {
+				if !slices.Contains(art.Lives, id) || !slices.Contains(dir.Lives[id].Media, image) {
+					t.Errorf("missing artwork link between %s and %s", id, image)
+				}
+			}
+		}
 	}
 	// Multiple sources can name the same person. Distinct namesakes
 	// commemorated together need enough detail to tell them apart.

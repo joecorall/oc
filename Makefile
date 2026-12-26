@@ -5,7 +5,7 @@ DIOCESE ?= eastern-america
 PARISH ?=
 PORT ?= 8080
 RUN = go run -buildvcs=false . -year $(YEAR) -diocese $(DIOCESE) -parish "$(PARISH)"
-.PHONY: authorities daily daily-cached feasts forecast prayers audit help build preview inspect test ship day refresh references lives services bible clean
+.PHONY: authorities daily daily-cached feasts forecast prayers audit help build preview inspect test ship day refresh references lives stories services bible clean
 help:
 	@echo 'make setup      Recover missing inputs for 2026–2035 (may use the network)'
 	@echo 'make snapshot   Save imported files separately in calendar-data.tar.gz'
@@ -14,6 +14,8 @@ help:
 	@echo 'make daily-cached  Import missing dates from saved daily pages offline'
 	@echo 'make preview    Build and serve the exact upload at http://127.0.0.1:$(PORT)'
 	@echo 'make ship       Test, package and inspect cloudflare.zip'
+	@echo 'make worker-check   Build and check the Cloudflare Worker upload without publishing'
+	@echo 'make deploy         Test, rebuild and publish to late-cell-a78e (also make worker-deploy)'
 	@echo 'make inspect    Show current ZIP contents and check against dist'
 	@echo 'make day DATE=2026-12-13    Inspect sources and readings'
 	@echo 'make authorities  Review source names, matches and unresolved entries offline'
@@ -25,19 +27,47 @@ help:
 	@echo 'make refresh    Download the diocesan calendar (changes snapshot)'
 	@echo 'make feasts YEAR=2040       Compute fixed and movable dates offline'
 	@echo 'make forecast YEAR=2036     Fetch a projected reading schedule'
-	@echo 'make references / services / lives / bible    Refresh individual reference files'
+	@echo 'make references / services / lives / stories / bible    Refresh individual reference files'
 build:
 	$(RUN) -through $(THROUGH)
 preview: build
 	go run -buildvcs=false . -serve 127.0.0.1:$(PORT)
 inspect:
 	go run -buildvcs=false . -inspect
+# Limit discovery to the calendar packages when joecorall.com is checked out here.
 test:
-	go test -buildvcs=false -count=1 ./...
+	go test -buildvcs=false -count=1 . ./cmd/... ./internal/...
 	@if command -v node >/dev/null; then node --test bible.test.js fasting.test.js; fi
-ship: test build
+.PHONY: verify worker-check worker-deploy deploy
+verify: build
 	@go run -buildvcs=false . -inspect
+ship: test verify
 	@echo 'Upload cloudflare.zip to Cloudflare Pages.'
+
+# Only the verified public tree and Worker configuration enter the container.
+deploy: worker-deploy
+worker-check: verify
+worker-deploy: test verify
+worker-check worker-deploy: SHELL := /bin/bash
+worker-check worker-deploy:
+	@set -e; \
+	auth=(); flags=(--dry-run --outdir=/tmp/check); \
+	if [[ "$@" == worker-deploy ]]; then \
+		if [[ -z "$$CLOUDFLARE_API_TOKEN" ]]; then \
+			read -rsp 'Cloudflare API token: ' CLOUDFLARE_API_TOKEN || true; echo; \
+		fi; \
+		: "$${CLOUDFLARE_API_TOKEN:?Missing Cloudflare API token}"; \
+		export CLOUDFLARE_API_TOKEN; \
+		auth=(-e CLOUDFLARE_ACCOUNT_ID=6f003188e2b65eb00e9948019df69b25 -e CLOUDFLARE_API_TOKEN); \
+		flags=(); \
+	fi; \
+	id=$$(docker create -w /site -e WRANGLER_SEND_METRICS=false "$${auth[@]}" node:22-bookworm-slim npx --yes wrangler@4.176.2 deploy "$${flags[@]}"); \
+	trap 'docker rm -f "$$id" >/dev/null' EXIT; \
+	docker cp wrangler.jsonc "$$id:/site/wrangler.jsonc"; \
+	docker cp dist "$$id:/site/dist"; \
+	docker start -a "$$id"; \
+	test "$$(docker inspect -f '{{.State.ExitCode}}' "$$id")" = 0
+
 day:
 	@test -n "$(DATE)" || (echo 'Set DATE=YYYY-MM-DD'; exit 1)
 	@$(RUN) -date "$(DATE)"
@@ -46,6 +76,8 @@ refresh:
 	flock -n -E 73 .oc-cache/lock $(RUN) -refresh
 references:
 	$(RUN) -import sources
+stories:
+	$(RUN) -import stories
 lives:
 	$(RUN) -import lives
 services:
@@ -80,11 +112,12 @@ daily:
 
 # A first import is explicit and serial. Never start a network job from test or ship.
 .PHONY: setup prologue snapshot restore
-TEXTS = data/saints/prologue.json data/saints/rostov.json data/services.json data/prayers.json
+TEXTS = data/saints/orthocal.json data/saints/prologue.json data/saints/rostov.json data/services.json data/prayers.json
 YEARS = 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
 setup:
 	@set -e; \
 	test -s data/saints/prologue.json || $(MAKE) prologue; \
+	test -s data/saints/orthocal.json || $(MAKE) stories; \
 	test -s data/saints/rostov.json || $(MAKE) lives; \
 	test -s data/services.json || $(MAKE) services; \
 	test -s data/prayers.json || $(MAKE) prayers; \

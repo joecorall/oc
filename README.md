@@ -24,6 +24,16 @@ The [data guide](data/README.md#storage-layout) maps each record type to its fil
 
 Open [the local preview](http://127.0.0.1:8080/#2026-12-04). The server verifies every file in `cloudflare.zip` against `dist/` and serves the ZIP on loopback. This works without an internet connection. Opening `index.html` through `file://` prevents the browser from fetching the other files. Restart after editing. Ctrl+C stops the server. Use `PORT=9090` to change the port.
 
+### Publish oc.joecorall.com
+
+Run `make worker-check` to rebuild the calendar, verify `dist/` against the ZIP and run Wrangler in dry-run mode. This needs Docker, Bash and network access for npm. It requires no Cloudflare credentials.
+
+Run **`make deploy`** (also `make worker-deploy`) to test, rebuild, verify and publish to [late-cell-a78e in production](https://dash.cloudflare.com/6f003188e2b65eb00e9948019df69b25/workers/services/view/late-cell-a78e/production). The account and Worker are already selected. Only the generated site in `dist/` is published.
+
+Create an [API token](https://dash.cloudflare.com/profile/api-tokens) using the [Edit Cloudflare Workers template](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/#api-token) scoped to this account. Paste it at the hidden prompt. For automation, supply `CLOUDFLARE_API_TOKEN` through the environment. Keep the token out of the repository and command history.
+
+### Manual ZIP upload
+
     make ship
 
 This tests, builds and verifies the upload. Drop **cloudflare.zip** into [Cloudflare Pages Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/). The ZIP contains the generated site. The source archive, import cache and review CSV stay local.
@@ -45,13 +55,13 @@ On Android, open the published HTTPS calendar in Chrome. Tap **Install app** whe
 
 The browser takes the visitor’s local civil date or a bookmark such as `#2026-12-04`. JavaScript computes the Julian month and day and checks it against the exported calendar. December 4, 2026 loads `days/11-21/index.html` for the Prologue and `months/2026-12.json` for the civil calendar. The 366 standalone Julian pages include February 29. Readings, fasting and movable feasts still depend on the year and selected diocese.
 
-The reader inserts the relevant accounts into the day, including any linked lives from other dates. It loads saint records by Julian month and Bible text in groups of four chapters, with available translations together. Search loads the selected year. The browser reuses downloaded files while the page stays open.
+The reader inserts the relevant accounts into the day, including any linked lives from other dates. It loads saint records by Julian month and Bible text in groups of up to 24 chapters, with available translations together. Search loads the selected year. The browser reuses downloaded files while the page stays open.
 
 ## Using the calendar
 
 The daily view opens first. Use the arrows for adjacent days or press **Calendar** to browse months, pick a date or open the feast planner. Press Escape to cancel without changing the day. The daily view and calendar use **Strict**, **Fish, oil and wine** and **Oil and wine**. Special rules have distinct symbols in the month grid and matching labels in the legend and daily view. These include **Total abstinence**, **No meat** (Cheesefare), **Dry foods**, **Wine only** and **Caviar**. Days without a fast or fasting notation stay blank. **Compare** shows the underlying sources. The browser remembers the diocese locally if storage is available. On a hosted site the query string can select a profile, for example `?diocese=canada#2026-06-07`. The page defaults to the visitor’s local day when available. Search looks within the selected year.
 
-Open **December 4, 2026** to see the Entrance of the Theotokos on November 21 Julian. Select the icon for an enlarged view and its provenance. The 31 historic images cover every entry in the feast planner, including [the twelve Great Feasts](https://www.oca.org/fs/icons-of-twelve-great-feasts), Pascha, selected days of the Triodion and Pentecostarion, and Serbian commemorations. The planner also shows icons for dates beyond the daily export. Icons follow nominal feast dates, so two can appear together. No icon changes the day's readings or implies a local transfer.
+Open **December 4, 2026** to see the Entrance of the Theotokos on November 21 Julian. Select the icon for an enlarged view and its provenance. The 31 feast images cover every entry in the feast planner, including [the twelve Great Feasts](https://www.oca.org/fs/icons-of-twelve-great-feasts), Pascha, selected days of the Triodion and Pentecostarion, and Serbian commemorations. The planner also shows icons for dates beyond the daily export. Icons follow nominal feast dates, so two can appear together. No icon changes the day's readings or implies a local transfer.
 
 Scripture appears directly on the day page. Use the language buttons to read New Testament passages in **English**, **Српски** or **Ελληνικά**. The reader keeps the last New Testament selection until you reload. Use **Saints ↓** to skip straight to the commemorations. Additional readings follow the saints when there are separate Liturgy readings. Identical passages appear once, with their sources. The Old Testament uses the English Septuagint. The calendar reference stays in the title when an edition numbers the text differently.
 
@@ -60,6 +70,8 @@ The complete available lives appear beneath Scripture. The day’s hymn, reflect
 ### Saints and Scripture
 
 **Readings & saints** lists the readings, people and collective commemorations together with their sources. Shared accounts appear once. Commemorations without a local biography are listed separately. Select a name for aliases and related commemorations, or the credit beneath a heading for the permanent link to that account. Search also accepts linked names such as Joanikije, Ioannicius and Јоаникије. A shared biography can belong to several people. The book's Julian date stays visible even when a calendar commemorates the person on a different day.
+
+Select a portrait or commemorated icon to enlarge it and see the source, credit and reuse terms. The day heading shows up to two images, with planner feasts first. All linked images appear beside the accounts or individual commemorations, including those without biographies. For examples, see Constantine and Helena on **June 3, 2026** and the Tikhvin, Hodegetria and Lydda icons on **July 9, 2026**.
 
 Each saint, life and work of art has a permanent link within the reader. For example, open December 14, 2026, select **St. Philaret the Merciful**, then select the life heading or the picture. Each opens its own record. Copy the browser address to share it on a hosted site.
 
@@ -72,6 +84,8 @@ Each saint, life and work of art has a permanent link within the reader. For exa
 Philaret’s life comes from the [Prologue](https://github.com/ochrid-com/prologue-from-ochrid/blob/434951d54edff65b7b393b3297a634b316d48cab/markdown/12/12-01.md). Its references include [Holy Trinity](https://www.holytrinityorthodox.com/calendar/los/December/01-02.htm). The [nineteenth-century icon](https://commons.wikimedia.org/wiki/File:Icon_Filaret_Milostiviy.jpg) has its own credit and rights. The [Wikidata record](https://www.wikidata.org/wiki/Q345318) identifies the saint. None of these URLs is used as the local identity.
 
 Open **Name authority** on a saint’s profile to see available English and Serbian forms, the Wikidata item and any linked Library of Congress name authority. Search accepts Cyrillic, Serbian Latin, a Wikidata ID such as `Q2639285`, or an LC name control number such as `nb2007003973`. The reference links are optional. The reader searches locally once the relevant files have loaded.
+
+When a saint has a reviewed match in the Corall Family Archive, **Family tree** on the day and saint profile opens that person's recorded branch on www.joecorall.com. Maintain the calendar ID and corresponding archive slug in `data/saints/family.json`. After building `cloudflare.zip`, refresh the reciprocal links with `make -C joecorall.com/family calendar` in a checkout containing the archive.
 
 Run `make authorities` after importing new dates to generate `authorities.csv` locally. Filter by `status=review`, a nonempty `candidate_ids` field, or differing cited years. The [cataloguing guide](data/README.md#authority-review) describes how to investigate a match and retain existing links.
 
@@ -128,6 +142,7 @@ The generator calculates Julian fixed dates and the Julian Paschalion in Go. Off
 
 ## Prayer and reading editions
 
+* [Orthocal’s commemorations](https://github.com/brianglass/orthocal-python/blob/312e9277494533ef8f41059e79fbf8e1e41eb4cf/fixtures/commemorations.json) supply 893 accounts from John Brady’s Abbamoses.com. The reader shows each account on its source date and collects related accounts on the saint’s profile. Modern commemorations marked as civil keep their Gregorian dates. Six Greek entries are labeled separately from the Slavic calendar.
 * St. Nikolai Velimirović, [The Prologue from Ochrid](https://github.com/ochrid-com/prologue-from-ochrid/tree/434951d54edff65b7b393b3297a634b316d48cab), English translation by Marcian Sakarya, [Ochrid](https://ochrid.com/download). This translation and its adapted presentation are distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The original snapshot is unchanged. The UI normalizes headings and formatting. The Julian May 29 entry for John of Ustiug has only a heading, so a labeled editorial note uses facts from the [OCA life](https://www.oca.org/saints/lives/0201/05/29/101562-repose-of-the-blessed-john-of-ustiug-the-fool-for-christ). The book has its own commemorations and does not cover every name in every source.
 * [Morning Prayers](https://app.ochrid.com/prayers/morning-prayers) and [Before Sleep](https://app.ochrid.com/prayers/before-sleep) follow the public-domain St. Tikhon prayer text identified by [Ochrid](https://ochrid.com/about). Paragraphs and headings are reformatted. This is a Slavic home rule with editorial seasonal adaptations, not a mandatory Serbian rule. Bright Week uses an independent English rendering of the traditional [Church Slavonic Paschal Hours](https://slovesitsa.org/chasy/paskha) for home prayer. From Thomas Sunday through the morning of the leave-taking, the Paschal troparion and hymn to the Mother of God replace the usual texts. The opening invocation to the Holy Spirit resumes on Pentecost evening. The instruction to make prostrations is omitted on Sundays and during the Pentecostarion in this reader. Follow the guidance of your priest.
 * Scripture uses four public-domain eBible editions. See [text sources and image credits](data/README.md) and the [icon catalogue](data/icons.json). The Orthodox Study Bible translation and commentary are excluded. For composite appointments, `data/bible/parallels.json` selects biblical passages for study. These are labeled separately from the liturgical text. The build fails if a citation has no readable text or a planner entry lacks a credited image.
@@ -146,6 +161,7 @@ Once the inputs have been imported or restored, builds are offline. The followin
 | make prayers | Morning and evening prayer paragraphs |
 | make services | Service title indexes |
 | make prologue | Pinned and checksum-verified Prologue from Ochrid |
+| make stories | Orthocal’s fixed and civil commemorations with full narratives |
 | make lives | Rostov date and entry index |
 
 For another projected year, fetch the forecast, optionally add the diocese snapshot with make refresh, then run make build THROUGH=2036. If an additional reading needs a different edition or parallel, update supplement.go or `data/bible/parallels.json` and rerun make ship. To promote a forecast to a referenced year, use make references and transcribe that year’s complete Sunday table. A partial annual source fails validation. Keep the HTML below 25 MiB by adjusting YEAR and THROUGH.

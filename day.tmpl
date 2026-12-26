@@ -4,11 +4,19 @@
 <link rel="icon" href="../../app/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../type.css"><script src="../../type.js"></script>
 <style>body{max-width:42rem;margin:3em auto;padding:0 1em;font:var(--text-size)/var(--leading) var(--font);color:#302c26;background:#faf8f2}.brand{font-size:1rem;color:#822e31;text-decoration:none;font-weight:550}h1,h2{line-height:1.2;color:#822e31}h2{font-size:1.15em}footer{font-size:.85em}</style>
+<style>
+article{display:flow-root}
+aside{display:flex;gap:8px;flex-wrap:wrap}
+aside:has(a:only-child){float:right;margin:0 0 12px 16px}
+aside img{display:block;max-width:min(24vw,110px);max-height:165px;border:1px solid #ad8548;padding:3px}
+</style>
 <main data-fixed="{{.Date}}">
 <button class="typeButton" style="float:right" aria-label="Reading settings">Aa</button>
 <a class="brand" href="../../">Orthodox Christianity</a>
 <h1>Prologue of Ohrid · {{.Date}} Julian</h1>
-{{range .Lives}}<article id="{{.Key}}"><h2>{{.Heading}}</h2><div>{{template "prose" .Text}}</div></article>
+{{range .Lives}}<article id="{{.Key}}"><h2>{{.Heading}}</h2>
+{{with .Images}}<aside>{{range .}}<a href="../../{{.URI}}" title="View image and credits"><img loading="lazy" src="../../{{.Image}}" alt="{{.Title}}"></a>{{end}}</aside>{{end}}
+<div>{{template "prose" .Text}}</div></article>
 {{end}}
 {{range .Chapters}}<section id="{{.Kind}}"><h2>{{.Kind}}</h2><div>{{template "prose" .Text}}</div></section>
 {{end}}</main>

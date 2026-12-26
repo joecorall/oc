@@ -12,9 +12,19 @@ import (
 type Icon struct {
 	webp                                            []byte
 	URI, Title, File, Credit, Source, Rights, Image string
+	License                                         string   `json:",omitempty"`
 	Feast                                           string   `json:",omitempty"`
 	Subjects                                        []string `json:",omitempty"`
 	Lives                                           []string `json:",omitempty"`
+}
+
+var iconLicenses = map[string]string{
+	"CC0":          "https://creativecommons.org/publicdomain/zero/1.0/",
+	"CC BY 3.0":    "https://creativecommons.org/licenses/by/3.0/",
+	"CC BY-SA 2.0": "https://creativecommons.org/licenses/by-sa/2.0/",
+	"CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/",
+	"CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+	"CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
 }
 
 type Media struct {
@@ -26,7 +36,8 @@ func feastIcons(years map[int][]Feast) (*Media, error) {
 	media := &Media{Feasts: map[string]string{}}
 	load("data/icons.json", &media.Icons)
 	for id, icon := range media.Icons {
-		if !entityID.MatchString(id) || icon.Title == "" || icon.Credit == "" || !strings.HasPrefix(icon.Source, "https://commons.wikimedia.org/wiki/File:") || icon.Rights != "Public domain" || filepath.Base(icon.File) != icon.File {
+		icon.License = iconLicenses[icon.Rights]
+		if !entityID.MatchString(id) || icon.Title == "" || icon.Credit == "" || !strings.HasPrefix(icon.Source, "https://commons.wikimedia.org/wiki/File:") || (icon.Rights != "Public domain" && icon.License == "") || filepath.Base(icon.File) != icon.File {
 			return nil, fmt.Errorf("missing icon or provenance for %s", id)
 		}
 		if icon.Feast != "" {
